@@ -626,14 +626,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4455986869511737146, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: m_ControllerManager.Controllers.Array.data[0].Input.Gain
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4455986869511737146, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: m_ControllerManager.Controllers.Array.data[1].Input.Gain
-      value: 5
-      objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
       value: Player
