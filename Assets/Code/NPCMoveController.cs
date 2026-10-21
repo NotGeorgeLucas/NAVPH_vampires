@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -13,27 +14,75 @@ public class NPCMoveController : MonoBehaviour
     {
         if (ActivityPoints.Length > 0)
         {
-            agent.SetDestination(ActivityPoints[ActivityIndex].position);
+            StartMovement();
         }
     }
 
 
+    private IEnumerator WaitForActivity(float t)
+    {
+        yield return new WaitForSeconds(t); 
+        isReadyToMove = true;
+    }
+
+
+    private void StartMovement()
+    {
+        agent.SetDestination(ActivityPoints[ActivityIndex].position);
+        isMoving = true;
+        isReadyToMove = false;
+    }
+
+
+    private void onMovementStop()
+    {
+        GameObject ActivityObject = ActivityPoints[ActivityIndex].gameObject;
+
+        Debug.Log(gameObject.name + " Arrived at " + ActivityObject.name);
+
+        ActivityPoint ap = ActivityObject.GetComponent<ActivityPoint>();
+        if (ap != null)
+        {
+            float waitTime = ap.getActivityDuration();
+            Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
+            StartCoroutine(WaitForActivity(waitTime));
+        } else
+        {
+            Debug.Log("No wait found at current activity point, skipping wait");
+            isReadyToMove = true;
+        }
+
+        if (ActivityPoints.Length > 1)
+        {
+            // Cycle through activity points
+            ActivityIndex++;
+            if (ActivityIndex >= ActivityPoints.Length)
+            {
+                ActivityIndex = 0;
+            }
+            
+        }
+    }
+
+
+    private bool isMoving = false;
+    private bool isReadyToMove = true;
     void Update()
     {
         // Only act once the agent has finished its current path
-        if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance)
+        if (isMoving)
         {
-            if (ActivityPoints.Length > 0)
+            // Check for arrival while travelling
+            if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance)
             {
-                // Pick the next point
-                ActivityIndex++;
-                if (ActivityIndex >= ActivityPoints.Length)
-                {
-                    ActivityIndex = 0;
-                }
-
-                agent.SetDestination(ActivityPoints[ActivityIndex].position);
+                isMoving = false;
+                onMovementStop();
             }
+        }
+        else if (isReadyToMove && ActivityPoints.Length > 0)
+        {
+            // Done waiting, head to the next point
+            StartMovement();
         }
     }
 }
