@@ -12,6 +12,8 @@ public class PlayerController : MonoBehaviour
     [Header("Config")]
     [SerializeField] float speed = 20;
     [SerializeField] float playerRotateDampening = 0.1f;
+
+
     private float turnSmoothVelocity;
 
     private InputAction playerMoveAction;
@@ -39,6 +41,20 @@ public class PlayerController : MonoBehaviour
         Vector2 moveInput = playerMoveAction.ReadValue<Vector2>();
         directionSides = moveInput.x;
         directionForward = moveInput.y;
+
+        if (Input.GetKeyDown(KeyCode.P))
+        {
+            if (Cursor.lockState == CursorLockMode.None)
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
+            else
+            {
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true;
+            }
+        }
 
         PlayerMoveAndRotate();
     }
