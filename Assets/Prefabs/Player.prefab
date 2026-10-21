@@ -391,8 +391,8 @@ MonoBehaviour:
   Radius: 5
   Orbits:
     Top:
-      Radius: 2.5
-      Height: 2
+      Radius: 1.5
+      Height: 2.25
     Center:
       Radius: 3.5
       Height: 1.5
