@@ -6,6 +6,7 @@ public class PlayerController : MonoBehaviour
     [Header("Refs")]
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] Transform playerCamera;
+    [SerializeField] Transform camShoulder;
     [SerializeField] CharacterController controller;
     
     
@@ -15,22 +16,37 @@ public class PlayerController : MonoBehaviour
 
 
     private float turnSmoothVelocity;
-
     private InputAction playerMoveAction;
+
 
     private void OnEnable()
     {
         InputActions.FindActionMap("Player").Enable();
     }
 
+
     private void OnDisable()
     {
         InputActions.FindActionMap("Player").Disable();
     }
 
+
     private void Awake()
     {
         playerMoveAction = InputActions.FindAction("Move");
+    }
+
+
+    private float shoulderAngle;
+    private float shoulderDistance;
+    private static Vector3 Flat(Vector3 v) { v.y = 0f; return v; }
+    private void Start()
+    {
+        Vector3 camDir = Flat(playerCamera.position - transform.position);
+        Vector3 shoulderDir = Flat(camShoulder.position - transform.position);
+
+        shoulderAngle = Vector3.SignedAngle(camDir, shoulderDir, Vector3.up);
+        shoulderDistance = shoulderDir.magnitude;
     }
 
     private float directionForward = 0;
@@ -72,5 +88,18 @@ public class PlayerController : MonoBehaviour
             Vector3 moveDirection = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
             controller.Move(moveDirection.normalized * speed * Time.deltaTime);
         }
+    }
+
+
+    private void LateUpdate()
+    {
+        Vector3 camDir = Flat(playerCamera.position - transform.position);
+        if (camDir.sqrMagnitude < 0.0001f) return;
+
+        Vector3 dir = Quaternion.AngleAxis(shoulderAngle, Vector3.up) * camDir.normalized;
+
+        Vector3 pos = transform.position + dir * shoulderDistance;
+        pos.y = camShoulder.position.y;
+        camShoulder.position = pos;
     }
 }
