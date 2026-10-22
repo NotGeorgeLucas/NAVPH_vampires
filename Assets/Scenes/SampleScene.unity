@@ -1679,53 +1679,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Damping.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Damping.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Lookahead.Time
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Lookahead.Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Lookahead.IgnoreY
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7378186158325446124, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: Lookahead.Smoothing
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 7553393612389460961, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: playerRotateDampening
-      value: 0.1
-      objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 8225530270092109365, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: RadialAxis.Recentering.Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8225530270092109365, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: TrackerSettings.PositionDamping.x
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8225530270092109365, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: TrackerSettings.PositionDamping.y
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8225530270092109365, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-      propertyPath: TrackerSettings.PositionDamping.z
-      value: 0.2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
