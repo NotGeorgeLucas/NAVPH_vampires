@@ -519,8 +519,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.22072992, y: 0.013621075, z: 0.003082928, w: 0.975235}
-  m_LocalPosition: {x: -1.8101634, y: 1.4164143, z: -17.283352}
+  m_LocalRotation: {x: -0.1560625, y: -0.6702389, z: -0.14722814, w: 0.7104564}
+  m_LocalPosition: {x: 1.3382583, y: 1.2075291, z: -14.449717}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1310,7 +1310,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4731486332347736165, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.6256801
+      value: -0.8756801
       objectReference: {fileID: 0}
     - target: {fileID: 4731486332347736165, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1580,7 +1580,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4731486332347736165, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.62568045
+      value: -0.87568045
       objectReference: {fileID: 0}
     - target: {fileID: 4731486332347736165, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1645,7 +1645,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 706857835829687289, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 706857835829687289, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1682,6 +1682,10 @@ PrefabInstance:
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 8649881148010394192, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_StepOffset
+      value: 0.05
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
