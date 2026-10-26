@@ -1687,6 +1687,10 @@ PrefabInstance:
       propertyPath: m_StepOffset
       value: 0.05
       objectReference: {fileID: 0}
+    - target: {fileID: 8649881148010394192, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
