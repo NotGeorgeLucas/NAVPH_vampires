@@ -54,6 +54,8 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        FixCameraLook();
+        
         Vector2 moveInput = playerMoveAction.ReadValue<Vector2>();
         directionSides = moveInput.x;
         directionForward = moveInput.y;
@@ -91,7 +93,7 @@ public class PlayerController : MonoBehaviour
     }
 
 
-    private void LateUpdate()
+    private void FixCameraLook()
     {
         Vector3 camDir = Flat(playerCamera.position - transform.position);
         if (camDir.sqrMagnitude < 0.0001f) return;
