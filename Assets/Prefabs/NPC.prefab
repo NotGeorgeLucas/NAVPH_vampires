@@ -275,6 +275,7 @@ MonoBehaviour:
   ActivityPoints:
   - {fileID: 0}
   - {fileID: 0}
+  animator: {fileID: 3398497639149800208}
 --- !u!195 &8233828083301911009
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -401,6 +402,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HumanCharacterDummy_M
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 38a5e3e56b638cd978fe3e03d4406839, type: 2}
+    - target: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -409,6 +418,11 @@ PrefabInstance:
       addedObject: {fileID: 1975082982984227064}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+--- !u!95 &3398497639149800208 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+  m_PrefabInstance: {fileID: 9098245626055341697}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8775773275356320106 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}

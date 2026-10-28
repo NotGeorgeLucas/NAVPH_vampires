@@ -7,6 +7,7 @@ public class NPCMoveController : MonoBehaviour
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
+    [SerializeField] Animator animator;
 
 
     private int ActivityIndex = 0;
@@ -31,6 +32,10 @@ public class NPCMoveController : MonoBehaviour
         agent.SetDestination(ActivityPoints[ActivityIndex].position);
         isMoving = true;
         isReadyToMove = false;
+
+
+        animator.SetInteger("ActivityAnimID", 0);
+        animator.SetBool("isWalking", true);
     }
 
 
@@ -43,6 +48,14 @@ public class NPCMoveController : MonoBehaviour
         ActivityPoint ap = ActivityObject.GetComponent<ActivityPoint>();
         if (ap != null)
         {
+            animator.SetBool("isWalking", false);
+            int animID = ap.getNPC_AnimationID(false);
+            if (animID != -1)
+            {
+                animator.SetInteger("ActivityAnimID", animID);
+                animator.SetTrigger("ActivityStart");
+                Debug.Log(gameObject.name + " animation set to " + animID.ToString());
+            }
             float waitTime = ap.getActivityDuration();
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
@@ -69,6 +82,9 @@ public class NPCMoveController : MonoBehaviour
     private bool isReadyToMove = true;
     void Update()
     {
+        FollowAnimator();
+
+
         // Only act once the agent has finished its current path
         if (isMoving)
         {
@@ -83,6 +99,17 @@ public class NPCMoveController : MonoBehaviour
         {
             // Done waiting, head to the next point
             StartMovement();
+        }
+    }
+
+
+    void FollowAnimator()
+    {
+        AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+
+        if (stateInfo.IsName("Idle"))
+        {
+            animator.SetInteger("ActivityAnimID", 0);
         }
     }
 }

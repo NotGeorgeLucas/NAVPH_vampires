@@ -8,6 +8,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Transform playerCamera;
     [SerializeField] Transform camShoulder;
     [SerializeField] CharacterController controller;
+    [SerializeField] Animator animator;
     
     
     [Header("Config")]
@@ -89,6 +90,11 @@ public class PlayerController : MonoBehaviour
 
             Vector3 moveDirection = Quaternion.Euler(0f, targetAngle, 0f) * Vector3.forward;
             controller.Move(moveDirection.normalized * speed * Time.deltaTime);
+            animator.SetBool("isWalking", true);
+        } else
+        {
+            
+            animator.SetBool("isWalking", false);
         }
     }
 

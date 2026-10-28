@@ -519,8 +519,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.1560625, y: -0.6702389, z: -0.14722814, w: 0.7104564}
-  m_LocalPosition: {x: 1.3382583, y: 1.2075291, z: -14.449717}
+  m_LocalRotation: {x: -0.00204228, y: 0.047564372, z: 0.00009725004, w: 0.9988661}
+  m_LocalPosition: {x: -2.039594, y: 2.764811, z: -17.55797}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -798,6 +798,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 231810947}
     m_Modifications:
+    - target: {fileID: 6195757016202220592, guid: a44d1fd23b860022b833739f39c0c0d3, type: 3}
+      propertyPath: NPC_AnimationID
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6195757016202220592, guid: a44d1fd23b860022b833739f39c0c0d3, type: 3}
       propertyPath: activityDuration
       value: 2
@@ -1704,6 +1708,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 231810947}
     m_Modifications:
+    - target: {fileID: 6195757016202220592, guid: a44d1fd23b860022b833739f39c0c0d3, type: 3}
+      propertyPath: NPC_AnimationID
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6195757016202220592, guid: a44d1fd23b860022b833739f39c0c0d3, type: 3}
       propertyPath: activityDuration
       value: 6

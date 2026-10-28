@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 497455103599463266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.744, y: 0.30700004, z: 0.459}
+  m_LocalPosition: {x: 0.744, y: 0.044, z: 0.459}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -83,6 +83,7 @@ MonoBehaviour:
   playerCamera: {fileID: 5730330827360524714}
   camShoulder: {fileID: 2178157859102253557}
   controller: {fileID: 8649881148010394192}
+  animator: {fileID: 5202192087766287710}
   speed: 6
   playerRotateDampening: 0.1
 --- !u!143 &8649881148010394192
@@ -138,8 +139,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.15606251, y: -0.6702389, z: -0.14722814, w: 0.7104564}
-  m_LocalPosition: {x: 3.8082583, y: 0.45752907, z: 0.28028372}
+  m_LocalRotation: {x: -0.00204228, y: 0.04756437, z: 0.000097250915, w: 0.99886614}
+  m_LocalPosition: {x: 0.4304062, y: 1.751811, z: -2.82797}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -222,7 +223,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -86.66213
+    Value: 5.449816
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -232,7 +233,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: -8.624076
+    Value: 21.760252
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -394,6 +395,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HumanCharacterDummy_M
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: ae915af6000f59409a4d7968cded3ed6, type: 2}
+    - target: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -402,5 +411,10 @@ PrefabInstance:
 --- !u!4 &2220779226394894116 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+  m_PrefabInstance: {fileID: 1827181126736214223}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &5202192087766287710 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
   m_PrefabInstance: {fileID: 1827181126736214223}
   m_PrefabAsset: {fileID: 0}
