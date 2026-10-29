@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=27dbfabc5d8b5fd6e97f1859dd3f077a&amp;type=3#GameUI"/>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:VisualElement name="items" class="items"/>
+    </ui:VisualElement>
+</ui:UXML>

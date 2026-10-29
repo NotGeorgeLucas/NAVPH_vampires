@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=27dbfabc5d8b5fd6e97f1859dd3f077a&amp;type=3#GameUI"/>
+    <ui:VisualElement name="item" class="item" style="text-overflow: ellipsis;">
+        <ui:Label text="Item Item" name="item-name" class="item-name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;"/>
+        <ui:Label text="2" name="item-count" class="item-count"/>
+    </ui:VisualElement>
+</ui:UXML>
