@@ -1,11 +1,14 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 using UnityEngine.InputSystem;
+using Unity.Cinemachine;
+using Cursor = UnityEngine.Cursor;
 
 
 public class Notebook : MonoBehaviour
 {
     [SerializeField] InputActionAsset InputActions;
+    [SerializeField] CinemachineInputAxisController CameraInput;
     private InputAction NotebookAction;
     private PanelRenderer Renderer;
     private VisualElement NotebookRoot;
@@ -25,7 +28,6 @@ public class Notebook : MonoBehaviour
         }
     }
 
-
     void OnDestroy()
     {
         Renderer.UnregisterUIReloadCallback(OnUiReload);
@@ -44,5 +46,10 @@ public class Notebook : MonoBehaviour
     {
         if (NotebookRoot == null) return;
         NotebookRoot.ToggleInClassList("open");
+        bool isOpen = NotebookRoot.ClassListContains("open");
+
+        Cursor.lockState = isOpen ? CursorLockMode.None : CursorLockMode.Locked;
+        Cursor.visible = isOpen;
+        CameraInput.enabled = !isOpen;
     }
 }
