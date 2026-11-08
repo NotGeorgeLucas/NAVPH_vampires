@@ -1501,6 +1501,7 @@ GameObject:
   - component: {fileID: 1617665788}
   - component: {fileID: 1617665787}
   - component: {fileID: 1617665789}
+  - component: {fileID: 1617665790}
   m_Layer: 5
   m_Name: UI
   m_TagString: Untagged
@@ -1594,6 +1595,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Player: {fileID: 2226655425824223333}
+--- !u!114 &1617665790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617665786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1a7b718a32b63541986148cb664d143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Notebook
+  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!1 &1799556567
 GameObject:
   m_ObjectHideFlags: 0

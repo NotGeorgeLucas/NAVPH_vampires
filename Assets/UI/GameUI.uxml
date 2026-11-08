@@ -2,5 +2,9 @@
     <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=27dbfabc5d8b5fd6e97f1859dd3f077a&amp;type=3#GameUI"/>
     <ui:VisualElement style="flex-grow: 1;">
         <ui:VisualElement name="items" class="items"/>
+        <ui:VisualElement name="notebook" class="notebook" style="flex-grow: 1;">
+            <ui:Button text="NOTEBOOK" name="notebook-tab" style="height: 216px; width: 26px; white-space: normal; font-size: 13px; -unity-font-style: normal; text-overflow: clip;"/>
+            <ui:VisualElement name="notebook-page" class="notebook-page" style="flex-grow: 1;"/>
+        </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

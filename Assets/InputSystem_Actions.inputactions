@@ -46,7 +46,7 @@
                     "name": "Crouch",
                     "type": "Button",
                     "id": "27c5f898-bc57-4ee1-8800-db469aca5fe3",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -127,6 +127,15 @@
                     "name": "Select Stake",
                     "type": "Button",
                     "id": "cae08fd8-481c-4f51-b7ac-e4b5a3bfed39",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Notebook",
+                    "type": "Button",
+                    "id": "53a59ac8-ff3f-4496-ac77-85f74e834cad",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -571,6 +580,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Select Stake",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4f2da3bf-46c0-475d-93ae-5c5fc34e2c2d",
+                    "path": "<Keyboard>/j",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Notebook",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
