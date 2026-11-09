@@ -1,18 +1,39 @@
-using System;
 using UnityEngine;
 
 public class ActivityPoint : MonoBehaviour
 {
+    [Header("Default")]
     [SerializeField] float activityDuration = 1;
     [SerializeField] int NPC_AnimationID = -1;
 
-    public float getActivityDuration()
+
+    [Header("Vampire, Tampered")]
+    [SerializeField] float vampActivityDuration = 1;
+    [SerializeField] int vampAnimationID = -1;
+
+    [SerializeField] NPCInteractionPoint interactionPoint;
+
+    public float getActivityDuration(bool isVampire)
     {
+        if (isVampire)
+        {
+            if(interactionPoint && interactionPoint.IsTampered)
+            {
+                return vampActivityDuration;
+            }
+        }
         return activityDuration;
     }
 
-    public int getNPC_AnimationID(bool isSuspicious)
+    public int getNPC_AnimationID(bool isVampire)
     {
+        if (isVampire)
+        {
+            if(interactionPoint && interactionPoint.IsTampered)
+            {
+                return vampAnimationID;
+            }
+        }
         return NPC_AnimationID;
     }
 }
