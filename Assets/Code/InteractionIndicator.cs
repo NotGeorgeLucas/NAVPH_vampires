@@ -3,20 +3,25 @@ using UnityEngine;
 public class InteractionIndicator : MonoBehaviour
 {
     [SerializeField] GameObject interactionIndicator;
+    [SerializeField] NPCInteractionPoint interactionPoint;
+    public ObjectInteractionType interactionType { get; private set; }
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        interactionType = interactionPoint.objectType;
         interactionIndicator.SetActive(false);
     }
 
 
-    void OnTriggerEnter(Collider other)
+    public void Activate()
     {
         interactionIndicator.SetActive(true);
     }
 
 
-    void OnTriggerExit(Collider other)
+    public void Deactivate()
     {
         interactionIndicator.SetActive(false);
     }

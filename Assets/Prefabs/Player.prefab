@@ -43,6 +43,8 @@ GameObject:
   - component: {fileID: 7553393612389460961}
   - component: {fileID: 8649881148010394192}
   - component: {fileID: 4984110765805633591}
+  - component: {fileID: 2637971897912563635}
+  - component: {fileID: 1550860174161874175}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -101,7 +103,7 @@ CharacterController:
     m_Bits: 64
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_LayerOverridePriority: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
@@ -125,29 +127,69 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecf873d092403b1e6a367410c1bcdcd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ToolUsage
+  interactionManager: {fileID: 2637971897912563635}
   Items:
   - Name: Mirror
     Action: Select Mirror
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1909156039866217069, guid: 91e2f01fe89b3407197d4bdb66b61aa1, type: 3}
+    <objectInteractionType>k__BackingField: 1
   - Name: Garlic Perfume
     Action: Select Garlic Perfume
     MaxUses: 10
     UsesLeft: 10
     ItemObject: {fileID: 2197553028344309489, guid: 34bf9ab725140b58eba65cb932166990, type: 3}
+    <objectInteractionType>k__BackingField: 1
   - Name: Silver Cutlery
     Action: Select Silver Cutlery
     MaxUses: 5
     UsesLeft: 5
     ItemObject: {fileID: 5364375804097560301, guid: ee97748c0b1d4b6ef9ed34e381fe03d1, type: 3}
+    <objectInteractionType>k__BackingField: 0
   - Name: Stake
     Action: Select Stake
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1560520792631525544, guid: 859da2ad238f59fe8a651fd6dc74ddb4, type: 3}
+    <objectInteractionType>k__BackingField: 1
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   Hand: {fileID: 6034650777163426952}
+--- !u!114 &2637971897912563635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7785861754216003747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77cf2fb5a8b919620b3af600df43afee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+--- !u!136 &1550860174161874175
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7785861754216003747}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 1.5
+  m_Height: 2
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &8495865499025002935
 GameObject:
   m_ObjectHideFlags: 0

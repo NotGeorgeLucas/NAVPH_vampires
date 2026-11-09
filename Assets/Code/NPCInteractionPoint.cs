@@ -9,7 +9,7 @@ public enum ObjectInteractionType
 public class NPCInteractionPoint : MonoBehaviour
 {
     [SerializeField] GameObject tamperEffectObject;
-    [field: SerializeField] ObjectInteractionType objectType { get; set; }
+    [field: SerializeField] public ObjectInteractionType objectType { get; private set; }
     private bool _isTampered = false;
     public bool IsTampered
     {
