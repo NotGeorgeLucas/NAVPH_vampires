@@ -5,12 +5,14 @@ using System;
 
 public class ToolUsage : MonoBehaviour
 {
+    [SerializeField] InteractionManager interactionManager;
+
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null),
-	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null),
-	new Item("Stake", "Select Stake", null, null),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.None),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.None),
+	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.None),
     };
 
     private Item? SelectedItem
@@ -31,40 +33,57 @@ public class ToolUsage : MonoBehaviour
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] GameObject Hand;
 
+    private InputAction useItemAction;
+
+    void Awake()
+    {
+        useItemAction = InputActions.FindAction("Interact");
+    }
+
+
     // Update is called once per frame
     void Update()
     {
+
+        // Attempt To Use Item In Hand
+        if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
+        {
+            interactionManager.AttemptToolUse();
+        }
+
+        
+        // Manage Inventory Item Selection
         int? toSelect = GetItemToSelect();
         if (toSelect is null || toSelect < 0 || toSelect > 3)
-	{
+	    {
             return;
         }
 
         if (toSelect == SelectedItemIndex)
-	{
+	    {
             SelectedItemIndex = null;
             SpawnItem();
             return;
         }
 
         SelectedItemIndex = toSelect;
-	SpawnItem();
+	    SpawnItem();
     }
 
     int? GetItemToSelect()
     {
         int index = 0;
         foreach (var Item in Items)
-	{
-            if (InputActions.FindAction(Item.Action).WasPressedThisFrame())
 	    {
+            if (InputActions.FindAction(Item.Action).WasPressedThisFrame())
+	        {
                 return index;
             }
             index++;
         }
         var scroll = InputActions.FindAction("Tool Scroll").ReadValue<float>();
         if (scroll > 0)
-	{
+	    {
             return SelectedItemIndex + 1;
         }
         if (scroll < 0)
@@ -80,10 +99,12 @@ public class ToolUsage : MonoBehaviour
         {
             Destroy(SpawnedItem);
             SpawnedItem = null;
+            interactionManager.interactionType = ObjectInteractionType.None;
         }
         if (SelectedItem is Item Selected)
-	{
-            SpawnedItem = Instantiate(Selected.ItemObject, Hand.GetComponent<Transform>());
+	    {
+            SpawnedItem = Instantiate(Selected.ItemObject, Hand.transform);
+            interactionManager.interactionType = Selected.objectInteractionType;
         }
     }
 
@@ -99,15 +120,17 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public int MaxUses;
         [SerializeField] public int UsesLeft;
         [SerializeField] public GameObject ItemObject;
+        [field: SerializeField] public ObjectInteractionType objectInteractionType { get; private set; }
 
         public bool IsEmpty => UsesLeft < 1;
 
-        public Item(string name, string action, int? maxUses, GameObject item) {
+        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit) {
             Name = name;
             Action = action;
             MaxUses = maxUses ?? 0;
             UsesLeft = maxUses ?? 0;
             ItemObject = item;
+            objectInteractionType = oit;
         }
     };
 }
