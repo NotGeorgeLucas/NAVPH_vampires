@@ -33,9 +33,26 @@ public class ToolUsage : MonoBehaviour
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] GameObject Hand;
 
+    private InputAction useItemAction;
+
+    void Awake()
+    {
+        useItemAction = InputActions.FindAction("Interact");
+    }
+
+
     // Update is called once per frame
     void Update()
     {
+
+        // Attempt To Use Item In Hand
+        if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
+        {
+            interactionManager.AttemptToolUse();
+        }
+
+        
+        // Manage Inventory Item Selection
         int? toSelect = GetItemToSelect();
         if (toSelect is null || toSelect < 0 || toSelect > 3)
 	    {

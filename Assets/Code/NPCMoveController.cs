@@ -50,7 +50,7 @@ public class NPCMoveController : MonoBehaviour
         if (ap != null)
         {
             animator.SetBool("isWalking", false);
-            int animID = ap.getNPC_AnimationID(false);
+            int animID = ap.getNPC_AnimationID(traitManager.getIsVampire());
             if (animID != -1)
             {
                 animator.SetInteger("ActivityAnimID", animID);

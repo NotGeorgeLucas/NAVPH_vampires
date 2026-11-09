@@ -1,9 +1,10 @@
 using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
 
 public class InteractionManager : MonoBehaviour
 {
+    [SerializeField] Transform cameraLookSource;
+    [SerializeField] Transform cameraLookTarget;
     private Dictionary<EntityId, (InteractionIndicator ind, ObjectInteractionType type)> loadedInteractionPoints = new();
 
     private ObjectInteractionType _interactionType = ObjectInteractionType.None;
@@ -58,6 +59,61 @@ public class InteractionManager : MonoBehaviour
         {
             if (indicator.type == interactionType) { indicator.ind.Activate(); }
             else { indicator.ind.Deactivate(); }
+        }
+    }
+
+
+    private InteractionIndicator lookedAtObject = null;
+    void FixedUpdate()
+    {
+        List<InteractionIndicator> possibleInteractions = new();
+        foreach(var indicator in loadedInteractionPoints.Values)
+        {
+            if (indicator.type == interactionType)
+            {
+                possibleInteractions.Add(indicator.ind);
+            }
+        }
+
+        if (possibleInteractions.Count > 0)
+        {
+            Vector3 camLookVector = (cameraLookTarget.position - cameraLookSource.position).normalized;
+            InteractionIndicator bestCandidate = null;
+            float bestCandidateValue = float.MinValue;
+            foreach(var indicator in possibleInteractions)
+            {
+                Vector3 camObjectVector = (indicator.transform.position - cameraLookSource.position).normalized;
+                float dot = Vector3.Dot(camLookVector, camObjectVector);
+
+                if (dot > bestCandidateValue)
+                {
+                    bestCandidateValue = dot;
+                    bestCandidate = indicator;
+                }
+            }
+
+            if (bestCandidate != null)
+            {
+                lookedAtObject = bestCandidate;
+                lookedAtObject.SetMainLookObject();
+                possibleInteractions.Remove(bestCandidate);
+                foreach(var indicator in possibleInteractions)
+                {
+                    indicator.SetNonMainLookObject();
+                }
+            }
+        } else
+        {
+            lookedAtObject = null;
+        }
+    }
+
+
+    public void AttemptToolUse()
+    {
+        if (lookedAtObject != null)
+        {
+            lookedAtObject.UseInteractionPoint();
         }
     }
 }
