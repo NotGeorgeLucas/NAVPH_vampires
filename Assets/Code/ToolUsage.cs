@@ -7,10 +7,10 @@ public class ToolUsage : MonoBehaviour
 {
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null),
-	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null),
-	new Item("Stake", "Select Stake", null, null),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.None),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.None),
+	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.None),
     };
 
     private Item? SelectedItem
@@ -99,15 +99,17 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public int MaxUses;
         [SerializeField] public int UsesLeft;
         [SerializeField] public GameObject ItemObject;
+        [field: SerializeField] ObjectInteractionType objectInteractionType { get; set; }
 
         public bool IsEmpty => UsesLeft < 1;
 
-        public Item(string name, string action, int? maxUses, GameObject item) {
+        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit) {
             Name = name;
             Action = action;
             MaxUses = maxUses ?? 0;
             UsesLeft = maxUses ?? 0;
             ItemObject = item;
+            objectInteractionType = oit;
         }
     };
 }

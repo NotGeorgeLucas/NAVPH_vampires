@@ -8,6 +8,7 @@ public class NPCMoveController : MonoBehaviour
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
     [SerializeField] Animator animator;
+    [SerializeField] TraitManager traitManager;
 
 
     private int ActivityIndex = 0;
@@ -56,7 +57,7 @@ public class NPCMoveController : MonoBehaviour
                 animator.SetTrigger("ActivityStart");
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
-            float waitTime = ap.getActivityDuration();
+            float waitTime = ap.getActivityDuration(traitManager.getIsVampire());
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
         } else
