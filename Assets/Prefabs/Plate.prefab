@@ -194,8 +194,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30f97395aba1d89dbb277ee4363adf8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  tamperEffectObject: {fileID: 0}
-  <objectType>k__BackingField: 0
+  interactEffectObject: {fileID: 0}
+  TriggerAnimation: 0
+  animator: {fileID: 0}
+  <InteractionType>k__BackingField: 2
 --- !u!1 &1085238379429547978
 GameObject:
   m_ObjectHideFlags: 0
@@ -300,8 +302,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30f97395aba1d89dbb277ee4363adf8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  tamperEffectObject: {fileID: 0}
-  <objectType>k__BackingField: 0
+  interactEffectObject: {fileID: 0}
+  TriggerAnimation: 0
+  animator: {fileID: 0}
+  <InteractionType>k__BackingField: 2
 --- !u!1 &1729997761903256326
 GameObject:
   m_ObjectHideFlags: 0
@@ -563,8 +567,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30f97395aba1d89dbb277ee4363adf8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  tamperEffectObject: {fileID: 2426058266693525448}
-  <objectType>k__BackingField: 0
+  interactEffectObject: {fileID: 2426058266693525448}
+  TriggerAnimation: 0
+  animator: {fileID: 0}
+  <InteractionType>k__BackingField: 0
 --- !u!1 &6692540847109794245
 GameObject:
   m_ObjectHideFlags: 0
@@ -673,7 +679,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1729924008842609556, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1729924008842609556, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_LocalPosition.z

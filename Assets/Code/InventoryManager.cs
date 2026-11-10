@@ -34,10 +34,13 @@ public class ToolUsage : MonoBehaviour
     [SerializeField] GameObject Hand;
 
     private InputAction useItemAction;
+    private InputAction attackAction;
+    private float holdTime = 0f;
 
     void Awake()
     {
         useItemAction = InputActions.FindAction("Interact");
+        attackAction = InputActions.FindAction("Attack");
     }
 
 
@@ -49,6 +52,19 @@ public class ToolUsage : MonoBehaviour
         if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
         {
             interactionManager.AttemptToolUse();
+        } else
+        {
+            if (attackAction.IsPressed())
+            {
+                holdTime += Time.deltaTime;
+                if (holdTime >= 1f)
+                {
+                    interactionManager.AttemptToolUse();
+                }
+            } else
+            {
+                holdTime = 0f;
+            }
         }
 
         

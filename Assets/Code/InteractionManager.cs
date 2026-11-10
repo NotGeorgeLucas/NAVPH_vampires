@@ -57,6 +57,9 @@ public class InteractionManager : MonoBehaviour
     {
         foreach(var indicator in loadedInteractionPoints.Values)
         {
+            // Special case: can kill with no held tools
+            if (indicator.type == ObjectInteractionType.Kill && interactionType == ObjectInteractionType.None) { indicator.ind.Activate(); }
+            
             if (indicator.type == interactionType) { indicator.ind.Activate(); }
             else { indicator.ind.Deactivate(); }
         }
