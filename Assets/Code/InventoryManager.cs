@@ -15,6 +15,13 @@ public class ToolUsage : MonoBehaviour
 	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.None),
     };
 
+
+    void Start()
+    {
+        interactionManager.interactionType = ObjectInteractionType.None;
+    }
+
+
     private Item? SelectedItem
     {
         get {
@@ -115,10 +122,13 @@ public class ToolUsage : MonoBehaviour
         {
             Destroy(SpawnedItem);
             SpawnedItem = null;
-            interactionManager.interactionType = ObjectInteractionType.None;
         }
+
+        // Always reset first, so empty hands => None
+        interactionManager.interactionType = ObjectInteractionType.None;
+
         if (SelectedItem is Item Selected)
-	    {
+        {
             SpawnedItem = Instantiate(Selected.ItemObject, Hand.transform);
             interactionManager.interactionType = Selected.objectInteractionType;
         }

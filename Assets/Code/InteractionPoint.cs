@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public enum ObjectInteractionType
 {
@@ -15,6 +16,9 @@ public class NPCInteractionPoint : MonoBehaviour
 
     [SerializeField] Animator animator; 
     [field: SerializeField] public ObjectInteractionType InteractionType { get; private set; } = ObjectInteractionType.None;
+
+    public UnityEvent onUsageCall;
+
     private bool _isUsed = false;
     public bool IsUsed
     {
@@ -37,6 +41,10 @@ public class NPCInteractionPoint : MonoBehaviour
         if (TriggerAnimation && animator != null && _isUsed)
         {
             animator.SetTrigger("OnInteraction");
+        }
+        if (_isUsed)
+        {
+            onUsageCall?.Invoke();
         }
     }
 
