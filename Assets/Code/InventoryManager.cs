@@ -9,10 +9,10 @@ public class ToolUsage : MonoBehaviour
 
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.None),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.None),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.Unset),
 	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
-	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.None),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill),
     };
 
 

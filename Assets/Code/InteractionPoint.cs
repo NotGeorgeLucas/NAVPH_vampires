@@ -5,14 +5,13 @@ public enum ObjectInteractionType
 {
     Cutlery,
     Kill,
-    None
+    None,
+    Unset
 }
 
 public class NPCInteractionPoint : MonoBehaviour
 {
-    [SerializeField] GameObject interactEffectObject;
     [SerializeField] bool TriggerAnimation = false;
-    [SerializeField] bool hideOnUsage = true;
 
     [SerializeField] Animator animator; 
     [field: SerializeField] public ObjectInteractionType InteractionType { get; private set; } = ObjectInteractionType.None;
@@ -33,10 +32,6 @@ public class NPCInteractionPoint : MonoBehaviour
 
     private void OnUsageUpdate()
     {
-        if(interactEffectObject != null && hideOnUsage)
-        {
-            interactEffectObject.SetActive(_isUsed);
-        }
 
         if (TriggerAnimation && animator != null && _isUsed)
         {

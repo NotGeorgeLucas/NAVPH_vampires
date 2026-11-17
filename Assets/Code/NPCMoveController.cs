@@ -9,6 +9,7 @@ public class NPCMoveController : MonoBehaviour
     [SerializeField] Transform[] ActivityPoints;
     [SerializeField] Animator animator;
     [SerializeField] TraitManager traitManager;
+    [SerializeField] GameObject interactionEffect;
 
     private bool isDead = false;
     private int ActivityIndex = 0;
@@ -107,6 +108,7 @@ public class NPCMoveController : MonoBehaviour
     {
         isDead = true;
         agent.isStopped = true;
+        interactionEffect.SetActive(false);
         Debug.Log("I killed em, yeah");
     }
 }
