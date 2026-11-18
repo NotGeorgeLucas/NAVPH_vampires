@@ -9,11 +9,18 @@ public class ToolUsage : MonoBehaviour
 
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.None),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.None),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.Unset),
 	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
-	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.None),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill),
     };
+
+
+    void Start()
+    {
+        interactionManager.interactionType = ObjectInteractionType.None;
+    }
+
 
     private Item? SelectedItem
     {
@@ -34,10 +41,13 @@ public class ToolUsage : MonoBehaviour
     [SerializeField] GameObject Hand;
 
     private InputAction useItemAction;
+    private InputAction attackAction;
+    private float holdTime = 0f;
 
     void Awake()
     {
         useItemAction = InputActions.FindAction("Interact");
+        attackAction = InputActions.FindAction("Attack");
     }
 
 
@@ -49,6 +59,19 @@ public class ToolUsage : MonoBehaviour
         if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
         {
             interactionManager.AttemptToolUse();
+        } else
+        {
+            if (attackAction.IsPressed())
+            {
+                holdTime += Time.deltaTime;
+                if (holdTime >= 1f)
+                {
+                    interactionManager.AttemptToolUse();
+                }
+            } else
+            {
+                holdTime = 0f;
+            }
         }
 
         
@@ -99,10 +122,13 @@ public class ToolUsage : MonoBehaviour
         {
             Destroy(SpawnedItem);
             SpawnedItem = null;
-            interactionManager.interactionType = ObjectInteractionType.None;
         }
+
+        // Always reset first, so empty hands => None
+        interactionManager.interactionType = ObjectInteractionType.None;
+
         if (SelectedItem is Item Selected)
-	    {
+        {
             SpawnedItem = Instantiate(Selected.ItemObject, Hand.transform);
             interactionManager.interactionType = Selected.objectInteractionType;
         }

@@ -12,7 +12,7 @@ public class InteractionIndicator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        interactionType = interactionPoint.objectType;
+        interactionType = interactionPoint.InteractionType;
         SetNonMainLookObject();
         interactionIndicator.SetActive(false);
     }
@@ -46,6 +46,6 @@ public class InteractionIndicator : MonoBehaviour
 
     public void UseInteractionPoint()
     {
-        interactionPoint.Tamper();
+        interactionPoint.Interact();
     }
 }

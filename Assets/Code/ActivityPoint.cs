@@ -17,7 +17,7 @@ public class ActivityPoint : MonoBehaviour
     {
         if (isVampire)
         {
-            if(interactionPoint && interactionPoint.IsTampered)
+            if(interactionPoint && interactionPoint.IsUsed)
             {
                 return vampActivityDuration;
             }
@@ -29,7 +29,7 @@ public class ActivityPoint : MonoBehaviour
     {
         if (isVampire)
         {
-            if(interactionPoint && interactionPoint.IsTampered)
+            if(interactionPoint && interactionPoint.IsUsed)
             {
                 return vampAnimationID;
             }

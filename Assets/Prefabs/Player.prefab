@@ -135,13 +135,13 @@ MonoBehaviour:
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1909156039866217069, guid: 91e2f01fe89b3407197d4bdb66b61aa1, type: 3}
-    <objectInteractionType>k__BackingField: 1
+    <objectInteractionType>k__BackingField: 3
   - Name: Garlic Perfume
     Action: Select Garlic Perfume
     MaxUses: 10
     UsesLeft: 10
     ItemObject: {fileID: 2197553028344309489, guid: 34bf9ab725140b58eba65cb932166990, type: 3}
-    <objectInteractionType>k__BackingField: 1
+    <objectInteractionType>k__BackingField: 3
   - Name: Silver Cutlery
     Action: Select Silver Cutlery
     MaxUses: 5
@@ -450,7 +450,7 @@ Transform:
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
   m_LocalRotation: {x: 0.06440182, y: 0.93283683, z: 0.28503332, w: -0.21076971}
-  m_LocalPosition: {x: 2.0691638, y: -0.3014336, z: 3.241475}
+  m_LocalPosition: {x: -0.40083635, y: -0.8184336, z: -11.488524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
