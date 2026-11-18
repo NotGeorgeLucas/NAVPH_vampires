@@ -9,8 +9,9 @@ public class NPCMoveController : MonoBehaviour
     [SerializeField] Transform[] ActivityPoints;
     [SerializeField] Animator animator;
     [SerializeField] TraitManager traitManager;
+    [SerializeField] GameObject interactionEffect;
 
-
+    private bool isDead = false;
     private int ActivityIndex = 0;
     void Start()
     {
@@ -30,6 +31,8 @@ public class NPCMoveController : MonoBehaviour
 
     private void StartMovement()
     {
+        if (isDead) return;
+
         agent.SetDestination(ActivityPoints[ActivityIndex].position);
         isMoving = true;
         isReadyToMove = false;
@@ -83,9 +86,6 @@ public class NPCMoveController : MonoBehaviour
     private bool isReadyToMove = true;
     void Update()
     {
-        FollowAnimator();
-
-
         // Only act once the agent has finished its current path
         if (isMoving)
         {
@@ -104,13 +104,11 @@ public class NPCMoveController : MonoBehaviour
     }
 
 
-    void FollowAnimator()
+    public void Kill()
     {
-        AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
-
-        if (stateInfo.IsName("Idle"))
-        {
-            animator.SetInteger("ActivityAnimID", 0);
-        }
+        isDead = true;
+        agent.isStopped = true;
+        interactionEffect.SetActive(false);
+        Debug.Log("I killed em, yeah");
     }
 }
