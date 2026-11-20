@@ -1832,6 +1832,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 3.241475
       objectReference: {fileID: 0}
+    - target: {fileID: 4457944633350777995, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: NpcLayer.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
       value: Player

@@ -237,6 +237,7 @@ GameObject:
   - component: {fileID: 8233828083301911009}
   - component: {fileID: 6624014203827942703}
   - component: {fileID: 2710818280456206083}
+  - component: {fileID: 290407201280189381}
   m_Layer: 6
   m_Name: NPC
   m_TagString: Untagged
@@ -347,6 +348,29 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!136 &290407201280189381
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5980149239918601975}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.20717287
+  m_Height: 1.8303251
+  m_Direction: 1
+  m_Center: {x: 0.002611637, y: 0.91516256, z: 0.032951117}
 --- !u!1 &6025640701846600371
 GameObject:
   m_ObjectHideFlags: 0
