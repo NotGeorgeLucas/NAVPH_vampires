@@ -21,6 +21,8 @@ public class Notebook : MonoBehaviour
         new Color(0.25f, 0.40f, 1.00f),
         new Color(0.70f, 0.30f, 0.90f),
     };
+    [SerializeField] VisualTreeAsset SuspectNoteTemplate;
+    private VisualElement NotesContainer;
     private InputAction NotebookAction;
     private PanelRenderer Renderer;
     private VisualElement NotebookRoot;
@@ -66,6 +68,12 @@ public class Notebook : MonoBehaviour
         tab.focusable = false;
         tab.clicked += ToggleNotebook;
         MessageLabel = root.Q<Label>("notebook-message");
+
+        NotesContainer = root.Q<VisualElement>("notebook-notes");
+        foreach (NotebookSuspectNote note in Notes)
+        {
+            CreateNoteUi(note);
+        }
     }
 
     private void ToggleNotebook()
@@ -122,6 +130,7 @@ public class Notebook : MonoBehaviour
 
         NotebookSuspectNote suspectNote = new NotebookSuspectNote{ Npc = npc, ColorIndex = colorIndex };
         Notes.Add(suspectNote);
+        CreateNoteUi(suspectNote);
         Debug.Log("Added " + npc.name + ", color " + colorIndex + ", notes: " + Notes.Count);
     }
 
@@ -163,4 +172,50 @@ public class Notebook : MonoBehaviour
             .Execute(() => MessageLabel.RemoveFromClassList("visible"))
             .StartingIn(2000);
     }
+
+    private void CreateNoteUi(NotebookSuspectNote note)
+    {
+        VisualElement ui = SuspectNoteTemplate.Instantiate();
+
+        ui.Q<VisualElement>("color-strip").style.backgroundColor = Palette[note.ColorIndex];
+        ui.Q<Label>("title").text = "Suspect " + (note.ColorIndex + 1);
+
+        VisualElement traits = ui.Q<VisualElement>("traits");
+        foreach (Trait trait in System.Enum.GetValues(typeof(Trait)))
+        {
+            Toggle toggle = new Toggle();
+            toggle.text = TraitLabel(trait);
+            toggle.focusable = false;
+            toggle.value = note.Traits.Contains(trait);
+            toggle.RegisterValueChangedCallback(evt =>
+            {
+                if (evt.newValue) note.Traits.Add(trait);
+                else note.Traits.Remove(trait);
+            });
+            traits.Add(toggle);
+        }
+
+        Button deleteButton = ui.Q<Button>("delete-button");
+        deleteButton.focusable = false;
+        deleteButton.clicked += () => RemoveSuspectNote(note);
+
+        note.Ui = ui;
+        NotesContainer.Add(ui);
+    }
+
+    private void RemoveSuspectNote(NotebookSuspectNote note)
+    {
+        Notes.Remove(note);
+        note.Ui?.RemoveFromHierarchy();
+    }
+
+    private static string TraitLabel(Trait trait) => trait switch
+    {
+        Trait.Fangs => "Fangs",
+        Trait.PaleSkin => "Pale skin",
+        Trait.NoReflection => "No reflection",
+        Trait.GarlicReaction => "Reacts to garlic",
+        Trait.SilverReaction => "Reacts to silver",
+        _ => trait.ToString()
+    };
 }

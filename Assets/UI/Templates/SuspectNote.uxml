@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" class="suspect-note">
+        <ui:VisualElement name="color-strip" class="suspect-note_strip"/>
+        <ui:VisualElement class="suspect-note_body">
+            <ui:VisualElement class="suspect-note_header">
+                <ui:Label text="Suspect" name="title" class="suspect-note_title"/>
+                <ui:Button text="X" name="delete-button" class="suspect-note_delete"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="traits" class="suspect-note_traits"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

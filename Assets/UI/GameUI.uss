@@ -82,3 +82,54 @@
 .notebook-message.visible {
     display: flex;
 }
+
+.notebook-notes {
+    flex-grow: 1;
+}
+
+.suspect-note {
+    flex-direction: row;
+    margin-top: 4px;
+    margin-right: 4px;
+    margin-bottom: 4px;
+    margin-left: 4px;
+}
+
+.suspect-note_strip {
+    width: 8px;
+}
+
+.suspect-note_body {
+    flex-grow: 1;
+    padding-top: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+}
+
+.suspect-note_header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.suspect-note_title {
+    -unity-font-style: bold;
+    -unity-text-outline-color: rgb(40, 42, 200);
+}
+
+.suspect-note_delete {
+    width: 20px;
+    height: 20px;
+}
+
+.suspect-note_traits {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.suspect-note_traits .unity-toggle__text {
+    color: rgb(60, 32, 20);
+    font-size: 12px;
+    margin-right: 6px;
+}

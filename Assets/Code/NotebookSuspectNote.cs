@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public enum Trait
 {
@@ -16,4 +17,5 @@ public class NotebookSuspectNote
     public int ColorIndex;
     public HashSet<Trait> Traits = new HashSet<Trait>();
     public GameObject Marker;
+    public VisualElement Ui;
 }

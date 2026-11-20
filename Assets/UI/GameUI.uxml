@@ -5,6 +5,7 @@
         <ui:VisualElement name="notebook" class="notebook" style="flex-grow: 1;">
             <ui:Button text="NOTEBOOK" name="notebook-tab" style="height: 216px; width: 26px; white-space: normal; font-size: 13px; -unity-font-style: normal; text-overflow: clip;"/>
             <ui:VisualElement name="notebook-page" class="notebook-page" style="flex-grow: 1;">
+                <ui:ScrollView name="notebook-notes" class="notebook-notes"/>
                 <ui:Label text="Label" name="notebook-message" class="notebook-message"/>
             </ui:VisualElement>
         </ui:VisualElement>

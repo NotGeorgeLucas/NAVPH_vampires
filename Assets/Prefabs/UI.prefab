@@ -119,3 +119,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Notebook
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   CameraInput: {fileID: 0}
+  NpcLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  TimeScaleWhenOpen: 0
+  Palette:
+  - {r: 0.9, g: 0.2, b: 0.2, a: 1}
+  - {r: 1, g: 0.6, b: 0.1, a: 1}
+  - {r: 1, g: 0.9, b: 0.2, a: 1}
+  - {r: 0.3, g: 0.8, b: 0.3, a: 1}
+  - {r: 0.2, g: 0.8, b: 0.9, a: 1}
+  - {r: 0.25, g: 0.4, b: 1, a: 1}
+  - {r: 0.7, g: 0.3, b: 0.9, a: 1}
+  SuspectNoteTemplate: {fileID: 9197481963319205126, guid: 94bf1b669b564a647b87bf31a2070569, type: 3}
