@@ -7,7 +7,7 @@
                 <ui:Button text="F" name="notebook-tab" class="notebook-bookmark notebook-tab"/>
             </ui:VisualElement>
             <ui:VisualElement name="notebook-page" class="notebook-page" style="flex-grow: 1;">
-                <ui:ScrollView name="notebook-notes" class="notebook-notes"/>
+                <ui:VisualElement name="notebook-notes" class="notebook-notes"/>
                 <ui:Label text="Label" name="notebook-message" class="notebook-message"/>
             </ui:VisualElement>
         </ui:VisualElement>
