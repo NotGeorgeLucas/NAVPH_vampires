@@ -21,7 +21,10 @@ public class Notebook : MonoBehaviour
         new Color(0.25f, 0.40f, 1.00f),
         new Color(0.70f, 0.30f, 0.90f),
     };
+    private static readonly string[] RomanNumbers = { "I", "II", "III", "IV", "V", "VI", "VII" };
     [SerializeField] VisualTreeAsset SuspectNoteTemplate;
+    [SerializeField] GameObject MarkerPrefab;
+    [SerializeField] float MarkerHeight = 2.2f;
     private VisualElement NotesContainer;
     private InputAction NotebookAction;
     private PanelRenderer Renderer;
@@ -32,6 +35,8 @@ public class Notebook : MonoBehaviour
     private readonly List<NotebookSuspectNote> Notes = new List<NotebookSuspectNote>();
     private Label MessageLabel;
     private IVisualElementScheduledItem HideMessageTask;
+    private VisualElement BookmarksContainer;
+    private NotebookSuspectNote SelectedNote;
 
     void Awake()
     {
@@ -70,10 +75,14 @@ public class Notebook : MonoBehaviour
         MessageLabel = root.Q<Label>("notebook-message");
 
         NotesContainer = root.Q<VisualElement>("notebook-notes");
+        BookmarksContainer = root.Q<VisualElement>("notebook-bookmarks");
+
         foreach (NotebookSuspectNote note in Notes)
         {
             CreateNoteUi(note);
         }
+
+        SelectNote(SelectedNote);
     }
 
     private void ToggleNotebook()
@@ -103,7 +112,7 @@ public class Notebook : MonoBehaviour
     {
         Vector2 mousePos = Mouse.current.position.ReadValue();
         if (IsPointerOverNotebook(mousePos)) return;
-        
+
         Ray ray = Camera.main.ScreenPointToRay(mousePos);
 
         if (Physics.Raycast(ray, out RaycastHit hit, 100f, NpcLayer, QueryTriggerInteraction.Collide))
@@ -117,8 +126,10 @@ public class Notebook : MonoBehaviour
     }
     private void AddSuspectNote(TraitManager npc)
     {
-        if (FindSuspectNote(npc) != null)
+        NotebookSuspectNote existing = FindSuspectNote(npc);
+        if (existing != null)
         {
+            SelectNote(existing);
             ShowMessage("This person is already in the notebook");
             return;
         }
@@ -132,7 +143,9 @@ public class Notebook : MonoBehaviour
 
         NotebookSuspectNote suspectNote = new NotebookSuspectNote{ Npc = npc, ColorIndex = colorIndex };
         Notes.Add(suspectNote);
+        suspectNote.Marker = CreateMarker(npc, colorIndex);
         CreateNoteUi(suspectNote);
+        SelectNote(suspectNote);
         Debug.Log("Added " + npc.name + ", color " + colorIndex + ", notes: " + Notes.Count);
     }
 
@@ -177,10 +190,9 @@ public class Notebook : MonoBehaviour
 
     private void CreateNoteUi(NotebookSuspectNote note)
     {
-        VisualElement ui = SuspectNoteTemplate.Instantiate();
+        VisualElement ui = SuspectNoteTemplate.Instantiate().Q<VisualElement>(className: "suspect-note");
 
-        ui.Q<VisualElement>("color-strip").style.backgroundColor = Palette[note.ColorIndex];
-        ui.Q<Label>("title").text = "Suspect " + (note.ColorIndex + 1);
+        ui.Q<Label>("title").text = "Suspect " + RomanNumbers[note.ColorIndex];
 
         VisualElement traits = ui.Q<VisualElement>("traits");
         foreach (Trait trait in System.Enum.GetValues(typeof(Trait)))
@@ -201,6 +213,15 @@ public class Notebook : MonoBehaviour
         deleteButton.focusable = false;
         deleteButton.clicked += () => RemoveSuspectNote(note);
 
+        Button bookmark = new Button();
+        bookmark.AddToClassList("notebook-bookmark");
+        bookmark.focusable = false;
+        bookmark.style.backgroundColor = Palette[note.ColorIndex];
+        bookmark.clicked += () => SelectNote(note);
+        note.Bookmark = bookmark;
+        BookmarksContainer.Add(bookmark);
+        bookmark.text = RomanNumbers[note.ColorIndex];
+
         note.Ui = ui;
         NotesContainer.Add(ui);
     }
@@ -209,6 +230,14 @@ public class Notebook : MonoBehaviour
     {
         Notes.Remove(note);
         note.Ui?.RemoveFromHierarchy();
+        note.Bookmark?.RemoveFromHierarchy();
+        if (note.Marker != null) Destroy(note.Marker);
+
+        if (SelectedNote == note)
+        {
+            SelectedNote = null;
+            SelectNote(Notes.Count > 0 ? Notes[Notes.Count - 1] : null);
+        }
     }
 
     private static string TraitLabel(Trait trait) => trait switch
@@ -231,5 +260,28 @@ public class Notebook : MonoBehaviour
 
         VisualElement picked = panel.Pick(panelPos);
         return picked != null && (picked == NotebookRoot || NotebookRoot.Contains(picked));
+    }
+    private GameObject CreateMarker(TraitManager npc, int colorIndex)
+    {
+        GameObject marker = Instantiate(MarkerPrefab, npc.transform);
+        marker.transform.localPosition = Vector3.up * MarkerHeight;
+        marker.GetComponent<NotebookMarker>().Setup(Palette[colorIndex], RomanNumbers[colorIndex]);
+        return marker;
+    }
+    private void SelectNote(NotebookSuspectNote note)
+    {
+        if (SelectedNote != null)
+        {
+            SelectedNote.Ui.RemoveFromClassList("selected");
+            SelectedNote.Bookmark.RemoveFromClassList("selected");
+        }
+
+        SelectedNote = note;
+
+        if (note != null)
+        {
+            note.Ui.AddToClassList("selected");
+            note.Bookmark.AddToClassList("selected");
+        }
     }
 }

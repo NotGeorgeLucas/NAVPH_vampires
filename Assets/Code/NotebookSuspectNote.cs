@@ -18,4 +18,5 @@ public class NotebookSuspectNote
     public HashSet<Trait> Traits = new HashSet<Trait>();
     public GameObject Marker;
     public VisualElement Ui;
+    public Button Bookmark;
 }
