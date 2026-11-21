@@ -122,7 +122,7 @@ MonoBehaviour:
   NpcLayer:
     serializedVersion: 2
     m_Bits: 64
-  TimeScaleWhenOpen: 0
+  TimeScaleWhenOpen: 0.3
   Palette:
   - {r: 0.9, g: 0.2, b: 0.2, a: 1}
   - {r: 1, g: 0.6, b: 0.1, a: 1}

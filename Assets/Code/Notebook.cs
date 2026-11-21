@@ -50,7 +50,7 @@ public class Notebook : MonoBehaviour
         }
         if (IsOpen && Mouse.current.leftButton.wasPressedThisFrame)
         {
-            TryClickNpc();
+            ClickNpc();
         }
     }
 
@@ -99,9 +99,11 @@ public class Notebook : MonoBehaviour
         }
     }
 
-    private void TryClickNpc()
+    private void ClickNpc()
     {
         Vector2 mousePos = Mouse.current.position.ReadValue();
+        if (IsPointerOverNotebook(mousePos)) return;
+        
         Ray ray = Camera.main.ScreenPointToRay(mousePos);
 
         if (Physics.Raycast(ray, out RaycastHit hit, 100f, NpcLayer, QueryTriggerInteraction.Collide))
@@ -218,4 +220,16 @@ public class Notebook : MonoBehaviour
         Trait.SilverReaction => "Reacts to silver",
         _ => trait.ToString()
     };
+
+    private bool IsPointerOverNotebook(Vector2 screenPos)
+    {
+        IPanel panel = NotebookRoot.panel;
+        if (panel == null) return false;
+
+        Vector2 flipped = new Vector2(screenPos.x, Screen.height - screenPos.y);
+        Vector2 panelPos = RuntimePanelUtils.ScreenToPanel(panel, flipped);
+
+        VisualElement picked = panel.Pick(panelPos);
+        return picked != null && (picked == NotebookRoot || NotebookRoot.Contains(picked));
+    }
 }
