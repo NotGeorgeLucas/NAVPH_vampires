@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 497455103599463266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.744, y: 0.044, z: 0.459}
+  m_LocalPosition: {x: 0.744, y: 0.044, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -221,8 +221,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.06440183, y: 0.93283683, z: 0.28503332, w: -0.21076973}
-  m_LocalPosition: {x: 2.0691638, y: -0.30143356, z: 3.2414756}
+  m_LocalRotation: {x: -0.22575022, y: -0.2763627, z: -0.066958144, w: 0.93176025}
+  m_LocalPosition: {x: 1.8014076, y: 0.05538833, z: -1.625716}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -294,18 +294,18 @@ MonoBehaviour:
   Radius: 5
   Orbits:
     Top:
-      Radius: 1.5
-      Height: 1.75
+      Radius: 1.18
+      Height: 1.31
     Center:
-      Radius: 3.5
-      Height: 1
+      Radius: 2.3
+      Height: 0.36
     Bottom:
-      Radius: 3
-      Height: -0.4
+      Radius: 1.7
+      Height: -0.02
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -154.5337
+    Value: -33.041008
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -315,7 +315,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: -8.373214
+    Value: -3.5927086
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -449,8 +449,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.06440182, y: 0.93283683, z: 0.28503332, w: -0.21076971}
-  m_LocalPosition: {x: -0.40083635, y: -0.8184336, z: -11.488524}
+  m_LocalRotation: {x: -0.2258445, y: -0.27635592, z: -0.06698611, w: 0.9317374}
+  m_LocalPosition: {x: -0.6651232, y: -0.4616117, z: -16.36105}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
