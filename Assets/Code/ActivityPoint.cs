@@ -36,4 +36,10 @@ public class ActivityPoint : MonoBehaviour
         }
         return NPC_AnimationID;
     }
+
+
+    public Transform getAnimationViewPoint()
+    {
+        return interactionPoint.transform;
+    }
 }

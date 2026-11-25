@@ -43,6 +43,39 @@ public class NPCMoveController : MonoBehaviour
     }
 
 
+    public void RotateToTarget(Quaternion targetRot, float duration)
+    {
+        StartCoroutine(RotateRoutine(targetRot, duration));
+    }
+
+    IEnumerator RotateRoutine(Quaternion targetRot, float duration)
+    {
+        Quaternion startRot = transform.rotation;
+
+        if (duration <= 0f)
+        {
+            transform.rotation = targetRot;
+            yield break;
+        }
+
+        float t = 0f;
+        while (t < 1f)
+        {
+            Debug.Log("Bananas Ro Tat E");
+            t += Time.deltaTime / duration;
+            transform.rotation = Quaternion.Slerp(startRot, targetRot, t);
+            yield return null;
+        }
+        transform.rotation = targetRot;
+    }
+
+
+    private float getRotationTargetAngle(Transform targetView)
+    {
+        return targetView.rotation.y - transform.rotation.y;
+    }
+
+
     private void onMovementStop()
     {
         GameObject ActivityObject = ActivityPoints[ActivityIndex].gameObject;
@@ -56,6 +89,16 @@ public class NPCMoveController : MonoBehaviour
             int animID = ap.getNPC_AnimationID(traitManager.getIsVampire());
             if (animID != -1)
             {
+                Transform viewPoint = ap.getAnimationViewPoint();
+                Vector3 dir = viewPoint.position - transform.position;
+                dir.y = 0f;
+                
+                if (dir.sqrMagnitude > 0.0001f)
+                {
+                    Quaternion targetRot = Quaternion.LookRotation(dir);
+                    RotateToTarget(targetRot, 0.3f);
+                }
+
                 animator.SetInteger("ActivityAnimID", animID);
                 animator.SetTrigger("ActivityStart");
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
