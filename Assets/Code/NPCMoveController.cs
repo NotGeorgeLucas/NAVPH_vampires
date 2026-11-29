@@ -4,10 +4,22 @@ using UnityEngine.AI;
 
 public class NPCMoveController : MonoBehaviour
 {
+    [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
-    [SerializeField] Animator animator;
+    Animator _animator = null;
+    Animator animator()
+    {
+        if (_animator != null)
+        {
+            return _animator;
+        } else
+        {
+            _animator = GetComponentInChildren<Animator>();
+            return _animator;
+        }
+    }
     [SerializeField] TraitManager traitManager;
     [SerializeField] GameObject interactionEffect;
 
@@ -38,8 +50,8 @@ public class NPCMoveController : MonoBehaviour
         isReadyToMove = false;
 
 
-        animator.SetInteger("ActivityAnimID", 0);
-        animator.SetBool("isWalking", true);
+        animator().SetInteger("ActivityAnimID", 0);
+        animator().SetBool("isWalking", true);
     }
 
 
@@ -61,7 +73,6 @@ public class NPCMoveController : MonoBehaviour
         float t = 0f;
         while (t < 1f)
         {
-            Debug.Log("Bananas Ro Tat E");
             t += Time.deltaTime / duration;
             transform.rotation = Quaternion.Slerp(startRot, targetRot, t);
             yield return null;
@@ -85,7 +96,7 @@ public class NPCMoveController : MonoBehaviour
         ActivityPoint ap = ActivityObject.GetComponent<ActivityPoint>();
         if (ap != null)
         {
-            animator.SetBool("isWalking", false);
+            animator().SetBool("isWalking", false);
             int animID = ap.getNPC_AnimationID(traitManager.getIsVampire());
             if (animID != -1)
             {
@@ -99,8 +110,8 @@ public class NPCMoveController : MonoBehaviour
                     RotateToTarget(targetRot, 0.3f);
                 }
 
-                animator.SetInteger("ActivityAnimID", animID);
-                animator.SetTrigger("ActivityStart");
+                animator().SetInteger("ActivityAnimID", animID);
+                animator().SetTrigger("ActivityStart");
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
             float waitTime = ap.getActivityDuration(traitManager.getIsVampire());
