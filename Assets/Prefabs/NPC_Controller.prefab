@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 4731486332347736165}
   - component: {fileID: 1108635020921060008}
   - component: {fileID: 8233828083301911009}
-  - component: {fileID: 6624014203827942703}
   - component: {fileID: 2710818280456206083}
   - component: {fileID: 290407201280189381}
   m_Layer: 6
@@ -54,8 +53,6 @@ MonoBehaviour:
   ActivityPoints:
   - {fileID: 0}
   - {fileID: 0}
-  animator: {fileID: 0}
-  traitManager: {fileID: 6624014203827942703}
   interactionEffect: {fileID: 3991520687100950734}
 --- !u!195 &8233828083301911009
 NavMeshAgent:
@@ -79,21 +76,6 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
---- !u!114 &6624014203827942703
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5980149239918601975}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 84c435b2033568a6cabe223284240a24, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  isVampire: 0
-  hasFangs: 0
-  Fangs: {fileID: 0}
 --- !u!114 &2710818280456206083
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -161,7 +143,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1581989284151968705, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 1729924008842609556, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_LocalScale.x
@@ -217,7 +199,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3803249201937583669, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4497018127902910677, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: interactionPoint
@@ -225,11 +207,11 @@ PrefabInstance:
       objectReference: {fileID: 2710818280456206083}
     - target: {fileID: 7888369272942104930, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 8348535988001574479, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

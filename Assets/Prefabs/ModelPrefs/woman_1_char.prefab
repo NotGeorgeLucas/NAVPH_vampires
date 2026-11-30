@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6797846379955691091
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3485011426144953720}
+  m_Layer: 0
+  m_Name: ToothRoot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3485011426144953720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6797846379955691091}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.0013540003, y: 0.00037999498, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7831392801329549514}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1236237549871532999
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -58,7 +89,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -177525211164632307, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3485011426144953720}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
       insertIndex: -1
@@ -66,6 +100,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1784223959275688790}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1142012163989688679}
   m_SourcePrefab: {fileID: 100100000, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
 --- !u!1 &2154574748898211478 stripped
 GameObject:
@@ -82,7 +119,7 @@ Animator:
   m_GameObject: {fileID: 2154574748898211478}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 38a5e3e56b638cd978fe3e03d4406839, type: 2}
+  m_Controller: {fileID: 9100000, guid: 4c3cbdf90ef57a34998ed5a2a9fac9ae, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -107,8 +144,34 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCRandomizerInferface
   headRenderer: {fileID: 4416888560300877661}
+--- !u!114 &1142012163989688679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2154574748898211478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84c435b2033568a6cabe223284240a24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TraitManager
+  isVampire: 0
+  hasFangs: 0
+  FangsObj: {fileID: 5426558349100100991, guid: 20da1bddc1f6dca9db35fd3f3cc61005, type: 3}
+  FangsRoot: {fileID: 3485011426144953720}
+  hasPaleSkin: 0
+  hasRedEyes: 0
+  headRenderer: {fileID: 4416888560300877661}
+  paleMat: {fileID: 351087997811608467, guid: a72f26ae7f4cc12128ccc32a9c9dc524, type: 3}
+  redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
 --- !u!137 &4416888560300877661 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 3200950194169441434, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+  m_PrefabInstance: {fileID: 1236237549871532999}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7831392801329549514 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -177525211164632307, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   m_PrefabInstance: {fileID: 1236237549871532999}
   m_PrefabAsset: {fileID: 0}

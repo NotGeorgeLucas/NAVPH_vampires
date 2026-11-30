@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 9080642863466221240}
   - component: {fileID: 4497018127902910677}
   - component: {fileID: 5806020897522934931}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: InteractionPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112,7 +112,7 @@ GameObject:
   - component: {fileID: 3408934217729425371}
   - component: {fileID: 2050703309749263574}
   - component: {fileID: 6194816700702164212}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Main
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -200,7 +200,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6801197689774114538}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: InteractionIndicatorRoot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -235,7 +235,7 @@ GameObject:
   - component: {fileID: 2464126130630919238}
   - component: {fileID: 2800669645367839958}
   - component: {fileID: 103873378569850261}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: NonMain
   m_TagString: Untagged
   m_Icon: {fileID: 0}

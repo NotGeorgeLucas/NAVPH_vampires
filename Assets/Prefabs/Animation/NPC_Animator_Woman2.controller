@@ -96,7 +96,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 8363436409549982457, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_Motion: {fileID: 4310329609185455327, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -159,7 +159,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 5866576275671282845, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_Motion: {fileID: 3757268224982703029, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -171,7 +171,7 @@ AnimatorController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: NPC_Animator
+  m_Name: NPC_Animator_Woman2
   serializedVersion: 6
   m_AnimatorParameters:
   - m_Name: isWalking
@@ -283,7 +283,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -7976793610026138345, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_Motion: {fileID: 1578002718728493862, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -310,7 +310,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -4799524434163024911, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_Motion: {fileID: -6993090946979842912, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
