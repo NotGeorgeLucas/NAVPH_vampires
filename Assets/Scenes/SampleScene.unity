@@ -2022,6 +2022,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
+      propertyPath: Faces.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
       propertyPath: 'NPCs.Array.data[0]'
       value: 
       objectReference: {fileID: 161920939}
@@ -2033,6 +2037,10 @@ PrefabInstance:
       propertyPath: 'NPCs.Array.data[2]'
       value: 
       objectReference: {fileID: 1990297523}
+    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
+      propertyPath: 'Faces.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2800000, guid: f0e0fe67381bb8c188210e96aec8c02d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

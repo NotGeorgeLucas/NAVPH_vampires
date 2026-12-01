@@ -13,7 +13,21 @@ public class NPCInteractionPoint : MonoBehaviour
 {
     [SerializeField] bool TriggerAnimation = false;
 
-    [SerializeField] Animator animator; 
+
+    // Overly complicated way to make the reference to an animator accept either e reference or a function
+    public interface IAnimatorProvider { Animator GetAnimator(); }
+    public Object animatorSource;
+    Animator ResolveAnimator()
+    {
+        if (animatorSource is Animator animator)
+            return animator;
+        if (animatorSource is IAnimatorProvider provider)
+            return provider.GetAnimator();
+        return null;
+    }
+    // This whole thing just returns an animator from either a function or an object reference
+
+
     [field: SerializeField] public ObjectInteractionType InteractionType { get; private set; } = ObjectInteractionType.None;
 
     public UnityEvent onUsageCall;
@@ -33,9 +47,10 @@ public class NPCInteractionPoint : MonoBehaviour
     private void OnUsageUpdate()
     {
 
-        if (TriggerAnimation && animator != null && _isUsed)
+        if (TriggerAnimation && animatorSource != null && _isUsed)
         {
-            animator.SetTrigger("OnInteraction");
+            Animator a = ResolveAnimator();
+            if (a != null) a.SetTrigger("OnInteraction");
         }
         if (_isUsed)
         {

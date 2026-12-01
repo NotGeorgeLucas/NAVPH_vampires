@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
-public class NPCMoveController : MonoBehaviour
+public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorProvider
 {
     [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
 
@@ -20,6 +20,7 @@ public class NPCMoveController : MonoBehaviour
             return _animator;
         }
     }
+    public Animator GetAnimator() => animator();
 
     private TraitManager _traitManager;
     private TraitManager traitManager()
@@ -107,7 +108,7 @@ public class NPCMoveController : MonoBehaviour
         if (ap != null)
         {
             animator().SetBool("isWalking", false);
-            int animID = ap.getNPC_AnimationID(traitManager().getIsVampire());
+            int animID = ap.getNPC_AnimationID(traitManager().isVampire);
             if (animID != -1)
             {
                 Transform viewPoint = ap.getAnimationViewPoint();
@@ -124,7 +125,7 @@ public class NPCMoveController : MonoBehaviour
                 animator().SetTrigger("ActivityStart");
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
-            float waitTime = ap.getActivityDuration(traitManager().getIsVampire());
+            float waitTime = ap.getActivityDuration(traitManager().isVampire);
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
         } else

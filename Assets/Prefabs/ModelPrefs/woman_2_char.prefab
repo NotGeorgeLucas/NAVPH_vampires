@@ -28,9 +28,72 @@ Transform:
   m_LocalPosition: {x: -0.0013540003, y: 0.00037999498, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 7252255425181718000}
   m_Father: {fileID: 7397516335906394226}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1113532171178318777
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1176947870209960242}
+    m_Modifications:
+    - target: {fileID: 6961140959491314931, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_Name
+      value: teeth
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+--- !u!4 &7252255425181718000 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7769026560737578569, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
+  m_PrefabInstance: {fileID: 1113532171178318777}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6004908993830607092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -163,7 +226,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TraitManager
   isVampire: 0
   hasFangs: 0
-  FangsObj: {fileID: 5426558349100100991, guid: 20da1bddc1f6dca9db35fd3f3cc61005, type: 3}
+  FangsObj: {fileID: 3580200183532239624, guid: 0339166a5d12920cc85184a317752882, type: 3}
   FangsRoot: {fileID: 1176947870209960242}
   hasPaleSkin: 0
   hasRedEyes: 0

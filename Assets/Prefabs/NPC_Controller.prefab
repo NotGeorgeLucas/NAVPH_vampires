@@ -89,7 +89,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteractionPoint
   TriggerAnimation: 1
-  animator: {fileID: 0}
+  animatorSource: {fileID: 1108635020921060008}
   <InteractionType>k__BackingField: 1
   onUsageCall:
     m_PersistentCalls:
