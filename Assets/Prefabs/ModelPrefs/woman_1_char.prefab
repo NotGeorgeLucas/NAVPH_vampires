@@ -163,7 +163,7 @@ MonoBehaviour:
   hasPaleSkin: 0
   hasRedEyes: 0
   headRenderer: {fileID: 4416888560300877661}
-  paleMat: {fileID: 351087997811608467, guid: a72f26ae7f4cc12128ccc32a9c9dc524, type: 3}
+  paleMat: {fileID: 351087997811608467, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
 --- !u!137 &4416888560300877661 stripped
 SkinnedMeshRenderer:
