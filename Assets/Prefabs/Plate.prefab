@@ -195,7 +195,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   TriggerAnimation: 0
-  animator: {fileID: 0}
+  animatorSource: {fileID: 0}
   <InteractionType>k__BackingField: 2
   onUsageCall:
     m_PersistentCalls:
@@ -305,7 +305,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   TriggerAnimation: 0
-  animator: {fileID: 0}
+  animatorSource: {fileID: 0}
   <InteractionType>k__BackingField: 2
   onUsageCall:
     m_PersistentCalls:
@@ -534,7 +534,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7188192704345899286}
   - component: {fileID: 969335141085325384}
-  - component: {fileID: 1094795823346962657}
+  - component: {fileID: 4202943005720318419}
   m_Layer: 0
   m_Name: Plate
   m_TagString: Untagged
@@ -573,14 +573,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   TriggerAnimation: 0
-  animator: {fileID: 0}
+  animatorSource: {fileID: 0}
   <InteractionType>k__BackingField: 0
   onUsageCall:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1094795823346962657}
-        m_TargetAssemblyTypeName: PlateController, Assembly-CSharp
-        m_MethodName: OnUsage
+      - m_Target: {fileID: 4202943005720318419}
+        m_TargetAssemblyTypeName: ModelSwitcher, Assembly-CSharp
+        m_MethodName: Switch
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -590,7 +590,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &1094795823346962657
+--- !u!114 &4202943005720318419
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -599,13 +599,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 4029869484476714711}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 24337067a3fc889c48b1567815d749a7, type: 3}
+  m_Script: {fileID: 11500000, guid: 8c2fd8458403a8440bd6f28a90b27244, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  tamperEffectEnable:
-  - {fileID: 2426058266693525448}
-  tamperEffectDisable:
-  - {fileID: 7305811515752307467}
+  baseModel: {fileID: 0}
+  hideBaseModel: 0
+  showModel: {fileID: 2426058266693525448}
 --- !u!1 &6692540847109794245
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,11 +756,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
---- !u!1 &7305811515752307467 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1581989284151968705, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
-  m_PrefabInstance: {fileID: 8113003843748731082}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7536425133179558750 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1729924008842609556, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}

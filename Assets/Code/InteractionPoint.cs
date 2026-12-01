@@ -44,6 +44,7 @@ public class NPCInteractionPoint : MonoBehaviour
         }
     }
 
+
     private void OnUsageUpdate()
     {
 
