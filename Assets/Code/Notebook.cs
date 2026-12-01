@@ -117,7 +117,7 @@ public class Notebook : MonoBehaviour
 
         if (Physics.Raycast(ray, out RaycastHit hit, 100f, NpcLayer, QueryTriggerInteraction.Collide))
         {
-            TraitManager npc = hit.collider.GetComponentInParent<TraitManager>();
+            TraitManager npc = hit.collider.GetComponentInChildren<TraitManager>();
             if (npc != null)
             {
                 AddSuspectNote(npc);

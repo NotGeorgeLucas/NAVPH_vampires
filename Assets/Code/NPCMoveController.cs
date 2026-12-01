@@ -2,13 +2,36 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
-public class NPCMoveController : MonoBehaviour
+public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorProvider
 {
+    [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
-    [SerializeField] Animator animator;
-    [SerializeField] TraitManager traitManager;
+    Animator _animator = null;
+    Animator animator()
+    {
+        if (_animator != null)
+        {
+            return _animator;
+        } else
+        {
+            _animator = GetComponentInChildren<Animator>();
+            return _animator;
+        }
+    }
+    public Animator GetAnimator() => animator();
+
+    private TraitManager _traitManager;
+    private TraitManager traitManager()
+    {
+        if (_traitManager!=null) {return _traitManager;}
+        else
+        {
+            _traitManager = GetComponentInChildren<TraitManager>();
+            return _traitManager;
+        }
+    }
     [SerializeField] GameObject interactionEffect;
 
     private bool isDead = false;
@@ -38,8 +61,40 @@ public class NPCMoveController : MonoBehaviour
         isReadyToMove = false;
 
 
-        animator.SetInteger("ActivityAnimID", 0);
-        animator.SetBool("isWalking", true);
+        animator().SetInteger("ActivityAnimID", 0);
+        animator().SetBool("isWalking", true);
+    }
+
+
+    public void RotateToTarget(Quaternion targetRot, float duration)
+    {
+        StartCoroutine(RotateRoutine(targetRot, duration));
+    }
+
+    IEnumerator RotateRoutine(Quaternion targetRot, float duration)
+    {
+        Quaternion startRot = transform.rotation;
+
+        if (duration <= 0f)
+        {
+            transform.rotation = targetRot;
+            yield break;
+        }
+
+        float t = 0f;
+        while (t < 1f)
+        {
+            t += Time.deltaTime / duration;
+            transform.rotation = Quaternion.Slerp(startRot, targetRot, t);
+            yield return null;
+        }
+        transform.rotation = targetRot;
+    }
+
+
+    private float getRotationTargetAngle(Transform targetView)
+    {
+        return targetView.rotation.y - transform.rotation.y;
     }
 
 
@@ -52,15 +107,25 @@ public class NPCMoveController : MonoBehaviour
         ActivityPoint ap = ActivityObject.GetComponent<ActivityPoint>();
         if (ap != null)
         {
-            animator.SetBool("isWalking", false);
-            int animID = ap.getNPC_AnimationID(traitManager.getIsVampire());
+            animator().SetBool("isWalking", false);
+            int animID = ap.getNPC_AnimationID(traitManager().isVampire);
             if (animID != -1)
             {
-                animator.SetInteger("ActivityAnimID", animID);
-                animator.SetTrigger("ActivityStart");
+                Transform viewPoint = ap.getAnimationViewPoint();
+                Vector3 dir = viewPoint.position - transform.position;
+                dir.y = 0f;
+                
+                if (dir.sqrMagnitude > 0.0001f)
+                {
+                    Quaternion targetRot = Quaternion.LookRotation(dir);
+                    RotateToTarget(targetRot, 0.3f);
+                }
+
+                animator().SetInteger("ActivityAnimID", animID);
+                animator().SetTrigger("ActivityStart");
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
-            float waitTime = ap.getActivityDuration(traitManager.getIsVampire());
+            float waitTime = ap.getActivityDuration(traitManager().isVampire);
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
         } else
