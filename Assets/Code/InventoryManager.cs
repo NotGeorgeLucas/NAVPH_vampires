@@ -8,13 +8,14 @@ using System;
 public class ToolUsage : MonoBehaviour
 {
     [SerializeField] InteractionManager interactionManager;
+    [SerializeField] SuspicionManager suspicionManager;
 
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.GarlicPerfume),
-	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
-	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset, 3f),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.GarlicPerfume, 30f),
+	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery, 15f),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill, 100f),
     };
 
 
@@ -62,8 +63,9 @@ public class ToolUsage : MonoBehaviour
         {
             bool success = interactionManager.AttemptToolUse();
             if (success)
-	    {
+	        {
                 item.Decrease();
+                suspicionManager.increaseSuspicion(item.SuspicionOnUse);
             }
         } else
         {
@@ -154,20 +156,27 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public GameObject ItemObject;
         [field: SerializeField] public ObjectInteractionType objectInteractionType { get; private set; }
 
+        // This is percentages!!!
+        [SerializeField] float _suspicionOnUse = 20f;
+        public float SuspicionOnUse => _suspicionOnUse;
+
         public bool IsEmpty => MaxUses == 0 || UsesLeft < 1;
 
-        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit) {
+        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit, float suspicion) {
             Name = name;
             Action = action;
             MaxUses = maxUses ?? 0;
             UsesLeft = maxUses ?? 0;
             ItemObject = item;
             objectInteractionType = oit;
+            _suspicionOnUse = suspicion;
         }
 
         public void Decrease()
-	{
+	    {
             UsesLeft -= 1;
         }
+
+
     };
 }

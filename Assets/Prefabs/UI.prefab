@@ -105,6 +105,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Player: {fileID: 0}
+  suspicionBackgroundColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+  suspicionFillColor: {r: 0.2941177, g: 0, b: 0.509804, a: 1}
 --- !u!114 &987154981978566193
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -161,3 +161,18 @@
 .notebook-tab {
     background-color: rgb(106, 31, 13);
 }
+
+.suspicion-container {
+    position: absolute;
+
+    left: 20px;
+    bottom: 20px;
+
+    width: 5%;
+    height: 30%;
+}
+
+.suspicion-meter {
+    width: 100%;
+    height: 100%;
+}
