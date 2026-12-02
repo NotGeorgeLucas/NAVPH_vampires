@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using System;
 
+#nullable enable annotations
+
 public class ToolUsage : MonoBehaviour
 {
     [SerializeField] InteractionManager interactionManager;
@@ -10,7 +12,7 @@ public class ToolUsage : MonoBehaviour
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
 	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.Unset),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.GarlicPerfume),
 	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
 	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill),
     };
@@ -56,9 +58,13 @@ public class ToolUsage : MonoBehaviour
     {
 
         // Attempt To Use Item In Hand
-        if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
+        if (useItemAction.WasPressedThisFrame() && SelectedItem is Item item && !item.IsEmpty)
         {
-            interactionManager.AttemptToolUse();
+            bool success = interactionManager.AttemptToolUse();
+            if (success)
+	    {
+                item.Decrease();
+            }
         } else
         {
             if (attackAction.IsPressed())
@@ -140,7 +146,7 @@ public class ToolUsage : MonoBehaviour
     }
 
     [Serializable]
-    public struct Item {
+    public class Item {
         [SerializeField] public string Name;
         [SerializeField] public string Action;
         [SerializeField] public int MaxUses;
@@ -148,7 +154,7 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public GameObject ItemObject;
         [field: SerializeField] public ObjectInteractionType objectInteractionType { get; private set; }
 
-        public bool IsEmpty => UsesLeft < 1;
+        public bool IsEmpty => MaxUses == 0 || UsesLeft < 1;
 
         public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit) {
             Name = name;
@@ -157,6 +163,11 @@ public class ToolUsage : MonoBehaviour
             UsesLeft = maxUses ?? 0;
             ItemObject = item;
             objectInteractionType = oit;
+        }
+
+        public void Decrease()
+	{
+            UsesLeft -= 1;
         }
     };
 }

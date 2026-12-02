@@ -19,6 +19,12 @@ public class InteractionManager : MonoBehaviour
         }
     }
 
+    [Header("Gameplay Options")]
+    [SerializeField] float GarlicCloudDistance = 1.3f;
+
+    [Header("Config")]
+    [SerializeField] GameObject GarlicCloud;
+
 
     private bool IsUsable(ObjectInteractionType indicatorType)
     {
@@ -116,11 +122,19 @@ public class InteractionManager : MonoBehaviour
     }
 
 
-    public void AttemptToolUse()
+    public bool AttemptToolUse()
     {
-        if (lookedAtObject != null)
+        if (interactionType == ObjectInteractionType.GarlicPerfume)
+	{
+            Vector3 position = gameObject.transform.position + (gameObject.transform.forward * GarlicCloudDistance);
+            Instantiate(GarlicCloud, position, Quaternion.identity);
+            return true;
+        }
+        else if (lookedAtObject != null)
         {
             lookedAtObject.UseInteractionPoint();
+            return true;
         }
+        return false;
     }
 }

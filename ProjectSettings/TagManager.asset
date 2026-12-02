@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Activity
   - NPCModel
+  - Garlic Cloud
   layers:
   - Default
   - TransparentFX
