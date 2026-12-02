@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 290407201280189381}
   m_Layer: 6
   m_Name: NPC_Controller
-  m_TagString: Untagged
+  m_TagString: NPC
   m_Icon: {fileID: 3443629218296621865, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

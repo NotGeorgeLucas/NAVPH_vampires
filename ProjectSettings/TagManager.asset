@@ -5,7 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Activity
-  - NPCModel
+  - NPC
   layers:
   - Default
   - TransparentFX
