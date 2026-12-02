@@ -16,6 +16,17 @@ public class GameUI : MonoBehaviour
     private VisualTreeAsset ItemTemplate;
     private VisualElement ItemContainer;
 
+
+    [Header("Suspicion Meter")]
+
+    private VisualElement SuspicionContainer;
+    private SuspicionMeter suspicionMeter;
+
+    [SerializeField]
+    private Color suspicionBackgroundColor = Color.gray;
+
+    [SerializeField]
+    private Color suspicionFillColor = Color.red;
     void Awake()
     {
 	ItemTemplate = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>("Assets/UI/Templates/Item.uxml");
@@ -53,5 +64,20 @@ public class GameUI : MonoBehaviour
     private void OnUiReload(PanelRenderer panelRenderer, VisualElement root)
     {
         ItemContainer = root.Q<VisualElement>("items");
+
+        SuspicionContainer = root.Q<VisualElement>("SuspicionContainer");
+
+        SuspicionContainer.Clear();
+
+        suspicionMeter = new SuspicionMeter();
+
+        suspicionMeter.BackgroundColor = suspicionBackgroundColor;
+        suspicionMeter.FillColor = suspicionFillColor;
+
+        suspicionMeter.AddToClassList("suspicion-meter");
+
+        SuspicionContainer.Add(suspicionMeter);
+
+        suspicionMeter.Value = 0.65f;
     }
 }

@@ -11,5 +11,6 @@
                 <ui:Label text="Label" name="notebook-message" class="notebook-message"/>
             </ui:VisualElement>
         </ui:VisualElement>
+        <ui:VisualElement name="SuspicionContainer" class="suspicion-container"/>
     </ui:VisualElement>
 </ui:UXML>
