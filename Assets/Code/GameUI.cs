@@ -27,6 +27,19 @@ public class GameUI : MonoBehaviour
 
     [SerializeField]
     private Color suspicionFillColor = Color.red;
+
+    private float _suspicion = 0f;
+    public void SetSuspicion(float value)
+    {
+        _suspicion = Mathf.Clamp01(value);
+
+        if (suspicionMeter != null)
+        {
+            suspicionMeter.Value = _suspicion;
+        }
+    }
+
+
     void Awake()
     {
 	ItemTemplate = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>("Assets/UI/Templates/Item.uxml");
@@ -76,8 +89,6 @@ public class GameUI : MonoBehaviour
 
         suspicionMeter.AddToClassList("suspicion-meter");
 
-        SuspicionContainer.Add(suspicionMeter);
-
-        suspicionMeter.Value = 0.65f;
+        SuspicionContainer.Add(suspicionMeter);suspicionMeter.Value = _suspicion;
     }
 }

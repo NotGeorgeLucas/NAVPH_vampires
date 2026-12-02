@@ -6,27 +6,40 @@ using UnityEngine.UIElements;
 public partial class SuspicionMeter : VisualElement
 {
     private float _value;
+    private float _targetValue;
 
-    // Value is normalized: 0 = empty, 1 = full.
+    private IVisualElementScheduledItem _animation;
+
+    // Higher = faster animation.
+    public float AnimationSpeed { get; set; } = 8f;
     public float Value
     {
-        get => _value;
+        get => _targetValue;
         set
         {
             float newValue = Mathf.Clamp01(value);
 
-            if (Mathf.Approximately(_value, newValue))
+            if (Mathf.Approximately(_targetValue, newValue))
                 return;
 
-            _value = newValue;
-            MarkDirtyRepaint();
+            _targetValue = newValue;
+
+            if (_animation == null)
+            {
+                _animation = schedule
+                    .Execute(AnimateValue)
+                    .Every(16);
+            }
+            else
+            {
+                _animation.Resume();
+            }
         }
     }
 
 
     private Color _backgroundColor = new(0.25f, 0.25f, 0.25f, 0.9f);
     private Color _fillColor = Color.red;
-
     public Color BackgroundColor
     {
         get => _backgroundColor;
@@ -36,7 +49,6 @@ public partial class SuspicionMeter : VisualElement
             MarkDirtyRepaint();
         }
     }
-
     public Color FillColor
     {
         get => _fillColor;
@@ -52,6 +64,7 @@ public partial class SuspicionMeter : VisualElement
     {
         generateVisualContent += GenerateVisualContent;
     }
+
 
     private void GenerateVisualContent(MeshGenerationContext context)
     {
@@ -120,29 +133,38 @@ public partial class SuspicionMeter : VisualElement
         for (int i = 1; i <= activeSegments; i++)
         {
             float t = _value * i / activeSegments;
-
-            Vector2 point = CubicBezier(
-                start,
-                control1,
-                control2,
-                end,
-                t
-            );
-
+            Vector2 point = CubicBezier(start, control1, control2, end, t);
             painter.LineTo(point);
         }
 
         painter.Stroke();
     }
 
-    // Calculates a point on a cubic Bézier curve.
-    private static Vector2 CubicBezier(
-        Vector2 p0,
-        Vector2 p1,
-        Vector2 p2,
-        Vector2 p3,
-        float t
-    )
+
+    private void AnimateValue()
+    {
+        float smoothing = 1f - Mathf.Exp(-AnimationSpeed * Time.unscaledDeltaTime);
+
+        _value = Mathf.Lerp(
+            _value,
+            _targetValue,
+            smoothing
+        );
+
+        // Snap to the target when sufficiently close.
+        if (Mathf.Abs(_value - _targetValue) < 0.001f)
+        {
+            _value = _targetValue;
+            _animation.Pause();
+        }
+
+        MarkDirtyRepaint();
+    }
+
+
+    // Calculates a point on a cubic Bezier curve.
+    // Thanks for PPGSO, this is the second subject where I remember the code from there
+    private static Vector2 CubicBezier(Vector2 p0, Vector2 p1, Vector2 p2, Vector2 p3, float t)
     {
         float u = 1f - t;
 
