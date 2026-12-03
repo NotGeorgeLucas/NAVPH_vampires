@@ -4,7 +4,7 @@ using UnityEngine.AI;
 
 public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorProvider
 {
-    [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
+    [field: SerializeField] public NPCType type {get; private set;} = NPCType.GenericFem;
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;

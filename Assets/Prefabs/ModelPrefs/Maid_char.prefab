@@ -79,6 +79,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6047358945714194716, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 86c5690e5c1fc34eea1271f26a8f81c1, type: 2}
+    - target: {fileID: -4712520548655619250, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3139cf5a9a65093b98ac48f84c431daf, type: 2}
+    - target: {fileID: -1750751895392887937, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b4bf28934eda2f882af9602bb87b2397, type: 2}
     - target: {fileID: 919132149155446097, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
       propertyPath: m_Name
       value: Maid_char
@@ -87,6 +99,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Untagged
       objectReference: {fileID: 0}
+    - target: {fileID: 6848354960390999788, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7eddbcfdfd3c50424924fab665a22f8e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -107,6 +123,11 @@ PrefabInstance:
 --- !u!137 &1792069617392340125 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 6890130381289765221, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_PrefabInstance: {fileID: 5134135194577008120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &2374532441123860103 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -1750751895392887937, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
   m_PrefabInstance: {fileID: 5134135194577008120}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &5440758536715552937 stripped
@@ -148,7 +169,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aee1656d38af0a10fb7a965497a1f28d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCRandomizerInferface
-  headRenderer: {fileID: 1792069617392340125}
+  HeadRenderer: {fileID: 1792069617392340125}
+  MainClothesRenderer: {fileID: 2374532441123860103}
+  SleeveRenderer: {fileID: 8780294442846312118}
+  MainTex:
+  - {fileID: 2800000, guid: 99c47c6860a90ed6faac4cf1e576ba34, type: 3}
+  SleeveTex:
+  - {fileID: 2800000, guid: 81ead7efd426ed81e9bf885345d39d59, type: 3}
 --- !u!114 &7924249930328270306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170,8 +197,17 @@ MonoBehaviour:
   headRenderer: {fileID: 1792069617392340125}
   paleMat: {fileID: 351087997811608467, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
+  SleeveRenderer: {fileID: 8780294442846312118}
+  randomizerInferface: {fileID: 3380938285098989850}
+  SleeveAltTex:
+  - {fileID: 2800000, guid: 81ead7efd426ed81e9bf885345d39d59, type: 3}
 --- !u!4 &8078222079462923951 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -5234448375175369897, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_PrefabInstance: {fileID: 5134135194577008120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &8780294442846312118 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -4712520548655619250, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
   m_PrefabInstance: {fileID: 5134135194577008120}
   m_PrefabAsset: {fileID: 0}

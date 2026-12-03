@@ -60,7 +60,7 @@ public class NPCRandomizer : MonoBehaviour
             GameObject model;
             switch (mc.type)
             {
-                case NPCType.Generic:
+                case NPCType.GenericFem:
                     model = Instantiate(RandomExt.Choice(genericBaseModels), npc.transform);
                     break;
                 case NPCType.Maid:
@@ -75,6 +75,7 @@ public class NPCRandomizer : MonoBehaviour
             TraitManager tm = model.GetComponent<TraitManager>();
             traitManagers.Add(tm);
 
+            ri.SetClothes();
             ri.SetFace(RandomExt.Choice(Faces));
         }
 

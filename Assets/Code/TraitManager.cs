@@ -2,19 +2,24 @@ using UnityEngine;
 
 public class TraitManager : MonoBehaviour
 {
-    public bool isVampire = false;
+    [HideInInspector] public bool isVampire = false;
 
     [Header("Fangs")]
-    public bool hasFangs = false;
+    [HideInInspector] public bool hasFangs = false;
     [SerializeField] GameObject FangsObj;
     [SerializeField] Transform FangsRoot;
 
     [Header("Head & Face")]
-    public bool hasPaleSkin = false;
-    public bool hasRedEyes = false;
+    [HideInInspector] public bool hasPaleSkin = false;
+    [HideInInspector] public bool hasRedEyes = false;
     [SerializeField] Renderer headRenderer;
     [SerializeField] Material paleMat;
     [SerializeField] Texture2D redEyeTex;
+
+    [Header("Sleeves")]
+    [SerializeField] Renderer SleeveRenderer;
+    [SerializeField] NPCRandomizerInferface randomizerInferface;
+    [SerializeField] Texture2D[] SleeveAltTex;
 
     public void ApplyTraits()
     {
@@ -38,6 +43,7 @@ public class TraitManager : MonoBehaviour
         if (hasPaleSkin)
         {
             headRenderer.material = paleMat;
+            SetSleeves(randomizerInferface.ClothesVariantID);
         }
     }
 
@@ -50,6 +56,13 @@ public class TraitManager : MonoBehaviour
         headRenderer.GetPropertyBlock(block, 0);
         block.SetTexture(BaseMap, tex);
         headRenderer.SetPropertyBlock(block, 0);
+    }
+
+
+    public void SetSleeves(int texID)
+    {
+        SleeveRenderer.material.mainTexture = SleeveAltTex[texID];
+        SleeveRenderer.material.color = Color.white;
     }
 
 
