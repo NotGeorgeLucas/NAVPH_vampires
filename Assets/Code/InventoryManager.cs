@@ -3,16 +3,19 @@ using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using System;
 
+#nullable enable annotations
+
 public class ToolUsage : MonoBehaviour
 {
     [SerializeField] InteractionManager interactionManager;
+    [SerializeField] SuspicionManager suspicionManager;
 
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
-	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset),
-	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.Unset),
-	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery),
-	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill),
+	new Item("Mirror", "Select Mirror", null, null, ObjectInteractionType.Unset, 3f),
+	new Item("Garlic Perfume", "Select Garlic Perfume", 10, null, ObjectInteractionType.GarlicPerfume, 30f),
+	new Item("Silver Cutlery", "Select Silver Cutlery", 5, null, ObjectInteractionType.Cutlery, 15f),
+	new Item("Stake", "Select Stake", null, null, ObjectInteractionType.Kill, 100f),
     };
 
 
@@ -56,9 +59,14 @@ public class ToolUsage : MonoBehaviour
     {
 
         // Attempt To Use Item In Hand
-        if (useItemAction.WasPressedThisFrame() && SelectedItem != null)
+        if (useItemAction.WasPressedThisFrame() && SelectedItem is Item item && !item.IsEmpty)
         {
-            interactionManager.AttemptToolUse();
+            bool success = interactionManager.AttemptToolUse();
+            if (success)
+	        {
+                item.Decrease();
+                suspicionManager.increaseSuspicion(item.SuspicionOnUse);
+            }
         } else
         {
             if (attackAction.IsPressed())
@@ -140,7 +148,7 @@ public class ToolUsage : MonoBehaviour
     }
 
     [Serializable]
-    public struct Item {
+    public class Item {
         [SerializeField] public string Name;
         [SerializeField] public string Action;
         [SerializeField] public int MaxUses;
@@ -148,15 +156,27 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public GameObject ItemObject;
         [field: SerializeField] public ObjectInteractionType objectInteractionType { get; private set; }
 
-        public bool IsEmpty => UsesLeft < 1;
+        // This is percentages!!!
+        [SerializeField] float _suspicionOnUse = 20f;
+        public float SuspicionOnUse => _suspicionOnUse;
 
-        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit) {
+        public bool IsEmpty => MaxUses == 0 || UsesLeft < 1;
+
+        public Item(string name, string action, int? maxUses, GameObject item, ObjectInteractionType oit, float suspicion) {
             Name = name;
             Action = action;
             MaxUses = maxUses ?? 0;
             UsesLeft = maxUses ?? 0;
             ItemObject = item;
             objectInteractionType = oit;
+            _suspicionOnUse = suspicion;
         }
+
+        public void Decrease()
+	    {
+            UsesLeft -= 1;
+        }
+
+
     };
 }

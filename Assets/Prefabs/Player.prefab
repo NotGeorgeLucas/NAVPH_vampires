@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 4984110765805633591}
   - component: {fileID: 2637971897912563635}
   - component: {fileID: 1550860174161874175}
+  - component: {fileID: 2628937432321607534}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -129,6 +130,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ToolUsage
   interactionManager: {fileID: 2637971897912563635}
+  suspicionManager: {fileID: 2628937432321607534}
   Items:
   - Name: Mirror
     Action: Select Mirror
@@ -136,24 +138,28 @@ MonoBehaviour:
     UsesLeft: 0
     ItemObject: {fileID: 1909156039866217069, guid: 91e2f01fe89b3407197d4bdb66b61aa1, type: 3}
     <objectInteractionType>k__BackingField: 3
+    suspicionOnUse: 3
   - Name: Garlic Perfume
     Action: Select Garlic Perfume
     MaxUses: 10
     UsesLeft: 10
     ItemObject: {fileID: 2197553028344309489, guid: 34bf9ab725140b58eba65cb932166990, type: 3}
     <objectInteractionType>k__BackingField: 3
+    suspicionOnUse: 30
   - Name: Silver Cutlery
     Action: Select Silver Cutlery
     MaxUses: 5
     UsesLeft: 5
     ItemObject: {fileID: 5364375804097560301, guid: ee97748c0b1d4b6ef9ed34e381fe03d1, type: 3}
     <objectInteractionType>k__BackingField: 0
+    suspicionOnUse: 15
   - Name: Stake
     Action: Select Stake
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1560520792631525544, guid: 859da2ad238f59fe8a651fd6dc74ddb4, type: 3}
     <objectInteractionType>k__BackingField: 1
+    suspicionOnUse: 100
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   Hand: {fileID: 6034650777163426952}
 --- !u!114 &2637971897912563635
@@ -170,6 +176,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   cameraLookSource: {fileID: 2998068150631603326}
   cameraLookTarget: {fileID: 2178157859102253557}
+  GarlicCloudDistance: 1.1
+  GarlicCloud: {fileID: 2617789121327046329, guid: dac8c4e1e62b5395ca3dbdfeaae1af15, type: 3}
 --- !u!136 &1550860174161874175
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -193,6 +201,19 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 1.25}
+--- !u!114 &2628937432321607534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7785861754216003747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af6ed26aae12ca90af280b5e4bc084a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  guiRef: {fileID: 7400048769373031257}
 --- !u!1 &8495865499025002935
 GameObject:
   m_ObjectHideFlags: 0
@@ -221,8 +242,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.22575022, y: -0.2763627, z: -0.066958144, w: 0.93176025}
-  m_LocalPosition: {x: 1.8014076, y: 0.05538833, z: -1.625716}
+  m_LocalRotation: {x: -0.1703892, y: 0.5811302, z: 0.12602054, w: 0.78573155}
+  m_LocalPosition: {x: -1.409765, y: 0.16656935, z: -0.65957445}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -305,7 +326,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -33.041008
+    Value: 72.97318
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -315,7 +336,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: -3.5927086
+    Value: 7.2351956
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -449,8 +470,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.2258445, y: -0.27635592, z: -0.06698611, w: 0.9317374}
-  m_LocalPosition: {x: -0.6651232, y: -0.4616117, z: -16.36105}
+  m_LocalRotation: {x: -0.22583553, y: -0.2763567, z: -0.066983484, w: 0.93173957}
+  m_LocalPosition: {x: -0.6685926, y: -0.4616117, z: -16.355715}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -745,3 +766,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7992319453862656209, guid: 51c9a207ff96d0806aa6f1b6d3b6260f, type: 3}
   m_PrefabInstance: {fileID: 3489965628216672954}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7400048769373031257 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6259044817547184611, guid: 51c9a207ff96d0806aa6f1b6d3b6260f, type: 3}
+  m_PrefabInstance: {fileID: 3489965628216672954}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c383eac9034a7ac698557c0722236896, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'

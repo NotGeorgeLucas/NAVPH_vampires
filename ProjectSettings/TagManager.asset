@@ -5,7 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Activity
-  - NPCModel
+  - NPC
+  - Garlic Cloud
   layers:
   - Default
   - TransparentFX

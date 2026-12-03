@@ -257,11 +257,6 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
---- !u!1 &161920939 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5980149239918601975, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-  m_PrefabInstance: {fileID: 1428912301}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &174429393
 GameObject:
   m_ObjectHideFlags: 0
@@ -439,11 +434,6 @@ Transform:
   - {fileID: 505858297}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &285400965 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5980149239918601975, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-  m_PrefabInstance: {fileID: 2026625261}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &295078961
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1717,11 +1707,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
---- !u!1 &1990297523 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5980149239918601975, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-  m_PrefabInstance: {fileID: 1982840417}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2004100720 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7188192704345899286, guid: ac1d851e5dc74e7caac52a61deae3537, type: 3}
@@ -1766,10 +1751,6 @@ PrefabInstance:
       propertyPath: 'ActivityPoints.Array.data[2]'
       value: 
       objectReference: {fileID: 62422738}
-    - target: {fileID: 2710818280456206083, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-      propertyPath: hideOnUsage
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4731486332347736165, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.6940284
@@ -1810,10 +1791,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5928173169952954806, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5980149239918601975, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_Icon
       value: 
@@ -1821,14 +1798,6 @@ PrefabInstance:
     - target: {fileID: 5980149239918601975, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
       propertyPath: m_Name
       value: NPC2
-      objectReference: {fileID: 0}
-    - target: {fileID: 6624014203827942703, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-      propertyPath: hasFangs
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6624014203827942703, guid: 3179bf4ab854a52809667cc9b09170c6, type: 3}
-      propertyPath: isVampire
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1972,6 +1941,22 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -1.6257153
       objectReference: {fileID: 0}
+    - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.93173957
+      objectReference: {fileID: 0}
+    - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.22583553
+      objectReference: {fileID: 0}
+    - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.2763567
+      objectReference: {fileID: 0}
+    - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.066983484
+      objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.8014075
@@ -2094,30 +2079,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: NPC_Randomizer
       objectReference: {fileID: 0}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: NPCs.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: Faces.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: 'NPCs.Array.data[0]'
-      value: 
-      objectReference: {fileID: 161920939}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: 'NPCs.Array.data[1]'
-      value: 
-      objectReference: {fileID: 285400965}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: 'NPCs.Array.data[2]'
-      value: 
-      objectReference: {fileID: 1990297523}
-    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
-      propertyPath: 'Faces.Array.data[2]'
-      value: 
-      objectReference: {fileID: 2800000, guid: f0e0fe67381bb8c188210e96aec8c02d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

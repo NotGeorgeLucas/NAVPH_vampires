@@ -39,13 +39,18 @@ public class NPCRandomizer : MonoBehaviour
     [SerializeField] int vampireBudget = 1;
     [SerializeField] int redHerringBudget = 1;
 
-    [SerializeField] GameObject[] NPCs;
+    private List<GameObject> NPCs = new List<GameObject>();
     [SerializeField] Texture2D[] Faces;
     [SerializeField] GameObject[] genericBaseModels;
     [SerializeField] GameObject[] maidBaseModels;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        foreach (GameObject npc in GameObject.FindGameObjectsWithTag("NPC"))
+        {
+            NPCs.Add(npc);
+        }
+
         List<TraitManager> traitManagers = new List<TraitManager>();
 
         foreach (GameObject npc in NPCs)

@@ -168,6 +168,25 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         }
     }
 
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.tag == "Garlic Cloud" && traitManager().isVampire)
+        {
+            isMoving = false;
+            isReadyToMove = false;
+            agent.isStopped = true;
+            animator().SetBool("isWalking", false);
+            animator().SetInteger("ActivityAnimID", 2);
+            animator().SetTrigger("ActivityStart");
+            StartCoroutine(WaitForGarlicEnd());
+        }
+    }
+
+    private IEnumerator WaitForGarlicEnd()
+    {
+        yield return WaitForActivity(5); 
+        agent.isStopped = false;
+    }
 
     public void Kill()
     {

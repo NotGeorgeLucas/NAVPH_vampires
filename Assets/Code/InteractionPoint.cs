@@ -6,6 +6,7 @@ public enum ObjectInteractionType
     Cutlery,
     Kill,
     None,
+    GarlicPerfume,
     Unset
 }
 
