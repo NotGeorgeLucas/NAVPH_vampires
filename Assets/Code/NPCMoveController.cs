@@ -33,6 +33,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         }
     }
     [SerializeField] GameObject interactionEffect;
+    [SerializeField] float deathAnimationDelay = 4f;
 
     private bool isDead = false;
     private int ActivityIndex = 0;
@@ -190,11 +191,13 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
 
     public void Kill()
     {
+        if (GameManager.IsOver) return;
+
         isDead = true;
         agent.isStopped = true;
         interactionEffect.SetActive(false);
         Debug.Log("I killed em, yeah");
 
-        GameManager.EndGame(traitManager().isVampire ? GameResult.VampireKilled : GameResult.InnocentKilled);
+        GameManager.EndGame(traitManager().isVampire ? GameResult.VampireKilled : GameResult.InnocentKilled, deathAnimationDelay);
     }
 }

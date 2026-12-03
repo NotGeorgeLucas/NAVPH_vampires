@@ -192,10 +192,8 @@
 
 .suspicion-container {
     position: absolute;
-
     left: 20px;
     bottom: 20px;
-
     width: 5%;
     height: 30%;
 }
@@ -203,4 +201,10 @@
 .suspicion-meter {
     width: 100%;
     height: 100%;
+}
+
+.game-over_button {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(67, 0, 0);
 }
