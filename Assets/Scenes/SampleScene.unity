@@ -505,6 +505,50 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ac1d851e5dc74e7caac52a61deae3537, type: 3}
+--- !u!1 &323571081
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 323571083}
+  - component: {fileID: 323571082}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &323571082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 323571081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d166d2a529726c4a9c3f61c23a9ecf6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+--- !u!4 &323571083
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 323571081}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.63414, y: -6.70502, z: -4.8161}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1963,8 +2007,41 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4359272181323835828, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2226655425824223335}
   m_SourcePrefab: {fileID: 100100000, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+--- !u!114 &2226655425824223333 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4455986869511737146, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+  m_PrefabInstance: {fileID: 2226655425824223332}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89875cdc57c54474a8a74efd9b2a3b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineInputAxisController
+--- !u!1 &2226655425824223334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4359272181323835828, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+  m_PrefabInstance: {fileID: 2226655425824223332}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2226655425824223335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2226655425824223334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d64e42026c71354591b4d8dde7c497b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameOverScreen
+  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  CameraInput: {fileID: 2226655425824223333}
 --- !u!1001 &3595111842482895913
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2138,3 +2215,4 @@ SceneRoots:
   - {fileID: 2026625261}
   - {fileID: 1982840417}
   - {fileID: 3595111842482895913}
+  - {fileID: 323571083}

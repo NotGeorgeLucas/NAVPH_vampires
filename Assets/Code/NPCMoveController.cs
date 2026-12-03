@@ -175,5 +175,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         agent.isStopped = true;
         interactionEffect.SetActive(false);
         Debug.Log("I killed em, yeah");
+
+        GameManager.EndGame(traitManager().isVampire ? GameResult.VampireKilled : GameResult.InnocentKilled);
     }
 }
