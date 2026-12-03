@@ -26,5 +26,8 @@ public class SuspicionManager : MonoBehaviour
         if (value <= 0f) return;
 
         currentSuspicionValue = Mathf.Clamp(currentSuspicionValue + value, 0f, maxSuspicionValue);
+
+        if (currentSuspicionValue >= maxSuspicionValue)
+            GameManager.EndGame(GameResult.SuspicionExceededLimit);
     }
 }

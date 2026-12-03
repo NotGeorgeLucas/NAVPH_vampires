@@ -162,12 +162,38 @@
     background-color: rgb(106, 31, 13);
 }
 
+.game-over {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.859);
+    align-items: center;
+    justify-content: center;
+    display: none;
+}
+
+.game-over.visible {
+    display: flex;
+}
+
+.game-over_title {
+    font-size: 48px;
+    -unity-font-style: bold;
+    color: rgb(209, 0, 0);
+}
+
+.game-over_text {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+}
+
 .suspicion-container {
     position: absolute;
-
     left: 20px;
     bottom: 20px;
-
     width: 5%;
     height: 30%;
 }
@@ -175,4 +201,10 @@
 .suspicion-meter {
     width: 100%;
     height: 100%;
+}
+
+.game-over_button {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(67, 0, 0);
 }

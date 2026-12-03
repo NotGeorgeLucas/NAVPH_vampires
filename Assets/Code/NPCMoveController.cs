@@ -4,7 +4,7 @@ using UnityEngine.AI;
 
 public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorProvider
 {
-    [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
+    [field: SerializeField] public NPCType type {get; private set;} = NPCType.GenericFem;
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
@@ -33,6 +33,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         }
     }
     [SerializeField] GameObject interactionEffect;
+    [SerializeField] float deathAnimationDelay = 4f;
 
     private bool isDead = false;
     private int ActivityIndex = 0;
@@ -190,9 +191,13 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
 
     public void Kill()
     {
+        if (GameManager.IsOver) return;
+
         isDead = true;
         agent.isStopped = true;
         interactionEffect.SetActive(false);
         Debug.Log("I killed em, yeah");
+
+        GameManager.EndGame(traitManager().isVampire ? GameResult.VampireKilled : GameResult.InnocentKilled, deathAnimationDelay);
     }
 }

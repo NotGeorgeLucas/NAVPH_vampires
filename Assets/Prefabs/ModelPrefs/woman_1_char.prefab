@@ -87,6 +87,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Untagged
       objectReference: {fileID: 0}
+    - target: {fileID: 2782453331050221345, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 632a06c0ce52c759b8b343272129eab0, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -104,6 +108,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1142012163989688679}
   m_SourcePrefab: {fileID: 100100000, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+--- !u!137 &536926212357510956 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1609038561435049195, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+  m_PrefabInstance: {fileID: 1236237549871532999}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2154574748898211478 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
@@ -143,7 +152,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aee1656d38af0a10fb7a965497a1f28d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCRandomizerInferface
-  headRenderer: {fileID: 4416888560300877661}
+  HeadRenderer: {fileID: 4416888560300877661}
+  MainClothesRenderer: {fileID: 536926212357510956}
+  SleeveRenderer: {fileID: 6457211761027525894}
+  MainTex:
+  - {fileID: 2800000, guid: a680995c5e9aeac9abe241e786c39455, type: 3}
+  - {fileID: 2800000, guid: 3f4be98548fd691b2b45a2e636f8c927, type: 3}
+  - {fileID: 2800000, guid: fe4980fd57a1568df8a46d4e16627a27, type: 3}
+  SleeveTex:
+  - {fileID: 2800000, guid: 0f73f73a8e55645d79b26a3d076b64eb, type: 3}
+  - {fileID: 2800000, guid: ff6dcd4e99632d307af5ac1e89084ba6, type: 3}
+  - {fileID: 2800000, guid: f18cdd8636d592af6a01fa94b49e1d78, type: 3}
 --- !u!114 &1142012163989688679
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165,9 +184,20 @@ MonoBehaviour:
   headRenderer: {fileID: 4416888560300877661}
   paleMat: {fileID: 351087997811608467, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
+  SleeveRenderer: {fileID: 6457211761027525894}
+  randomizerInferface: {fileID: 1784223959275688790}
+  SleeveAltTex:
+  - {fileID: 2800000, guid: 0f73f73a8e55645d79b26a3d076b64eb, type: 3}
+  - {fileID: 2800000, guid: ff6dcd4e99632d307af5ac1e89084ba6, type: 3}
+  - {fileID: 2800000, guid: f18cdd8636d592af6a01fa94b49e1d78, type: 3}
 --- !u!137 &4416888560300877661 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 3200950194169441434, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+  m_PrefabInstance: {fileID: 1236237549871532999}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &6457211761027525894 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -3982483467335981375, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   m_PrefabInstance: {fileID: 1236237549871532999}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &7831392801329549514 stripped

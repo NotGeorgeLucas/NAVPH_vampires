@@ -138,28 +138,28 @@ MonoBehaviour:
     UsesLeft: 0
     ItemObject: {fileID: 1909156039866217069, guid: 91e2f01fe89b3407197d4bdb66b61aa1, type: 3}
     <objectInteractionType>k__BackingField: 3
-    suspicionOnUse: 3
+    _suspicionOnUse: 3
   - Name: Garlic Perfume
     Action: Select Garlic Perfume
     MaxUses: 10
     UsesLeft: 10
     ItemObject: {fileID: 2197553028344309489, guid: 34bf9ab725140b58eba65cb932166990, type: 3}
     <objectInteractionType>k__BackingField: 3
-    suspicionOnUse: 30
+    _suspicionOnUse: 30
   - Name: Silver Cutlery
     Action: Select Silver Cutlery
     MaxUses: 5
     UsesLeft: 5
     ItemObject: {fileID: 5364375804097560301, guid: ee97748c0b1d4b6ef9ed34e381fe03d1, type: 3}
     <objectInteractionType>k__BackingField: 0
-    suspicionOnUse: 15
+    _suspicionOnUse: 15
   - Name: Stake
     Action: Select Stake
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1560520792631525544, guid: 859da2ad238f59fe8a651fd6dc74ddb4, type: 3}
     <objectInteractionType>k__BackingField: 1
-    suspicionOnUse: 100
+    _suspicionOnUse: 100
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   Hand: {fileID: 6034650777163426952}
 --- !u!114 &2637971897912563635
@@ -348,7 +348,7 @@ MonoBehaviour:
   RadialAxis:
     Value: 1
     Center: 1
-    Range: {x: 1, y: 1}
+    Range: {x: 0.5, y: 1.5}
     Wrap: 0
     Recentering:
       Enabled: 0
@@ -470,8 +470,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.22583553, y: -0.2763567, z: -0.066983484, w: 0.93173957}
-  m_LocalPosition: {x: -0.6685926, y: -0.4616117, z: -16.355715}
+  m_LocalRotation: {x: -0.17038922, y: 0.58113027, z: 0.12602055, w: 0.78573155}
+  m_LocalPosition: {x: -1.409765, y: 0.16656935, z: -0.65957445}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
