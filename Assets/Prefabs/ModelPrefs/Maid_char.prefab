@@ -25,75 +25,12 @@ Transform:
   m_GameObject: {fileID: 4673975106727611194}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.0000000037252899, z: 0.10971526, w: 0.9939631}
-  m_LocalPosition: {x: -0.001241, y: 0.000467, z: 0}
+  m_LocalPosition: {x: -0.002047, y: 0.000773, z: -0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2481599331441187805}
+  m_Children: []
   m_Father: {fileID: 8078222079462923951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 12.598}
---- !u!1001 &1153895636196911211
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 8481427940307119928}
-    m_Modifications:
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4123269942113315084, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-      propertyPath: m_Name
-      value: teeth
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
---- !u!4 &2481599331441187805 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3635280686304588726, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
-  m_PrefabInstance: {fileID: 1153895636196911211}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5134135194577008120
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -170,6 +107,14 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: c43b0df8431192d5bb90b86b2af2d4cc, type: 2}
+    - target: {fileID: 8879528566716807029, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8879528566716807029, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -257,7 +202,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TraitManager
   isVampire: 0
   hasFangs: 0
-  FangsObj: {fileID: 3580200183532239624, guid: 0339166a5d12920cc85184a317752882, type: 3}
+  FangsObj: {fileID: 4123269942113315084, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
   FangsRoot: {fileID: 8481427940307119928}
   hasPaleSkin: 0
   hasRedEyes: 0

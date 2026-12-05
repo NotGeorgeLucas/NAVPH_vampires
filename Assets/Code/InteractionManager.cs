@@ -42,7 +42,7 @@ public class InteractionManager : MonoBehaviour
             ObjectInteractionType type = indicator.interactionType;
 
             loadedInteractionPoints[id] = (indicator, type);
-            if (IsUsable(type)) { indicator.Activate(); }
+            if (IsUsable(type)) { indicator.Activate(this); }
             else { indicator.Deactivate(); }
         }
     }
@@ -60,6 +60,10 @@ public class InteractionManager : MonoBehaviour
     }
 
 
+    public void OnTriggerAppear(Collider c) {OnTriggerEnter(c);}
+    public void OnTriggerDisappear(Collider c) {OnTriggerExit(c);}
+
+
     void Start()
     {
         onInteractionTypeChange();
@@ -70,14 +74,14 @@ public class InteractionManager : MonoBehaviour
     {
         foreach (var indicator in loadedInteractionPoints.Values)
         {
-            if (IsUsable(indicator.type)) { indicator.ind.Activate(); }
+            if (IsUsable(indicator.type)) { indicator.ind.Activate(this); }
             else { indicator.ind.Deactivate(); }
         }
     }
 
 
     private InteractionIndicator lookedAtObject = null;
-    void    Update()
+    void Update()
     {
         List<InteractionIndicator> possibleInteractions = new();
         foreach (var indicator in loadedInteractionPoints.Values)

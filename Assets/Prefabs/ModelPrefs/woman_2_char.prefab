@@ -183,7 +183,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TraitManager
   isVampire: 0
   hasFangs: 0
-  FangsObj: {fileID: 3580200183532239624, guid: 0339166a5d12920cc85184a317752882, type: 3}
+  FangsObj: {fileID: 4123269942113315084, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
   FangsRoot: {fileID: 1176947870209960242}
   hasPaleSkin: 0
   hasRedEyes: 0

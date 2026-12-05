@@ -127,6 +127,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
             float waitTime = ap.getActivityDuration(traitManager().isVampire);
+            ap.MaybeDisableInteractionPoint(waitTime);
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
         } else

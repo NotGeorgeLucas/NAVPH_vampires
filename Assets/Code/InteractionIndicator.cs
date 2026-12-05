@@ -6,6 +6,15 @@ public class InteractionIndicator : MonoBehaviour
     [SerializeField] NPCInteractionPoint interactionPoint;
     [SerializeField] GameObject NonMainLookIndicator;
     [SerializeField] GameObject MainLookIndicator;
+    private Collider _col = null;
+    private Collider col()
+    {
+        if (_col == null)
+        {
+            _col = GetComponent<Collider>();
+        }
+        return _col;
+    }
     public ObjectInteractionType interactionType { get; private set; }
 
 
@@ -15,18 +24,41 @@ public class InteractionIndicator : MonoBehaviour
         interactionType = interactionPoint.InteractionType;
         SetNonMainLookObject();
         interactionIndicator.SetActive(false);
+        interactionPoint.onActiveStateChanged.AddListener(OnInteractionStateChanged);
     }
 
 
-    public void Activate()
+    private void OnInteractionStateChanged(bool active)
+    {
+        if (active)
+        {
+            col().enabled = true;
+            if (interactionPoint.im)
+            {
+                interactionPoint.im.OnTriggerAppear(col());
+            }
+        } else
+        {
+            col().enabled = false;
+            if (interactionPoint.im)
+            {
+                interactionPoint.im.OnTriggerDisappear(col());
+            }
+        }
+    }
+
+
+    public void Activate(InteractionManager im)
     {
         interactionIndicator.SetActive(true);
+        interactionPoint.im = im;
     }
 
 
     public void Deactivate()
     {
         interactionIndicator.SetActive(false);
+        interactionPoint.im = null;
     }
 
 
