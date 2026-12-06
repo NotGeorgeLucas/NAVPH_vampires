@@ -42,4 +42,13 @@ public class ActivityPoint : MonoBehaviour
     {
         return interactionPoint.transform;
     }
+
+
+    public void MaybeDisableInteractionPoint(float duration)
+    {
+        if (interactionPoint)
+        {
+            interactionPoint.DisableInteraction(duration);
+        }
+    }
 }

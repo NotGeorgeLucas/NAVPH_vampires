@@ -4,7 +4,7 @@ using UnityEngine.AI;
 
 public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorProvider
 {
-    [field: SerializeField] public NPCType type {get; private set;} = NPCType.Generic;
+    [field: SerializeField] public NPCType type {get; private set;} = NPCType.GenericFem;
 
     [SerializeField] NavMeshAgent agent;
     [SerializeField] Transform[] ActivityPoints;
@@ -127,6 +127,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
                 Debug.Log(gameObject.name + " animation set to " + animID.ToString());
             }
             float waitTime = ap.getActivityDuration(traitManager().isVampire);
+            ap.MaybeDisableInteractionPoint(waitTime);
             Debug.Log(gameObject.name + " scheduled to wait for " + waitTime.ToString() + " seconds");
             StartCoroutine(WaitForActivity(waitTime));
         } else
@@ -177,7 +178,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
             isReadyToMove = false;
             agent.isStopped = true;
             animator().SetBool("isWalking", false);
-            animator().SetInteger("ActivityAnimID", 2);
+            animator().SetInteger("ActivityAnimID", 3);
             animator().SetTrigger("ActivityStart");
             StartCoroutine(WaitForGarlicEnd());
         }

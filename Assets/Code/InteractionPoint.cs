@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System.Collections;
 
 public enum ObjectInteractionType
 {
@@ -46,6 +47,24 @@ public class NPCInteractionPoint : MonoBehaviour
     }
 
 
+    private bool _isActive = true;
+
+    [HideInInspector] public bool IsActive
+    {
+        get => _isActive;
+        private set
+        {
+            if (_isActive == value) return;
+
+            _isActive = value;
+            onActiveStateChanged?.Invoke(_isActive);
+        }
+    }
+    public UnityEvent<bool> onActiveStateChanged;
+    [HideInInspector] public InteractionManager im;
+
+
+
     private void OnUsageUpdate()
     {
 
@@ -68,4 +87,24 @@ public class NPCInteractionPoint : MonoBehaviour
 
 
     public void Interact() { IsUsed = true; }
+
+
+    private Coroutine interactionCoroutine;
+
+    public void DisableInteraction(float duration)
+    {
+        if (interactionCoroutine != null) StopCoroutine(interactionCoroutine);
+
+        interactionCoroutine = StartCoroutine(DisableInteractionCoroutine(duration));
+    }
+
+    private IEnumerator DisableInteractionCoroutine(float duration)
+    {
+        IsActive = false;
+
+        yield return new WaitForSeconds(duration);
+
+        IsActive = true;
+        interactionCoroutine = null;
+    }
 }

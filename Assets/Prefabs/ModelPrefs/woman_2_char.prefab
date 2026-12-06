@@ -104,6 +104,16 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1974696529532297473}
   m_SourcePrefab: {fileID: 100100000, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
+--- !u!137 &2439699225182167518 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -968778119146817238, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
+  m_PrefabInstance: {fileID: 6004908993830607092}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &3345844157163693154 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -199447686878020458, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
+  m_PrefabInstance: {fileID: 6004908993830607092}
+  m_PrefabAsset: {fileID: 0}
 --- !u!137 &5111888036291715156 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 1559560486363527328, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
@@ -148,7 +158,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aee1656d38af0a10fb7a965497a1f28d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCRandomizerInferface
-  headRenderer: {fileID: 5111888036291715156}
+  HeadRenderer: {fileID: 5111888036291715156}
+  MainClothesRenderer: {fileID: 2439699225182167518}
+  SleeveRenderer: {fileID: 3345844157163693154}
+  MainTex:
+  - {fileID: 2800000, guid: a680995c5e9aeac9abe241e786c39455, type: 3}
+  - {fileID: 2800000, guid: 3f4be98548fd691b2b45a2e636f8c927, type: 3}
+  - {fileID: 2800000, guid: fe4980fd57a1568df8a46d4e16627a27, type: 3}
+  SleeveTex:
+  - {fileID: 2800000, guid: 63b6399e3c275d91485c50f4b667ad40, type: 3}
+  - {fileID: 2800000, guid: bee185718fc06994f84a0902583829c6, type: 3}
+  - {fileID: 2800000, guid: 19578b7f0433567af946789c5ff349ee, type: 3}
 --- !u!114 &1974696529532297473
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -163,13 +183,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TraitManager
   isVampire: 0
   hasFangs: 0
-  FangsObj: {fileID: 3580200183532239624, guid: 0339166a5d12920cc85184a317752882, type: 3}
+  FangsObj: {fileID: 4123269942113315084, guid: 1319e6184ae7a3aa4ae1206d4a808bc9, type: 3}
   FangsRoot: {fileID: 1176947870209960242}
   hasPaleSkin: 0
   hasRedEyes: 0
   headRenderer: {fileID: 5111888036291715156}
   paleMat: {fileID: 351087997811608467, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
+  SleeveRenderer: {fileID: 3345844157163693154}
+  randomizerInferface: {fileID: 7926164291675820200}
+  SleeveAltTex:
+  - {fileID: 2800000, guid: d17626678704394cb8699d5a535c7627, type: 3}
+  - {fileID: 2800000, guid: ab76aebb3fd42e24cbf21f7ec66178f1, type: 3}
+  - {fileID: 2800000, guid: b4bc4bade6c15c455bb2696a503c2b9e, type: 3}
 --- !u!4 &7397516335906394226 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3890257973448788102, guid: e945ac10183d8b1b0bfc3a08ed5f0388, type: 3}
