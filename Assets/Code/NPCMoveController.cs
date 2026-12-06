@@ -178,7 +178,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
             isReadyToMove = false;
             agent.isStopped = true;
             animator().SetBool("isWalking", false);
-            animator().SetInteger("ActivityAnimID", 2);
+            animator().SetInteger("ActivityAnimID", 3);
             animator().SetTrigger("ActivityStart");
             StartCoroutine(WaitForGarlicEnd());
         }
