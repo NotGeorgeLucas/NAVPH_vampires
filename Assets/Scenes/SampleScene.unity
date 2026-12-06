@@ -524,6 +524,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d166d2a529726c4a9c3f61c23a9ecf6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  CameraInput: {fileID: 2226655425824223333}
 --- !u!4 &323571083
 Transform:
   m_ObjectHideFlags: 0
@@ -1931,43 +1933,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.8014075
+      value: -1.409765
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0553883
+      value: 0.16656926
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.6257153
+      value: -0.6595745
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.93173957
+      value: 0.78573155
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.22583553
+      value: -0.17038922
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.2763567
+      value: 0.58113027
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.066983484
+      value: 0.12602055
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.8014075
+      value: -1.409765
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0553883
+      value: 0.16656926
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.6257153
+      value: -0.6595745
       objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
@@ -1996,6 +1998,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4359272181323835828, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2226655425824223335}
+    - targetCorrespondingSourceObject: {fileID: 4359272181323835828, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2226655425824223337}
   m_SourcePrefab: {fileID: 100100000, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
 --- !u!114 &2226655425824223333 stripped
 MonoBehaviour:
@@ -2025,8 +2030,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d64e42026c71354591b4d8dde7c497b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameOverScreen
+--- !u!114 &2226655425824223336 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4457944633350777995, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
+  m_PrefabInstance: {fileID: 2226655425824223332}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2226655425824223334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1a7b718a32b63541986148cb664d143, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Notebook
+--- !u!114 &2226655425824223337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2226655425824223334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fb6252e81f27ea43b23a56cda1c3a92, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  CameraInput: {fileID: 2226655425824223333}
+  Notebook: {fileID: 2226655425824223336}
 --- !u!1001 &3595111842482895913
 PrefabInstance:
   m_ObjectHideFlags: 0

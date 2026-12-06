@@ -25,11 +25,11 @@ public class Notebook : MonoBehaviour
     [SerializeField] VisualTreeAsset SuspectNoteTemplate;
     [SerializeField] GameObject MarkerPrefab;
     [SerializeField] float MarkerHeight = 2.2f;
+    public bool IsOpen => NotebookRoot != null && NotebookRoot.ClassListContains("open");
     private VisualElement NotesContainer;
     private InputAction NotebookAction;
     private PanelRenderer Renderer;
     private VisualElement NotebookRoot;
-    private bool IsOpen => NotebookRoot != null && NotebookRoot.ClassListContains("open");
     private InputAction InteractAction;
     private InputAction AttackAction;
     private readonly List<NotebookSuspectNote> Notes = new List<NotebookSuspectNote>();
@@ -283,5 +283,10 @@ public class Notebook : MonoBehaviour
             note.Ui.AddToClassList("selected");
             note.Bookmark.AddToClassList("selected");
         }
+    }
+
+    public void Close()
+    {
+        if (IsOpen) ToggleNotebook();
     }
 }

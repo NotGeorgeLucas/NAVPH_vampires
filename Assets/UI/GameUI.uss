@@ -208,3 +208,20 @@
     color: rgb(255, 255, 255);
     background-color: rgb(67, 0, 0);
 }
+
+.pause-menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.722);
+    justify-content: center;
+    align-items: center;
+    align-self: auto;
+    display: none;
+}
+
+.pause-menu.visible {
+    display: flex;
+}
