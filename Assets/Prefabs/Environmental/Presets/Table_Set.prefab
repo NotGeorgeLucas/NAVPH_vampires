@@ -5352,9 +5352,8 @@ GameObject:
   - component: {fileID: 6975761101834214835}
   - component: {fileID: 5127935910809184633}
   - component: {fileID: 7725724496647686994}
-  - component: {fileID: 8926206380642722787}
   m_Layer: 0
-  m_Name: stol
+  m_Name: Table_Set
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5457,22 +5456,6 @@ CapsuleCollider:
   m_Height: 0.062
   m_Direction: 0
   m_Center: {x: -0.0010914877, y: 0.000048720038, z: 0.005}
---- !u!208 &8926206380642722787
-NavMeshObstacle:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6641378962330060972}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Shape: 1
-  m_Extents: {x: 0.030000001, y: 0.01, z: 0.006}
-  m_MoveThreshold: 0.1
-  m_Carve: 0
-  m_CarveOnlyStationary: 1
-  m_Center: {x: -0.001, y: 0, z: 0.006}
-  m_TimeToStationary: 0.5
 --- !u!1 &6805995540092414013
 GameObject:
   m_ObjectHideFlags: 0
