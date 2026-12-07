@@ -8,7 +8,8 @@ public enum ObjectInteractionType
     Kill,
     None,
     GarlicPerfume,
-    Unset
+    Incence,
+    Unset,
 }
 
 public class NPCInteractionPoint : MonoBehaviour
@@ -60,7 +61,7 @@ public class NPCInteractionPoint : MonoBehaviour
             onActiveStateChanged?.Invoke(_isActive);
         }
     }
-    public UnityEvent<bool> onActiveStateChanged;
+    [HideInInspector] public UnityEvent<bool> onActiveStateChanged;
     [HideInInspector] public InteractionManager im;
 
 
@@ -76,6 +77,7 @@ public class NPCInteractionPoint : MonoBehaviour
         if (_isUsed)
         {
             onUsageCall?.Invoke();
+            DisableInteraction();
         }
     }
 
@@ -97,6 +99,14 @@ public class NPCInteractionPoint : MonoBehaviour
 
         interactionCoroutine = StartCoroutine(DisableInteractionCoroutine(duration));
     }
+
+
+    public void DisableInteraction()
+    {
+        if (interactionCoroutine != null) StopCoroutine(interactionCoroutine);
+        IsActive = false;
+    }
+
 
     private IEnumerator DisableInteractionCoroutine(float duration)
     {

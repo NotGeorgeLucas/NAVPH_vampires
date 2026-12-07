@@ -3,7 +3,13 @@ using UnityEngine;
 public class InteractionIndicator : MonoBehaviour
 {
     [SerializeField] GameObject interactionIndicator;
-    [SerializeField] NPCInteractionPoint interactionPoint;
+    private NPCInteractionPoint _interactionPoint;
+    private NPCInteractionPoint interactionPoint()
+    {
+        if (_interactionPoint != null) return _interactionPoint;
+        _interactionPoint = GetComponentInParent<NPCInteractionPoint>();
+        return _interactionPoint;
+    }
     [SerializeField] GameObject NonMainLookIndicator;
     [SerializeField] GameObject MainLookIndicator;
     private Collider _col = null;
@@ -21,10 +27,10 @@ public class InteractionIndicator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        interactionType = interactionPoint.InteractionType;
+        interactionType = interactionPoint().InteractionType;
         SetNonMainLookObject();
         interactionIndicator.SetActive(false);
-        interactionPoint.onActiveStateChanged.AddListener(OnInteractionStateChanged);
+        interactionPoint().onActiveStateChanged.AddListener(OnInteractionStateChanged);
     }
 
 
@@ -33,16 +39,16 @@ public class InteractionIndicator : MonoBehaviour
         if (active)
         {
             col().enabled = true;
-            if (interactionPoint.im)
+            if (interactionPoint().im)
             {
-                interactionPoint.im.OnTriggerAppear(col());
+                interactionPoint().im.OnTriggerAppear(col());
             }
         } else
         {
             col().enabled = false;
-            if (interactionPoint.im)
+            if (interactionPoint().im)
             {
-                interactionPoint.im.OnTriggerDisappear(col());
+                interactionPoint().im.OnTriggerDisappear(col());
             }
         }
     }
@@ -51,14 +57,14 @@ public class InteractionIndicator : MonoBehaviour
     public void Activate(InteractionManager im)
     {
         interactionIndicator.SetActive(true);
-        interactionPoint.im = im;
+        interactionPoint().im = im;
     }
 
 
     public void Deactivate()
     {
         interactionIndicator.SetActive(false);
-        interactionPoint.im = null;
+        interactionPoint().im = null;
     }
 
 
@@ -78,6 +84,6 @@ public class InteractionIndicator : MonoBehaviour
 
     public void UseInteractionPoint()
     {
-        interactionPoint.Interact();
+        interactionPoint().Interact();
     }
 }
