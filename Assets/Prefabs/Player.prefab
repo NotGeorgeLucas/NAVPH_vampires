@@ -153,13 +153,13 @@ MonoBehaviour:
     ItemObject: {fileID: 5364375804097560301, guid: ee97748c0b1d4b6ef9ed34e381fe03d1, type: 3}
     <objectInteractionType>k__BackingField: 0
     _suspicionOnUse: 15
-  - Name: Stake
-    Action: Select Stake
-    MaxUses: 0
-    UsesLeft: 0
+  - Name: Incence Candle
+    Action: Select Candle
+    MaxUses: 2
+    UsesLeft: 2
     ItemObject: {fileID: 1560520792631525544, guid: 859da2ad238f59fe8a651fd6dc74ddb4, type: 3}
-    <objectInteractionType>k__BackingField: 1
-    _suspicionOnUse: 100
+    <objectInteractionType>k__BackingField: 4
+    _suspicionOnUse: 15
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   Hand: {fileID: 6034650777163426952}
 --- !u!114 &2637971897912563635
@@ -471,7 +471,7 @@ Transform:
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
   m_LocalRotation: {x: -0.17038922, y: 0.58113027, z: 0.12602055, w: 0.78573155}
-  m_LocalPosition: {x: -3.879765, y: -0.35043073, z: -15.389574}
+  m_LocalPosition: {x: 1.7402351, y: -0.48543072, z: -18.129574}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
