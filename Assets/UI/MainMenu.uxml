@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/MainMenu.uss?fileID=7433441132597879392&amp;guid=99f812df0bcd0bf45aef67421abd218d&amp;type=3#MainMenu"/>
+    <ui:VisualElement name="main-menu" class="main-menu" style="flex-grow: 1;">
+        <ui:Label text="Trail Of Blood" class="menu_title"/>
+        <ui:Button text="Play" name="play-button" class="menu_button"/>
+        <ui:Button text="Quit" name="quit-button" class="menu_button"/>
+    </ui:VisualElement>
+</ui:UXML>

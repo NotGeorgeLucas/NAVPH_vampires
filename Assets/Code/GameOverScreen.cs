@@ -32,6 +32,8 @@ public class GameOverScreen : MonoBehaviour
 
         Button restart = root.Q<Button>("restart-button");
         restart.clicked += Restart;
+
+        root.Q<Button>("game-over-menu-button").clicked += GameManager.LoadMainMenu;
     }
 
     private void Show(GameResult result)

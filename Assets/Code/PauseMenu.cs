@@ -29,7 +29,7 @@ public class PauseMenu : MonoBehaviour
 
         root.Q<Button>("resume-button").clicked += Resume;
         root.Q<Button>("pause-restart-button").clicked += GameManager.RestartLevel;
-        // to-do main-menu-button
+        root.Q<Button>("main-menu-button").clicked += GameManager.LoadMainMenu;
     }
 
     void Update()

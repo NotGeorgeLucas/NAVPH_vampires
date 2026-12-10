@@ -22,6 +22,7 @@
             <ui:Label text="Label" name="game-over-title" class="game-over_title"/>
             <ui:Label text="Label" name="game-over-text" class="game-over_text"/>
             <ui:Button text="Play Again" name="restart-button" class="game-over_button"/>
+            <ui:Button text="Main Menu" name="game-over-menu-button" class="game-over_button"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

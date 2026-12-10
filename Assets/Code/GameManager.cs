@@ -72,4 +72,15 @@ public class GameManager : MonoBehaviour
         SetGameplayFrozen(false);
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
+
+    void Start()
+    {
+        SetGameplayFrozen(false);
+    }
+
+    public static void LoadMainMenu()
+    {
+        SetGameplayFrozen(false);
+        SceneManager.LoadScene(SceneNames.MainMenu);
+    }
 }
