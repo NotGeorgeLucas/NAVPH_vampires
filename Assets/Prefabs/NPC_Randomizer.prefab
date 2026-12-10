@@ -45,16 +45,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   vampireBudget: 1
-  redHerringBudget: 1
-  NPCs:
-  - {fileID: 0}
-  - {fileID: 0}
+  redHerringBudget: 2
   Faces:
   - {fileID: 2800000, guid: c1795d9deefc174e4ae9be92a1417f30, type: 3}
   - {fileID: 2800000, guid: f0e0fe67381bb8c188210e96aec8c02d, type: 3}
   - {fileID: 2800000, guid: 4a71e635c4d424e73b62f84d94147c2f, type: 3}
-  genericBaseModels:
+  genericFemBaseModels:
   - {fileID: 2154574748898211478, guid: 3e1547f5d300cb2aabcb6324e13198d3, type: 3}
   - {fileID: 6887359785681773989, guid: e28a28bc7de62605484987536eb437ed, type: 3}
+  genericMascBaseModels:
+  - {fileID: 2677949769109238830, guid: ec8209cd1f46fb5edbf9f9819f59c882, type: 3}
+  - {fileID: 9185520939045287317, guid: f7c30de0c768dc3a7b1af19babf5490b, type: 3}
   maidBaseModels:
   - {fileID: 5440758536715552937, guid: 545d57b2a8551c33c92b5cd3ae1674f5, type: 3}
