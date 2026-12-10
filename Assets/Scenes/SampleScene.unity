@@ -5022,43 +5022,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.409765
+      value: -0.2585652
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.16656926
+      value: 0.034926623
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.6595745
+      value: -1.4901657
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.78573155
+      value: 0.9283144
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.17038922
+      value: -0.23037423
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.58113027
+      value: 0.2832309
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.12602055
+      value: 0.07028771
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.409765
+      value: -0.2585652
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.16656926
+      value: 0.034926623
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.6595745
+      value: -1.4901657
       objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
@@ -5171,13 +5171,17 @@ PrefabInstance:
       value: NPC_Randomizer
       objectReference: {fileID: 0}
     - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
+      propertyPath: vampireBudget
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
       propertyPath: redHerringBudget
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8566126414805725356, guid: 7656b9bc4b8c94662846b2146364bf7c, type: 3}
       propertyPath: 'genericBaseModels.Array.data[0]'
       value: 
-      objectReference: {fileID: 6887359785681773989, guid: e28a28bc7de62605484987536eb437ed, type: 3}
+      objectReference: {fileID: 2154574748898211478, guid: 3e1547f5d300cb2aabcb6324e13198d3, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -243,8 +243,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.22764409, y: -0.3468472, z: -0.0871796, w: 0.9056903}
-  m_LocalPosition: {x: 1.8864925, y: 0.025124073, z: -1.2727753}
+  m_LocalRotation: {x: -0.2303742, y: 0.28323087, z: 0.0702877, w: 0.92831445}
+  m_LocalPosition: {x: -0.25856513, y: 0.034926653, z: -1.4901648}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -327,7 +327,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -41.91238
+    Value: 33.932194
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -337,7 +337,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: -9.726956
+    Value: -7.464815
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -409,11 +409,11 @@ MonoBehaviour:
     Enabled: 1
     DistanceLimit: 0
     MinimumOcclusionTime: 0.1
-    CameraRadius: 0.4
+    CameraRadius: 0.01
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
-    Strategy: 0
+    Strategy: 1
     MaximumEffort: 4
     SmoothingTime: 0.25
     Damping: 0.4
@@ -510,8 +510,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.22764413, y: -0.34684712, z: -0.087179594, w: 0.9056903}
-  m_LocalPosition: {x: 1.8864925, y: 0.025124073, z: -1.2727753}
+  m_LocalRotation: {x: -0.22764339, y: -0.34686494, z: -0.08718446, w: 0.9056832}
+  m_LocalPosition: {x: 21.186491, y: -0.562876, z: -7.892775}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
