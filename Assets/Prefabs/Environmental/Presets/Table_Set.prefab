@@ -47,7 +47,7 @@ GameObject:
   - component: {fileID: 1230459074455702317}
   m_Layer: 0
   m_Name: stolicka (6)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -100,7 +100,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -593,7 +593,7 @@ GameObject:
   - component: {fileID: 1861132318491553869}
   m_Layer: 0
   m_Name: stolicka (9)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -646,7 +646,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1556,7 +1556,7 @@ GameObject:
   - component: {fileID: 675418749425625337}
   m_Layer: 0
   m_Name: stolicka
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1609,7 +1609,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3518,7 +3518,7 @@ GameObject:
   - component: {fileID: 3231294688377539663}
   m_Layer: 0
   m_Name: stolicka (3)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3571,7 +3571,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4064,7 +4064,7 @@ GameObject:
   - component: {fileID: 6344859078497656806}
   m_Layer: 0
   m_Name: stolicka (5)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4117,7 +4117,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4931,7 +4931,7 @@ GameObject:
   - component: {fileID: 5400451747318633909}
   m_Layer: 0
   m_Name: stolicka (8)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4984,7 +4984,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5395,7 +5395,7 @@ GameObject:
   - component: {fileID: 8196378805951582003}
   m_Layer: 0
   m_Name: stolicka (2)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5448,7 +5448,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6470,7 +6470,7 @@ GameObject:
   - component: {fileID: 7377817639476076193}
   m_Layer: 0
   m_Name: stolicka (1)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6523,7 +6523,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7110,7 +7110,7 @@ GameObject:
   - component: {fileID: 8004151604450195025}
   m_Layer: 0
   m_Name: stolicka (7)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7163,7 +7163,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7504,7 +7504,7 @@ GameObject:
   - component: {fileID: 7847108850144802767}
   m_Layer: 0
   m_Name: stolicka (4)
-  m_TagString: Untagged
+  m_TagString: CameraNonClip
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7557,7 +7557,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5416439010906009138, guid: 367c0e4b84975c2b18b232880185cd08, type: 3}
+  - {fileID: 2100000, guid: 45c5a130dae36aa2f95b23e3a5045dca, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
