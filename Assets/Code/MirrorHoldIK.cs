@@ -8,7 +8,7 @@ public class MirrorHoldIK : MonoBehaviour
     [SerializeField] SuspicionManager suspicionManager;
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] float suspicionPerSecond = 2f;
-    [SerializeField] float raiseSpeed = 4f;
+    [SerializeField] float raiseSpeed = 0.5f;
 
     private Animator animator;
     private InputAction lookAction;
