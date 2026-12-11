@@ -129,7 +129,7 @@ public class InteractionManager : MonoBehaviour
     public bool AttemptToolUse()
     {
         if (interactionType == ObjectInteractionType.GarlicPerfume)
-	{
+	    {
             Vector3 position = gameObject.transform.position + (gameObject.transform.forward * GarlicCloudDistance);
             Instantiate(GarlicCloud, position, Quaternion.identity);
             return true;

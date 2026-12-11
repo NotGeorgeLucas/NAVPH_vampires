@@ -155,6 +155,7 @@ MonoBehaviour:
   HeadRenderer: {fileID: 4416888560300877661}
   MainClothesRenderer: {fileID: 536926212357510956}
   SleeveRenderer: {fileID: 6457211761027525894}
+  HairRenderer: {fileID: 4015729896105854182}
   MainTex:
   - {fileID: 2800000, guid: a680995c5e9aeac9abe241e786c39455, type: 3}
   - {fileID: 2800000, guid: 3f4be98548fd691b2b45a2e636f8c927, type: 3}
@@ -163,6 +164,12 @@ MonoBehaviour:
   - {fileID: 2800000, guid: 0f73f73a8e55645d79b26a3d076b64eb, type: 3}
   - {fileID: 2800000, guid: ff6dcd4e99632d307af5ac1e89084ba6, type: 3}
   - {fileID: 2800000, guid: f18cdd8636d592af6a01fa94b49e1d78, type: 3}
+  FaceTex:
+  - {fileID: 2800000, guid: c1795d9deefc174e4ae9be92a1417f30, type: 3}
+  - {fileID: 2800000, guid: f0e0fe67381bb8c188210e96aec8c02d, type: 3}
+  - {fileID: 2800000, guid: 4a71e635c4d424e73b62f84d94147c2f, type: 3}
+  HairTex:
+  - {fileID: 2800000, guid: d1fee97fe49450c559a24b7a992c993a, type: 3}
 --- !u!114 &1142012163989688679
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -190,6 +197,11 @@ MonoBehaviour:
   - {fileID: 2800000, guid: 0f73f73a8e55645d79b26a3d076b64eb, type: 3}
   - {fileID: 2800000, guid: ff6dcd4e99632d307af5ac1e89084ba6, type: 3}
   - {fileID: 2800000, guid: f18cdd8636d592af6a01fa94b49e1d78, type: 3}
+--- !u!137 &4015729896105854182 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2782453331050221345, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
+  m_PrefabInstance: {fileID: 1236237549871532999}
+  m_PrefabAsset: {fileID: 0}
 --- !u!137 &4416888560300877661 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 3200950194169441434, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}

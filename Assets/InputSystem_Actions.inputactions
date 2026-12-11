@@ -124,7 +124,7 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Select Stake",
+                    "name": "Select Candle",
                     "type": "Button",
                     "id": "cae08fd8-481c-4f51-b7ac-e4b5a3bfed39",
                     "expectedControlType": "",
@@ -145,6 +145,24 @@
                     "name": "Pause",
                     "type": "Button",
                     "id": "c356e8b9-345a-486f-b60d-b7a657a95ba2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Zoom In",
+                    "type": "PassThrough",
+                    "id": "e615dfd7-c06e-4f83-91d3-278c14ceac5b",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Zoom Out",
+                    "type": "PassThrough",
+                    "id": "2da530c4-ddd7-4247-ab87-b72ac6b58e9e",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -511,7 +529,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Select Stake",
+                    "action": "Select Candle",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -545,6 +563,28 @@
                     "processors": "",
                     "groups": "",
                     "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e6594f7c-ce79-4936-bd95-c50fbc46e7f6",
+                    "path": "<Mouse>/scroll/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Zoom In",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "00f217ca-31c0-4760-931d-69da32e5709c",
+                    "path": "<Mouse>/scroll/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Zoom Out",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

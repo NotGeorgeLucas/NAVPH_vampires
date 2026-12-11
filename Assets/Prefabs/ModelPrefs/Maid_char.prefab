@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 4673975106727611194}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.0000000037252899, z: 0.10971526, w: 0.9939631}
-  m_LocalPosition: {x: -0.002047, y: 0.000773, z: -0}
+  m_LocalPosition: {x: -0.001313, y: 0.00045, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -124,14 +124,19 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 7924249930328270306}
   m_SourcePrefab: {fileID: 100100000, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+--- !u!137 &1750249117423254292 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6848354960390999788, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_PrefabInstance: {fileID: 5134135194577008120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &1792069617392340125 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6890130381289765221, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_PrefabInstance: {fileID: 5134135194577008120}
+  m_PrefabAsset: {fileID: 0}
 --- !u!137 &2374532441123860103 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: -1750751895392887937, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
-  m_PrefabInstance: {fileID: 5134135194577008120}
-  m_PrefabAsset: {fileID: 0}
---- !u!137 &4054492113502714442 stripped
-SkinnedMeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -70808713977114702, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
   m_PrefabInstance: {fileID: 5134135194577008120}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &5440758536715552937 stripped
@@ -173,13 +178,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aee1656d38af0a10fb7a965497a1f28d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCRandomizerInferface
-  HeadRenderer: {fileID: 4054492113502714442}
+  HeadRenderer: {fileID: 1792069617392340125}
   MainClothesRenderer: {fileID: 2374532441123860103}
-  SleeveRenderer: {fileID: 6351999784217248491}
+  SleeveRenderer: {fileID: 8780294442846312118}
+  HairRenderer: {fileID: 1750249117423254292}
   MainTex:
   - {fileID: 2800000, guid: 99c47c6860a90ed6faac4cf1e576ba34, type: 3}
   SleeveTex:
   - {fileID: 2800000, guid: 81ead7efd426ed81e9bf885345d39d59, type: 3}
+  FaceTex:
+  - {fileID: 2800000, guid: c1795d9deefc174e4ae9be92a1417f30, type: 3}
+  - {fileID: 2800000, guid: f0e0fe67381bb8c188210e96aec8c02d, type: 3}
+  - {fileID: 2800000, guid: 4a71e635c4d424e73b62f84d94147c2f, type: 3}
+  HairTex:
+  - {fileID: 2800000, guid: eb32c04fc06f5f949a9a038aa0169fb6, type: 3}
 --- !u!114 &7924249930328270306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -198,20 +210,20 @@ MonoBehaviour:
   FangsRoot: {fileID: 8481427940307119928}
   hasPaleSkin: 0
   hasRedEyes: 0
-  headRenderer: {fileID: 4054492113502714442}
+  headRenderer: {fileID: 1792069617392340125}
   paleMat: {fileID: 351087997811608467, guid: ad2005fbbb25f9b4699d58f0efbd3bba, type: 3}
   redEyeTex: {fileID: 2800000, guid: 2df7d9cdb6acbdd9a8bf2c4f4225f124, type: 3}
-  SleeveRenderer: {fileID: 6351999784217248491}
+  SleeveRenderer: {fileID: 8780294442846312118}
   randomizerInferface: {fileID: 3380938285098989850}
   SleeveAltTex:
   - {fileID: 2800000, guid: 81ead7efd426ed81e9bf885345d39d59, type: 3}
---- !u!137 &6351999784217248491 stripped
-SkinnedMeshRenderer:
-  m_CorrespondingSourceObject: {fileID: 2262718959679141651, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
-  m_PrefabInstance: {fileID: 5134135194577008120}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8078222079462923951 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -5234448375175369897, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
+  m_PrefabInstance: {fileID: 5134135194577008120}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &8780294442846312118 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -4712520548655619250, guid: a56db457a02c0863bb17d75d2079b4d6, type: 3}
   m_PrefabInstance: {fileID: 5134135194577008120}
   m_PrefabAsset: {fileID: 0}
