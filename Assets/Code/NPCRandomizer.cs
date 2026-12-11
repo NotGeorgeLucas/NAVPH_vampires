@@ -40,7 +40,6 @@ public class NPCRandomizer : MonoBehaviour
     [SerializeField] int redHerringBudget = 1;
 
     private List<GameObject> NPCs = new List<GameObject>();
-    [SerializeField] Texture2D[] Faces;
     [SerializeField] GameObject[] genericFemBaseModels;
     [SerializeField] GameObject[] genericMascBaseModels;
     [SerializeField] GameObject[] maidBaseModels;
@@ -80,7 +79,7 @@ public class NPCRandomizer : MonoBehaviour
             traitManagers.Add(tm);
 
             ri.SetClothes();
-            ri.SetFace(RandomExt.Choice(Faces));
+            ri.SetFace();
         }
 
         // Pick vampires, then red herrings

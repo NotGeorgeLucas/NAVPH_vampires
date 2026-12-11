@@ -53,19 +53,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071079
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.70710576
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -73,7 +73,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -111,6 +111,11 @@ PrefabInstance:
 --- !u!4 &2763038407050791865 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -3035241724331965571, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
+  m_PrefabInstance: {fileID: 8338677980510931140}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &5369323013601570240 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -5099405581002414844, guid: 0472ce362c1d4bf6780e93c5342370a3, type: 3}
   m_PrefabInstance: {fileID: 8338677980510931140}
   m_PrefabAsset: {fileID: 0}
 --- !u!137 &5413447535046228957 stripped
@@ -170,16 +175,24 @@ MonoBehaviour:
   HeadRenderer: {fileID: 7831859577156509521}
   MainClothesRenderer: {fileID: 5413447535046228957}
   SleeveRenderer: {fileID: 6680707231474180504}
+  HairRenderer: {fileID: 5369323013601570240}
   MainTex:
   - {fileID: 2800000, guid: c628a71978efec8aba43fd25fe07cbf9, type: 3}
   - {fileID: 2800000, guid: 698e09ad58f05750cab16aeaf9d31e2d, type: 3}
   - {fileID: 2800000, guid: d0ba86f82449cc22c80992cb31f4ff76, type: 3}
-  - {fileID: 2800000, guid: 220b50da44f4d2bed9d027b17be58668, type: 3}
   SleeveTex:
   - {fileID: 2800000, guid: 1430b1bdbeff52f3c8696781cd0fbecd, type: 3}
-  - {fileID: 2800000, guid: b01e9efdab7832fc4acab43614dd5a0e, type: 3}
+  - {fileID: 2800000, guid: 141fa6a1bc53a07d688cd11b8bd14b26, type: 3}
   - {fileID: 2800000, guid: 66998d0f7c01fd260a44ee530e2d58dc, type: 3}
-  - {fileID: 2800000, guid: f9172a9f44f11636c8c9de423685c17c, type: 3}
+  FaceTex:
+  - {fileID: 2800000, guid: ef19f91cd656185cf9a7476931c8d743, type: 3}
+  - {fileID: 2800000, guid: 30bf059094d5437c2b563a2f1a2766a2, type: 3}
+  - {fileID: 2800000, guid: d0c1064add3cbd1c1a2aeb82d2e24513, type: 3}
+  HairTex:
+  - {fileID: 2800000, guid: 91355478fb4f1caee800c5c28750bc82, type: 3}
+  - {fileID: 2800000, guid: cc5ebe3805e379230ba953edc924773c, type: 3}
+  - {fileID: 2800000, guid: bba1e6f18b2c084928e2616eef3fc0f9, type: 3}
+  - {fileID: 2800000, guid: 3e64bb587ee3a306e9c18aca6fc283cd, type: 3}
 --- !u!114 &1951430143306027467
 MonoBehaviour:
   m_ObjectHideFlags: 0

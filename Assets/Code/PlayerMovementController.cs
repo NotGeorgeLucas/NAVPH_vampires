@@ -1,3 +1,4 @@
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -9,6 +10,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Transform camShoulder;
     [SerializeField] CharacterController controller;
     [SerializeField] Animator animator;
+    [SerializeField] CinemachineOrbitalFollow cinemachineOF;
     
     
     [Header("Config")]
@@ -18,6 +20,8 @@ public class PlayerController : MonoBehaviour
 
     private float turnSmoothVelocity;
     private InputAction playerMoveAction;
+    private InputAction ZoomInAction;
+    private InputAction ZoomOutAction;
 
 
     private void OnEnable()
@@ -35,6 +39,8 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         playerMoveAction = InputActions.FindAction("Move");
+        ZoomInAction = InputActions.FindAction("Zoom In");
+        ZoomOutAction = InputActions.FindAction("Zoom Out");
     }
 
 
@@ -43,6 +49,9 @@ public class PlayerController : MonoBehaviour
     private static Vector3 Flat(Vector3 v) { v.y = 0f; return v; }
     private void Start()
     {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+
         Vector3 camDir = Flat(playerCamera.position - transform.position);
         Vector3 shoulderDir = Flat(camShoulder.position - transform.position);
 
@@ -57,23 +66,21 @@ public class PlayerController : MonoBehaviour
     {
         FixCameraLook();
         
+        bool zoomIn = ZoomInAction.ReadValue<float>() > 0;
+        bool zoomOut = ZoomOutAction.ReadValue<float>() > 0;
+
+        if (zoomIn)
+        {
+            cinemachineOF.RadialAxis.Value -= 10.0f * Time.deltaTime;
+        }
+        else if (zoomOut)
+        {
+            cinemachineOF.RadialAxis.Value += 10.0f * Time.deltaTime;
+        }
+
         Vector2 moveInput = playerMoveAction.ReadValue<Vector2>();
         directionSides = moveInput.x;
         directionForward = moveInput.y;
-
-        if (Input.GetKeyDown(KeyCode.P))
-        {
-            if (Cursor.lockState == CursorLockMode.None)
-            {
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
-            }
-            else
-            {
-                Cursor.lockState = CursorLockMode.None;
-                Cursor.visible = true;
-            }
-        }
 
         PlayerMoveAndRotate();
     }
