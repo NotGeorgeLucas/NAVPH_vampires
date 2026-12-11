@@ -775,6 +775,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MirrorHoldIK
   holdPoint: {fileID: 861309154889622105}
   toolUsage: {fileID: 4984110765805633591}
+  suspicionManager: {fileID: 2628937432321607534}
+  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  suspicionPerSecond: 2
+  raiseSpeed: 4
 --- !u!4 &2220779226394894116 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
