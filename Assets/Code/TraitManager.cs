@@ -45,6 +45,13 @@ public class TraitManager : MonoBehaviour
             headRenderer.material = paleMat;
             SetSleeves(randomizerInferface.ClothesVariantID);
         }
+
+        if (isVampire)
+        {
+            int vampireLayer = LayerMask.NameToLayer("Vampire");
+            foreach (Renderer r in GetComponentsInChildren<Renderer>(true))
+                r.gameObject.layer = vampireLayer;
+        }
     }
 
 
