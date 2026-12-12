@@ -1,16 +1,10 @@
 using UnityEngine;
 using UnityEngine.UIElements;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
-using Unity.Cinemachine;
 using Cursor = UnityEngine.Cursor;
 
 public class GameOverScreen : MonoBehaviour
 {
-    [SerializeField] InputActionAsset InputActions;
-    [SerializeField] CinemachineInputAxisController CameraInput;
-
-    private static readonly string[] BlockedActions = { "Interact", "Attack", "Notebook" };
     private PanelRenderer Renderer;
     private VisualElement Root;
     private Label Title;
@@ -38,6 +32,8 @@ public class GameOverScreen : MonoBehaviour
 
         Button restart = root.Q<Button>("restart-button");
         restart.clicked += Restart;
+
+        root.Q<Button>("game-over-menu-button").clicked += GameManager.LoadMainMenu;
     }
 
     private void Show(GameResult result)
@@ -53,29 +49,11 @@ public class GameOverScreen : MonoBehaviour
         };
 
         Root.AddToClassList("visible");
-
-        Time.timeScale = 0f;
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-        CameraInput.enabled = false;
-        SetGameplayInput(false);
+        GameManager.SetGameplayFrozen(true);
     }
 
     private void Restart()
     {
-        Time.timeScale = 1f;
-        SetGameplayInput(true);
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-    }
-
-    private void SetGameplayInput(bool enabled)
-    {
-        foreach (string name in BlockedActions)
-        {
-            InputAction action = InputActions.FindAction(name);
-            if (action == null) continue;
-            if (enabled) action.Enable();
-            else action.Disable();
-        }
+        GameManager.RestartLevel();
     }
 }

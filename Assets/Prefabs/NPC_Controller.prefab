@@ -55,6 +55,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   interactionEffect: {fileID: 3991520687100950734}
+  deathAnimationDelay: 2
 --- !u!195 &8233828083301911009
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -107,6 +108,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onActiveStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  im: {fileID: 0}
 --- !u!136 &290407201280189381
 CapsuleCollider:
   m_ObjectHideFlags: 0

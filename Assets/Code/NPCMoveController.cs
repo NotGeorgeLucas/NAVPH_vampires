@@ -33,7 +33,7 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         }
     }
     [SerializeField] GameObject interactionEffect;
-    [SerializeField] float deathAnimationDelay = 4f;
+    [SerializeField] float deathAnimationDelay = 2f;
 
     private bool isDead = false;
     private int ActivityIndex = 0;
