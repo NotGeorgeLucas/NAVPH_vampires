@@ -1,4 +1,5 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Template name="HowToPlay" src="project://database/Assets/UI/Templates/HowToPlay.uxml?fileID=9197481963319205126&amp;guid=0c669f6ac203c9944abbf77c2983a1b7&amp;type=3#HowToPlay"/>
     <Style src="project://database/Assets/UI/GameUI.uss?fileID=7433441132597879392&amp;guid=27dbfabc5d8b5fd6e97f1859dd3f077a&amp;type=3#GameUI"/>
     <ui:VisualElement style="flex-grow: 1;">
         <ui:VisualElement name="items" class="items"/>
@@ -15,9 +16,11 @@
         <ui:VisualElement name="pause-menu" class="pause-menu" style="flex-grow: 1;">
             <ui:Label text="Paused" class="game-over_title"/>
             <ui:Button text="Resume" name="resume-button" class="game-over_button"/>
+            <ui:Button text="How To Play" name="pause-how-to-play-button" class="game-over_button"/>
             <ui:Button text="Restart" name="pause-restart-button" class="game-over_button"/>
             <ui:Button text="Main Menu" name="main-menu-button" class="game-over_button"/>
         </ui:VisualElement>
+        <ui:Instance template="HowToPlay" name="how-to-play" class="how-to-play"/>
         <ui:VisualElement name="game-over" class="game-over" style="flex-grow: 1;">
             <ui:Label text="Label" name="game-over-title" class="game-over_title"/>
             <ui:Label text="Label" name="game-over-text" class="game-over_text"/>

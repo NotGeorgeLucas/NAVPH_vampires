@@ -1,0 +1,40 @@
+:root {
+}
+
+.how-to-play {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.71);
+    align-items: center;
+    align-content: center;
+    display: none;
+    justify-content: center;
+}
+
+.how-to-play.visible {
+    display: flex;
+}
+
+.how-to-play_panel {
+    background-color: rgb(22, 0, 0);
+    padding-top: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    width: 600px;
+}
+
+.how-to-play_title {
+    font-size: 36px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: upper-center;
+}
+
+.how-to-play_text {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: rgb(255, 255, 255);
+}

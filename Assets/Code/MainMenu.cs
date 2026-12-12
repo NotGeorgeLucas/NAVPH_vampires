@@ -6,6 +6,7 @@ using Cursor = UnityEngine.Cursor;
 public class MainMenu : MonoBehaviour
 {
     private PanelRenderer Renderer;
+    private VisualElement HowToPlay;
 
     void Awake()
     {
@@ -27,8 +28,12 @@ public class MainMenu : MonoBehaviour
 
     private void OnUiReload(PanelRenderer panelRenderer, VisualElement root)
     {
+        HowToPlay = root.Q<VisualElement>("how-to-play");
+
         root.Q<Button>("play-button").clicked += Play;
         root.Q<Button>("quit-button").clicked += Quit;
+        root.Q<Button>("how-to-play-button").clicked += () => HowToPlay.AddToClassList("visible");
+        root.Q<Button>("how-to-play-back-button").clicked += () => HowToPlay.RemoveFromClassList("visible");
     }
 
     private void Play()
