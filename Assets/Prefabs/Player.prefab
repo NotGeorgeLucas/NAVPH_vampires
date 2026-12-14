@@ -163,7 +163,8 @@ MonoBehaviour:
     <objectInteractionType>k__BackingField: 4
     _suspicionOnUse: 15
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  Hand: {fileID: 6034650777163426952}
+  Hand: {fileID: 639257729053578428}
+  Stake: {fileID: 7437974123691727097, guid: 1fdb3faf5bc01ec6ca2efea419e5f2d0, type: 3}
 --- !u!114 &2637971897912563635
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -757,6 +758,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 39322240906249920}
   m_SourcePrefab: {fileID: 100100000, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+--- !u!1 &639257729053578428 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1262250383720426611, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+  m_PrefabInstance: {fileID: 1827181126736214223}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1556585604377331102 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
@@ -788,11 +794,6 @@ Transform:
 --- !u!95 &5202192087766287710 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
-  m_PrefabInstance: {fileID: 1827181126736214223}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &6034650777163426952 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -3826914656204319673, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
   m_PrefabInstance: {fileID: 1827181126736214223}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3489965628216672954

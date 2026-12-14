@@ -169,59 +169,59 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.2585659
+      value: 2.765007
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.034926653
+      value: 0.6038273
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.4901648
+      value: 0.39531898
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.92831767
+      value: 0.6858387
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.23038167
+      value: -0.15774907
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.28321472
+      value: -0.69237226
       objectReference: {fileID: 0}
     - target: {fileID: 2998068150631603326, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.07028573
+      value: -0.15925185
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.2585659
+      value: 2.765007
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.034926653
+      value: 0.6038273
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.4901648
+      value: 0.39531898
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.92831767
+      value: 0.6858387
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.23038165
+      value: -0.15774909
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.28321472
+      value: -0.69237226
       objectReference: {fileID: 0}
     - target: {fileID: 5730330827360524714, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.07028574
+      value: -0.15925185
       objectReference: {fileID: 0}
     - target: {fileID: 7785861754216003747, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
       propertyPath: m_Name
@@ -256,17 +256,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4359272181323835828, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
   m_PrefabInstance: {fileID: 30426829}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &30426831 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4455986869511737146, guid: e0dfaa02466e17e7493eeaab2a5f06e5, type: 3}
-  m_PrefabInstance: {fileID: 30426829}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 89875cdc57c54474a8a74efd9b2a3b5d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineInputAxisController
 --- !u!114 &30426832
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -279,8 +268,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d64e42026c71354591b4d8dde7c497b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameOverScreen
-  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  CameraInput: {fileID: 30426831}
 --- !u!1 &86092052
 GameObject:
   m_ObjectHideFlags: 0
@@ -342,6 +329,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d166d2a529726c4a9c3f61c23a9ecf6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  InputActions: {fileID: 0}
+  CameraInput: {fileID: 0}
 --- !u!4 &159912343
 Transform:
   m_ObjectHideFlags: 0

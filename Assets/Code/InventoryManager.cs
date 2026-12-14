@@ -42,6 +42,7 @@ public class ToolUsage : MonoBehaviour
     [Header("Config")]
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] GameObject Hand;
+    [SerializeField] GameObject Stake;
 
     private InputAction useItemAction;
     private InputAction attackAction;
@@ -75,6 +76,9 @@ public class ToolUsage : MonoBehaviour
                 if (holdTime >= 1f)
                 {
                     interactionManager.AttemptToolUse();
+                    SelectedItemIndex = null;
+		    SpawnedItem = Instantiate(Stake, Hand.transform);
+                    interactionManager.interactionType = ObjectInteractionType.Kill;
                 }
             } else
             {
