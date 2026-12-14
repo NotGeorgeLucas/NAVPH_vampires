@@ -3,7 +3,12 @@ guid: 8e654dd49a03b28b8b6f9a7fb361b91b
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rohy_steny
+    second: {fileID: 2100000, guid: 7e13e44a6049814aaa5f97350a7178a6, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
