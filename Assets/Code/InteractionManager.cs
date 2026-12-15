@@ -3,8 +3,7 @@ using UnityEngine;
 
 public class InteractionManager : MonoBehaviour
 {
-    [SerializeField] Transform cameraLookSource;
-    [SerializeField] Transform cameraLookTarget;
+    [SerializeField] PlayerController controller;
     private Dictionary<EntityId, (InteractionIndicator ind, ObjectInteractionType type)> loadedInteractionPoints = new();
 
     private ObjectInteractionType _interactionType = ObjectInteractionType.None;
@@ -94,12 +93,12 @@ public class InteractionManager : MonoBehaviour
 
         if (possibleInteractions.Count > 0)
         {
-            Vector3 camLookVector = (cameraLookTarget.position - cameraLookSource.position).normalized;
+            Vector3 camLookVector = (controller.GetActiveCameraLookPos().position - controller.GetActiveCameraPos().position).normalized;
             InteractionIndicator bestCandidate = null;
             float bestCandidateValue = float.MinValue;
             foreach(var indicator in possibleInteractions)
             {
-                Vector3 camObjectVector = (indicator.transform.position - cameraLookSource.position).normalized;
+                Vector3 camObjectVector = (indicator.transform.position - controller.GetActiveCameraPos().position).normalized;
                 float dot = Vector3.Dot(camLookVector, camObjectVector);
 
                 if (dot > bestCandidateValue)
