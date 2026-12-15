@@ -1,5 +1,5 @@
 public static class SceneNames
 {
     public const string MainMenu = "MainMenu";
-    public const string Game = "SampleScene";
+    public const string Game = "MainLevel";
 }

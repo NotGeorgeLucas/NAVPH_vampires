@@ -17,7 +17,7 @@ public class GameManager : MonoBehaviour
 {
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] CinemachineInputAxisController CameraInput;
-    private static readonly string[] GameplayActions = { "Interact", "Attack", "Notebook" };
+    private static readonly string[] GameplayActions = { "Interact", "Attack", "Notebook", "Look", "SwitchCameraPov"};
     public static event Action<GameResult> OnGameEnded;
     public static bool IsOver { get; private set; }
     private static GameManager instance;
