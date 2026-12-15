@@ -14,6 +14,9 @@
         },
         {
             "m_Id": "e89a1d6a21c2488cbf77615f7c1f6a92"
+        },
+        {
+            "m_Id": "ad8bdd5162134958a4991b52df64d936"
         }
     ],
     "m_Keywords": [],
@@ -95,6 +98,9 @@
         },
         {
             "m_Id": "c035417c866a430abdf2e8bf12f7b2ca"
+        },
+        {
+            "m_Id": "8a38968188014ffd89c9f8101a585c01"
         }
     ],
     "m_GroupDatas": [],
@@ -180,6 +186,20 @@
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "bb6207d0e17f4ea19a7c4a5b88586522"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "8a38968188014ffd89c9f8101a585c01"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "b7cec4351fd44fd59eaac1051a9dabd4"
                 },
                 "m_SlotId": 0
             }
@@ -1552,6 +1572,42 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
+    "m_ObjectId": "8a38968188014ffd89c9f8101a585c01",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "Property",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 464.9999694824219,
+            "y": 213.99998474121095,
+            "width": 140.00003051757813,
+            "height": 34.00004577636719
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "a1280f60cafb4783801270ce0a33bbe7"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_Property": {
+        "m_Id": "ad8bdd5162134958a4991b52df64d936"
+    }
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.MultiplyNode",
     "m_ObjectId": "8a6747d3a06a4e56a9c7a0b1689d5a64",
     "m_Group": {
@@ -1828,6 +1884,24 @@
 {
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "a1280f60cafb4783801270ce0a33bbe7",
+    "m_Id": 0,
+    "m_DisplayName": "Smoothness",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_HideConnector": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_CustomBinding": "",
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
     "m_ObjectId": "a52ad7dd4ddb4010991d14d80722bbe8",
     "m_Id": 5,
     "m_DisplayName": "Z Buffer Sign",
@@ -1931,6 +2005,51 @@
     "m_Property": {
         "m_Id": "ba1dc844d4334b73a84699ed049957be"
     }
+}
+
+{
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+    "m_ObjectId": "ad8bdd5162134958a4991b52df64d936",
+    "m_Guid": {
+        "m_GuidSerialized": "368aa64a-4873-48f0-86fe-6876dd136903"
+    },
+    "promotedFromAssetID": "",
+    "promotedFromCategoryName": "",
+    "promotedOrdering": -1,
+    "m_Name": "Smoothness",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Smoothness",
+    "m_DefaultReferenceName": "_Smoothness",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "hideConnector": false,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": 0.5,
+    "m_FloatType": 0,
+    "m_LiteralFloatMode": false,
+    "m_RangeValues": {
+        "x": 0.0,
+        "y": 1.0
+    },
+    "m_SliderType": 0,
+    "m_SliderPower": 3.0,
+    "m_EnumType": 0,
+    "m_CSharpEnumString": "",
+    "m_EnumNames": [
+        "Default"
+    ],
+    "m_EnumValues": [
+        0
+    ]
 }
 
 {
@@ -2394,6 +2513,9 @@
         },
         {
             "m_Id": "e89a1d6a21c2488cbf77615f7c1f6a92"
+        },
+        {
+            "m_Id": "ad8bdd5162134958a4991b52df64d936"
         }
     ]
 }

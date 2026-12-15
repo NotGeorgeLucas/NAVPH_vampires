@@ -46,6 +46,7 @@ Material:
     - _MinDistance: 0.1
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _Smoothness: 0.03
     m_Colors:
     - _BaseColor: {r: 0.21960784, g: 0.10980392, b: 0.043137256, a: 1}
   m_BuildTextureStacks: []
