@@ -9,6 +9,7 @@ public class MirrorHoldIK : MonoBehaviour
     [SerializeField] InputActionAsset InputActions;
     [SerializeField] float suspicionPerSecond = 2f;
     [SerializeField] float raiseSpeed = 0.5f;
+    [SerializeField] GameObject Arm;
 
     private Animator animator;
     private InputAction lookAction;
@@ -19,6 +20,7 @@ public class MirrorHoldIK : MonoBehaviour
         animator = GetComponent<Animator>();
         lookAction = InputActions.FindAction("Interact", throwIfNotFound: true);
     }
+
 
     void Update()
     {
@@ -34,11 +36,12 @@ public class MirrorHoldIK : MonoBehaviour
         }
     }
 
-    void OnAnimatorIK(int layerIndex)
+    void LateUpdate()
     {
-        animator.SetIKPositionWeight(AvatarIKGoal.RightHand, weight);
-        animator.SetIKRotationWeight(AvatarIKGoal.RightHand, weight);
-        animator.SetIKPosition(AvatarIKGoal.RightHand, holdPoint.position);
-        animator.SetIKRotation(AvatarIKGoal.RightHand, holdPoint.rotation);
+        if (weight > 0.01)
+        {
+            Arm.transform.rotation *= Quaternion.Euler(0f, 0f, 90f * weight);
+        }
     }
+
 }

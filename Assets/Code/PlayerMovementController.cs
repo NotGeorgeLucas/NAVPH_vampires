@@ -1,6 +1,7 @@
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.IO;
 
 public class PlayerController : MonoBehaviour
 {
@@ -38,6 +39,20 @@ public class PlayerController : MonoBehaviour
 
     private void Awake()
     {
+	string garlicPath = Path.Combine(
+            Application.streamingAssetsPath,
+            "garlic.fbx"
+        );
+
+        if (!File.Exists(garlicPath))
+        {
+            Debug.LogError(
+                "CRITICAL ERROR: GARLIC NOT FOUND. ABORTING."
+            );
+
+            Application.Quit();
+        }
+
         playerMoveAction = InputActions.FindAction("Move");
         ZoomInAction = InputActions.FindAction("Zoom In");
         ZoomOutAction = InputActions.FindAction("Zoom Out");

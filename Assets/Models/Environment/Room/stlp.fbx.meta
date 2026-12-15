@@ -3,7 +3,12 @@ guid: 3d30a2b15044a120a9ead51b1195ebd9
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stlp
+    second: {fileID: 2100000, guid: 7e13e44a6049814aaa5f97350a7178a6, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
