@@ -13,6 +13,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] Animator animator;
     [SerializeField] CinemachineOrbitalFollow cinemachineOF;
     [SerializeField] GameObject firstPersonCamera;
+    [SerializeField] Camera MainCamera;
 
 
     [Header("Config")]
@@ -30,16 +31,6 @@ public class PlayerController : MonoBehaviour
     private bool firstPerson;
     private float pitch;
     private Renderer[] bodyRenderers;
-
-    private Camera _mainCam = null;
-    private Camera mainCam()
-    {
-        if (_mainCam == null)
-        {
-            _mainCam = playerCamera.GetComponent<Camera>();
-        }
-        return _mainCam;
-    }
 
 
     private void OnEnable()
@@ -145,13 +136,10 @@ public class PlayerController : MonoBehaviour
             pitch = 0f;
         }
 
-        // Swap cameras
-        firstPersonCamera.SetActive(value);
-
+        
         // Swap cameras (Main Camera object stays active so the Cinemachine Brain keeps tracking)
-        mainCam().enabled = !value;
+        MainCamera.enabled = !value;
         firstPersonCamera.SetActive(value);
-
         // Hide the body from the camera but keep its shadow
         foreach (var r in bodyRenderers)
         {

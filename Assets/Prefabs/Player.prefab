@@ -354,6 +354,7 @@ MonoBehaviour:
   animator: {fileID: 6968289309436344924}
   cinemachineOF: {fileID: 8225530270092109365}
   firstPersonCamera: {fileID: 7315558284423869843}
+  MainCamera: {fileID: 8002954782523454965}
   speed: 6
   playerRotateDampening: 0.1
   lookSensitivity: 0.1
