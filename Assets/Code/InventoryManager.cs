@@ -9,6 +9,7 @@ public class ToolUsage : MonoBehaviour
 {
     [SerializeField] InteractionManager interactionManager;
     [SerializeField] SuspicionManager suspicionManager;
+    [SerializeField] Animator animator;
 
     public int? SelectedItemIndex {get; private set; } = null;
     [SerializeField] List<Item> Items = new List<Item> {
@@ -64,7 +65,8 @@ public class ToolUsage : MonoBehaviour
         {
             bool success = interactionManager.AttemptToolUse();
             if (success)
-	        {
+            {
+                animator.SetTrigger("interact");
                 item.Decrease();
                 suspicionManager.increaseSuspicion(item.SuspicionOnUse);
             }
@@ -78,7 +80,9 @@ public class ToolUsage : MonoBehaviour
                     interactionManager.AttemptToolUse();
                     SelectedItemIndex = null;
 		    SpawnedItem = Instantiate(Stake, Hand.transform);
+		    animator.SetTrigger("kill");
                     interactionManager.interactionType = ObjectInteractionType.Kill;
+                    holdTime = 0f;
                 }
             } else
             {
