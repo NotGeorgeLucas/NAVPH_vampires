@@ -377,7 +377,7 @@ CharacterController:
   m_Enabled: 1
   serializedVersion: 3
   m_Height: 1.8
-  m_Radius: 0.24
+  m_Radius: 0.31
   m_SlopeLimit: 45
   m_StepOffset: 0.05
   m_SkinWidth: 0.08
@@ -809,7 +809,7 @@ Transform:
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
   m_LocalRotation: {x: -0.16288428, y: 0.6415444, z: 0.14197552, w: 0.73602474}
-  m_LocalPosition: {x: 17.116875, y: 0.055098057, z: -6.369631}
+  m_LocalPosition: {x: -2.1831253, y: 0.6430981, z: 0.25036937}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
