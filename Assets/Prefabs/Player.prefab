@@ -164,6 +164,7 @@ GameObject:
   - component: {fileID: 4788257881068110696}
   - component: {fileID: 4285369921901786988}
   - component: {fileID: 741031889465507790}
+  - component: {fileID: 4956117563679445097}
   m_Layer: 3
   m_Name: FPCamera
   m_TagString: Untagged
@@ -282,6 +283,14 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!81 &4956117563679445097
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7315558284423869843}
+  m_Enabled: 1
 --- !u!1 &7785861754216003747
 GameObject:
   m_ObjectHideFlags: 0
@@ -297,7 +306,6 @@ GameObject:
   - component: {fileID: 2637971897912563635}
   - component: {fileID: 1550860174161874175}
   - component: {fileID: 2628937432321607534}
-  - component: {fileID: 7921328016820260216}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -473,14 +481,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   guiRef: {fileID: 7400048769373031257}
---- !u!81 &7921328016820260216
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7785861754216003747}
-  m_Enabled: 1
 --- !u!1 &8001316195737517715
 GameObject:
   m_ObjectHideFlags: 0
@@ -792,6 +792,7 @@ GameObject:
   - component: {fileID: 8002954782523454965}
   - component: {fileID: 8842076813753217533}
   - component: {fileID: 636856097028841440}
+  - component: {fileID: 8877365438579027862}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -941,6 +942,14 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!81 &8877365438579027862
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8855763498956293178}
+  m_Enabled: 1
 --- !u!1001 &3489965628216672954
 PrefabInstance:
   m_ObjectHideFlags: 0

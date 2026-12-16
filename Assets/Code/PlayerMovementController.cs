@@ -69,6 +69,19 @@ public class PlayerController : MonoBehaviour
         lookAction = InputActions.FindAction("Look");
         switchCameraAction = InputActions.FindAction("SwitchCameraPov");
         bodyRenderers = GetComponentsInChildren<Renderer>();
+
+
+        // Set the main camera up to avoid issues with two main cams
+        // true = also search inactive objects, since the first-person camera starts disabled
+        Camera fpCam = firstPersonCamera.GetComponentInChildren<Camera>(true);
+        fpCam.tag = "MainCamera";
+
+        // avoid the two Audio Listeners warning
+        if (fpCam.TryGetComponent(out AudioListener listener))
+            listener.enabled = false;
+
+        // start in third person, so Camera.main is unambiguous from here on
+        firstPersonCamera.SetActive(false);
     }
 
 
