@@ -4,6 +4,6 @@
         <ui:Label text="Label" name="HowToPlay" class="how-to-play_title"/>
         <ui:Label text="Label" name="aim" class="how-to-play_text"/>
         <ui:Label text="Label" name="controls" class="how-to-play_text"/>
-        <ui:Button text="Back" name="how-to-play-back-button" class="how-to-play_back" style="background-color: rgb(67, 0, 0); color: rgb(255, 255, 255); font-size: 21px; margin-top: 10px;"/>
+        <ui:Button text="Back" name="how-to-play-back-button" class="game-button"/>
     </ui:VisualElement>
 </ui:UXML>
