@@ -40,7 +40,11 @@ public class ActivityPoint : MonoBehaviour
 
     public Transform getAnimationViewPoint()
     {
-        return interactionPoint.transform;
+        if (interactionPoint)
+        {
+            return interactionPoint.transform;
+        }
+        return null;
     }
 
 

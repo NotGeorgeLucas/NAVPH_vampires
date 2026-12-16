@@ -113,13 +113,16 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
             if (animID != -1)
             {
                 Transform viewPoint = ap.getAnimationViewPoint();
-                Vector3 dir = viewPoint.position - transform.position;
-                dir.y = 0f;
-                
-                if (dir.sqrMagnitude > 0.0001f)
+                if (viewPoint != null)
                 {
-                    Quaternion targetRot = Quaternion.LookRotation(dir);
-                    RotateToTarget(targetRot, 0.3f);
+                    Vector3 dir = viewPoint.position - transform.position;
+                    dir.y = 0f;
+
+                    if (dir.sqrMagnitude > 0.0001f)
+                    {
+                        Quaternion targetRot = Quaternion.LookRotation(dir);
+                        RotateToTarget(targetRot, 0.3f);
+                    }
                 }
 
                 animator().SetInteger("ActivityAnimID", animID);

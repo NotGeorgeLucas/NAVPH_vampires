@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 497455103599463266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.02, y: 0.541, z: 0.554}
+  m_LocalPosition: {x: 0.02, y: 0.541, z: 0.264}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -90,8 +90,8 @@ Transform:
   m_GameObject: {fileID: 6702396095337371582}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.38128, y: 0.38128, z: 0.38128}
+  m_LocalPosition: {x: 0, y: 0, z: 0.029}
+  m_LocalScale: {x: 0.047640935, y: 0.047640935, z: 0.047640935}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2178157859102253557}
@@ -163,8 +163,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4788257881068110696}
   - component: {fileID: 4285369921901786988}
-  - component: {fileID: 7947539066143475406}
   - component: {fileID: 741031889465507790}
+  - component: {fileID: 4956117563679445097}
   m_Layer: 3
   m_Name: FPCamera
   m_TagString: Untagged
@@ -181,7 +181,7 @@ Transform:
   m_GameObject: {fileID: 7315558284423869843}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.745, z: 0}
+  m_LocalPosition: {x: 0, y: 0.8046, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -239,14 +239,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &7947539066143475406
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7315558284423869843}
-  m_Enabled: 1
 --- !u!114 &741031889465507790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -291,6 +283,14 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!81 &4956117563679445097
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7315558284423869843}
+  m_Enabled: 1
 --- !u!1 &7785861754216003747
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,8 +541,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.16288356, y: 0.6415474, z: 0.14197604, w: 0.73602223}
-  m_LocalPosition: {x: -2.1831253, y: 0.6430981, z: 0.25036937}
+  m_LocalRotation: {x: 0.07149314, y: 0.9272252, z: 0.2334029, w: -0.28401637}
+  m_LocalPosition: {x: 0.9721666, y: 0.521, z: 1.6723251}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -625,7 +625,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: 82.15304
+    Value: -145.93742
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -635,7 +635,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: 5.855381
+    Value: -10
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -707,11 +707,11 @@ MonoBehaviour:
     Enabled: 1
     DistanceLimit: 0
     MinimumOcclusionTime: 0.1
-    CameraRadius: 0.01
+    CameraRadius: 0.3
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
-    Strategy: 1
+    Strategy: 0
     MaximumEffort: 4
     SmoothingTime: 0.25
     Damping: 0.4
@@ -790,9 +790,9 @@ GameObject:
   m_Component:
   - component: {fileID: 2998068150631603326}
   - component: {fileID: 8002954782523454965}
-  - component: {fileID: 6197759961635493771}
   - component: {fileID: 8842076813753217533}
   - component: {fileID: 636856097028841440}
+  - component: {fileID: 8877365438579027862}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -808,8 +808,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.16288428, y: 0.6415444, z: 0.14197552, w: 0.73602474}
-  m_LocalPosition: {x: -2.1831253, y: 0.6430981, z: 0.25036937}
+  m_LocalRotation: {x: 0.07149314, y: 0.9272252, z: 0.2334029, w: -0.28401637}
+  m_LocalPosition: {x: 20.272167, y: -0.06699997, z: -4.9476748}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -866,14 +866,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &6197759961635493771
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8855763498956293178}
-  m_Enabled: 1
 --- !u!114 &8842076813753217533
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -950,6 +942,14 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!81 &8877365438579027862
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8855763498956293178}
+  m_Enabled: 1
 --- !u!1001 &3489965628216672954
 PrefabInstance:
   m_ObjectHideFlags: 0
