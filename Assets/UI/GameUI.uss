@@ -219,6 +219,18 @@
     margin-bottom: 20px;
 }
 
+.game-over_score {
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+    -unity-text-align: upper-center;
+    display: none;
+}
+
+.game-over_score.visible {
+    display: flex;
+}
+
 .suspicion-container {
     position: absolute;
     left: 20px;

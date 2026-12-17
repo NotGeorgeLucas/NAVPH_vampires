@@ -33,6 +33,13 @@ public class GameManager : MonoBehaviour
         if (IsOver) return;
         IsOver = true;
 
+        if (result == GameResult.VampireKilled)
+        {
+            SuspicionManager suspicion = FindAnyObjectByType<SuspicionManager>();
+            ScoreManager.AddResult(Time.timeSinceLevelLoad,
+                suspicion != null ? suspicion.CurrentSuspicion : 0f);
+        }
+
         Debug.Log($"Game over: {result}");
 
         if (delay > 0f && instance != null)

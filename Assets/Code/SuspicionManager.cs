@@ -20,6 +20,8 @@ public class SuspicionManager : MonoBehaviour
     }
     float maxSuspicionValue = 100f;
 
+    public float CurrentSuspicion => _currentSuspicion;
+
     public void increaseSuspicion(float value)
     {
         // Just like negative damage should not be healing, negative suspicion should not work like this
