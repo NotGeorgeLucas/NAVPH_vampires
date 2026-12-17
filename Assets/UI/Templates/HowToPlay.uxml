@@ -1,9 +1,66 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/Templates/HowToPlay.uss?fileID=7433441132597879392&amp;guid=5f58fc271ac6ac24ba84effaba84306c&amp;type=3#HowToPlay"/>
-    <ui:VisualElement class="how-to-play_panel" style="border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; border-left-color: rgb(51, 0, 0); border-right-color: rgb(51, 0, 0); border-top-color: rgb(51, 0, 0); border-bottom-color: rgb(51, 0, 0); border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px;">
-        <ui:Label text="Label" name="HowToPlay" class="how-to-play_title"/>
-        <ui:Label text="Label" name="aim" class="how-to-play_text"/>
-        <ui:Label text="Label" name="controls" class="how-to-play_text"/>
-        <ui:Button text="Back" name="how-to-play-back-button" class="how-to-play_back" style="background-color: rgb(67, 0, 0); color: rgb(255, 255, 255); font-size: 21px; margin-top: 10px;"/>
+    <ui:VisualElement class="how-to-play_panel">
+        <ui:Label text="How To Play" class="how-to-play_title"/>
+        <ui:Label text="A vampire is hiding among the guests. Look for traits of the vampire, test suspects with your tools and stake the right one. Kill an innocent and you lose. Tools raise suspicion: if the meter fills up, the vampire escapes." class="how-to-play_aim"/>
+        <ui:ScrollView horizontal-scroller-visibility="Hidden" class="how-to-play_scroll">
+            <ui:VisualElement class="how-to-play_columns">
+                <ui:VisualElement class="how-to-play_column">
+                    <ui:Label text="Controls" class="how-to-play_heading"/>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="WASD" class="how-to-play_key"/>
+                        <ui:Label text="Move" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Mouse" class="how-to-play_key"/>
+                        <ui:Label text="Look around" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="C" class="how-to-play_key"/>
+                        <ui:Label text="Switch first / third person" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="1 - 4" class="how-to-play_key"/>
+                        <ui:Label text="Take or put away a tool" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="LMB" class="how-to-play_key"/>
+                        <ui:Label text="Use the tool" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="F" class="how-to-play_key"/>
+                        <ui:Label text="Open the notebook, click a guest to add them" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Hold Q" class="how-to-play_key"/>
+                        <ui:Label text="Stake a nearby guest (with empty hands)" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Esc" class="how-to-play_key"/>
+                        <ui:Label text="Pause" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="how-to-play_column">
+                    <ui:Label text="Tools" class="how-to-play_heading"/>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Mirror" class="how-to-play_key"/>
+                        <ui:Label text="Hold LMB to raise it" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Garlic" class="how-to-play_key"/>
+                        <ui:Label text="Spray it near a guest" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Silver" class="how-to-play_key"/>
+                        <ui:Label text="Swap the cutlery on a table" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="how-to-play_row">
+                        <ui:Label text="Candle" class="how-to-play_key"/>
+                        <ui:Label text="Swap a candle to release garlic smoke" class="how-to-play_text"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+        <ui:Button text="Back" name="how-to-play-back-button" class="game-button"/>
     </ui:VisualElement>
 </ui:UXML>

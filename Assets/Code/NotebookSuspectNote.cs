@@ -6,6 +6,7 @@ public enum Trait
 {
     Fangs,
     PaleSkin,
+    RedEyes,
     NoReflection,
     GarlicReaction,
     SilverReaction

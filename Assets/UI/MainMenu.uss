@@ -1,23 +1,17 @@
 :root {
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/Cormorant.asset?fileID=11400000&guid=3aa60f9c22a71044688a466c8f96b197&type=2#Cormorant");
 }
 
 .main-menu {
     flex-grow: 1;
-    background-color: rgb(22, 0, 0);
+    background-color: rgb(0, 0, 0);
     justify-content: center;
     align-items: center;
 }
 
 .menu_title {
-    font-size: 60px;
-    color: rgb(96, 0, 0);
+    font-size: 90px;
+    color: rgb(136, 0, 0);
     margin-bottom: 40px;
-}
-
-.menu_button {
-    font-size: 22px;
-    width: 230px;
-    margin-top: 6px;
-    margin-bottom: 6px;
-    background-color: rgb(0, 0, 0);
+    -unity-font-definition: url("project://database/Assets/UI/Fonts/Unifraktur.asset?fileID=11400000&guid=03e3486e82d814942b17a3185beca6f5&type=2#Unifraktur");
 }

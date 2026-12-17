@@ -32,6 +32,8 @@ public class Notebook : MonoBehaviour
     private VisualElement NotebookRoot;
     private InputAction InteractAction;
     private InputAction AttackAction;
+    private InputAction LookAction;
+    private InputAction SwitchCameraAction;
     private readonly List<NotebookSuspectNote> Notes = new List<NotebookSuspectNote>();
     private Label MessageLabel;
     private IVisualElementScheduledItem HideMessageTask;
@@ -45,6 +47,8 @@ public class Notebook : MonoBehaviour
         NotebookAction = InputActions.FindAction("Notebook", throwIfNotFound: true);
         InteractAction = InputActions.FindAction("Interact", throwIfNotFound: true);
         AttackAction = InputActions.FindAction("Attack", throwIfNotFound: true);
+        LookAction = InputActions.FindAction("Look", throwIfNotFound: true);
+        SwitchCameraAction = InputActions.FindAction("SwitchCameraPov", throwIfNotFound: true);
     }
 
     void Update()
@@ -100,11 +104,15 @@ public class Notebook : MonoBehaviour
         {
             InteractAction.Disable();
             AttackAction.Disable();
+            LookAction.Disable();
+            SwitchCameraAction.Disable();
         }
         else
         {
             InteractAction.Enable();
             AttackAction.Enable();
+            LookAction.Enable();
+            SwitchCameraAction.Enable();
         }
     }
 
@@ -244,6 +252,7 @@ public class Notebook : MonoBehaviour
     {
         Trait.Fangs => "Fangs",
         Trait.PaleSkin => "Pale skin",
+        Trait.RedEyes => "Red eyes",
         Trait.NoReflection => "No reflection",
         Trait.GarlicReaction => "Reacts to garlic",
         Trait.SilverReaction => "Reacts to silver",
