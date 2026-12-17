@@ -1,0 +1,12 @@
+.results_cell {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.results_header {
+    color: rgb(136, 0, 0);
+}

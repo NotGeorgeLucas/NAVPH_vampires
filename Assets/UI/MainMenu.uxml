@@ -1,12 +1,25 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <ui:Template name="HowToPlay" src="project://database/Assets/UI/Templates/HowToPlay.uxml?fileID=9197481963319205126&amp;guid=0c669f6ac203c9944abbf77c2983a1b7&amp;type=3#HowToPlay"/>
+    <ui:Template name="Results" src="/Assets/UI/Templates/Results.uxml"/>
     <Style src="project://database/Assets/UI/MainMenu.uss?fileID=7433441132597879392&amp;guid=99f812df0bcd0bf45aef67421abd218d&amp;type=3#MainMenu"/>
     <Style src="/Assets/UI/Common.uss"/>
+    <Style src="/Assets/UI/Templates/HowToPlay.uss"/>
     <ui:VisualElement name="main-menu" class="main-menu" style="flex-grow: 1;">
         <ui:Label text="Trail Of Blood" class="menu_title"/>
         <ui:Button text="Play" name="play-button" class="game-button"/>
         <ui:Button text="How To Play" name="how-to-play-button" class="game-button"/>
+        <ui:Button text="Results" name="results-button" class="game-button"/>
         <ui:Button text="Quit" name="quit-button" class="game-button"/>
     </ui:VisualElement>
     <ui:Instance template="HowToPlay" name="how-to-play" class="how-to-play"/>
+    <ui:Instance template="Results" name="results" class="how-to-play"/>
+    <ui:VisualElement name="loadout" class="how-to-play">
+        <ui:VisualElement class="how-to-play_panel">
+            <ui:Label text="Choose your tools" class="how-to-play_title"/>
+            <ui:Label text="The fewer you take, the higher your score" class="how-to-play_aim"/>
+            <ui:VisualElement name="loadout-list"/>
+            <ui:Button text="Start" name="loadout-start-button" class="game-button"/>
+            <ui:Button text="Back" name="loadout-back-button" class="game-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
 </ui:UXML>

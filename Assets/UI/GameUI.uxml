@@ -25,6 +25,7 @@
         <ui:VisualElement name="game-over" class="game-over" style="flex-grow: 1;">
             <ui:Label text="Label" name="game-over-title" class="game-over_title"/>
             <ui:Label text="Label" name="game-over-text" class="game-over_text"/>
+            <ui:Label name="game-over-score" class="game-over_score"/>
             <ui:Button text="Play Again" name="restart-button" class="game-button"/>
             <ui:Button text="Main Menu" name="game-over-menu-button" class="game-button"/>
         </ui:VisualElement>

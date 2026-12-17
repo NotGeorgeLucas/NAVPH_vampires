@@ -69,6 +69,7 @@ public class GameUI : MonoBehaviour
             }
             item.Q<Label>("item-name").text = Item.Name;
             item.Q<Label>("item-count").text = Item.UsesLeft == 0 ? "" : Item.UsesLeft.ToString();
+            item.EnableInClassList("not-taken", Loadout.Counts[index] == 0);
             index++;
             ItemContainer.Add(element);
         }
