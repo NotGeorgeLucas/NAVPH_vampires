@@ -17,3 +17,9 @@
 .game-button:active {
     background-color: rgb(8, 0, 0);
 }
+
+.game-button:hover,
+.game-button:focus,
+.game-button:active {
+    border-color: rgb(136, 0, 0);
+}
