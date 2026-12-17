@@ -15,3 +15,27 @@
     margin-bottom: 40px;
     -unity-font-definition: url("project://database/Assets/UI/Fonts/Unifraktur.asset?fileID=11400000&guid=03e3486e82d814942b17a3185beca6f5&type=2#Unifraktur");
 }
+
+.loadout_row {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.loadout_name {
+    width: 180px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.loadout_count {
+    width: 60px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.game-button.loadout_button {
+    width: 36px;
+    height: 32px;
+}

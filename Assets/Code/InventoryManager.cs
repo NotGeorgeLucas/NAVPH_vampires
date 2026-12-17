@@ -53,6 +53,12 @@ public class ToolUsage : MonoBehaviour
     {
         useItemAction = InputActions.FindAction("Interact");
         attackAction = InputActions.FindAction("Attack");
+
+        for (int i = 1; i < Items.Count; i++)
+        {
+            Items[i].MaxUses = Loadout.Counts[i];
+            Items[i].UsesLeft = Loadout.Counts[i];
+        }
     }
 
 
@@ -93,7 +99,7 @@ public class ToolUsage : MonoBehaviour
         
         // Manage Inventory Item Selection
         int? toSelect = GetItemToSelect();
-        if (toSelect is null || toSelect < 0 || toSelect > 3)
+        if (toSelect is null || toSelect < 0 || toSelect > 3 || Loadout.Counts[toSelect.Value] == 0)
 	    {
             return;
         }

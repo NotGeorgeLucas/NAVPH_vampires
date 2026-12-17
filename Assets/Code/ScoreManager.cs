@@ -27,7 +27,7 @@ public static class ScoreManager
     private const int MaxResults = 10;
     private const string SaveKey = "BestScores";
 
-    public static int ItemsTaken = MaxItems;
+    public static int ItemsTaken => Loadout.Total;
     public static ScoreEntry Last { get; private set; }
 
     public static void AddResult(float seconds, float suspicion)
