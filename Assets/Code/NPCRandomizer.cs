@@ -80,6 +80,7 @@ public class NPCRandomizer : MonoBehaviour
 
             ri.SetClothes();
             ri.SetFace();
+            ri.SetHair();
         }
 
         // Pick vampires, then red herrings

@@ -40,6 +40,7 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats: []
-    m_Colors: []
+    m_Colors:
+    - _Color: {r: 0.4746802, g: 0.0703517, b: 0.047390036, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

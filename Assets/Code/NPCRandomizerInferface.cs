@@ -40,13 +40,13 @@ public class NPCRandomizerInferface : MonoBehaviour
     }
 
 
-    public void SetMainBody(int texID)
+    private void SetMainBody(int texID)
     {
         MainClothesRenderer.material.mainTexture = MainTex[texID];
         // MainClothesRenderer.material.color = Color.white;
     }
 
-    public void SetSleeves(int texID)
+    private void SetSleeves(int texID)
     {
         SleeveRenderer.material.mainTexture = SleeveTex[texID];
         // SleeveRenderer.material.color = Color.white;
