@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="/Assets/UI/Templates/HowToPlay.uss"/>
+    <Style src="/Assets/UI/Templates/Results.uss"/>
+    <ui:VisualElement class="how-to-play_panel">
+        <ui:Label text="Results" class="how-to-play_title"/>
+        <ui:VisualElement class="how-to-play_row">
+            <ui:Label text="Place" class="results_cell results_header"/>
+            <ui:Label text="Score" class="results_cell results_header"/>
+            <ui:Label text="Time" class="results_cell results_header"/>
+            <ui:Label text="Suspicion" class="results_cell results_header"/>
+            <ui:Label text="Items" class="results_cell results_header"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="results-list"/>
+        <ui:Button text="Back" name="results-back-button" class="game-button"/>
+    </ui:VisualElement>
+</ui:UXML>
