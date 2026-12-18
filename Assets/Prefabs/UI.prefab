@@ -111,6 +111,15 @@ MonoBehaviour:
   suspicionBackgroundColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   suspicionFillColor: {r: 0.2941177, g: 0, b: 0.509804, a: 1}
   suspicionTicker: {fileID: 2262041033993751159}
+  passiveThreshold: 0.3
+  fastThreshold: 0.6
+  maxThreshold: 0.9
+  passiveVolume: 0.3
+  fastVolume: 0.65
+  fastPitch: 1.3
+  burstLoops: 2
+  volumeFadeSpeed: 1.5
+  pitchChangeSpeed: 0.5
 --- !u!114 &987154981978566193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -157,11 +166,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 8d2eabce2f30013c9b8a6568401b10f1, type: 3}
+  m_Resource: {fileID: 8300000, guid: c731be16f11df1968951fee6b4260a5c, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
