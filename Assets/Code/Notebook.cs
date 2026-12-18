@@ -25,6 +25,12 @@ public class Notebook : MonoBehaviour
     [SerializeField] VisualTreeAsset SuspectNoteTemplate;
     [SerializeField] GameObject MarkerPrefab;
     [SerializeField] float MarkerHeight = 2.2f;
+    [SerializeField] AudioSource UiAudio;
+    [SerializeField] AudioClip OpenSound;
+    [SerializeField] AudioClip FlipSound;
+    [SerializeField] AudioClip AddSound;
+    [SerializeField] AudioClip TraitSound;
+    [SerializeField] AudioClip DeleteSound;
     public bool IsOpen => NotebookRoot != null && NotebookRoot.ClassListContains("open");
     private VisualElement NotesContainer;
     private InputAction NotebookAction;
@@ -93,6 +99,7 @@ public class Notebook : MonoBehaviour
     {
         if (NotebookRoot == null) return;
         NotebookRoot.ToggleInClassList("open");
+        PlaySound(OpenSound);
 
         Cursor.lockState = IsOpen ? CursorLockMode.None : CursorLockMode.Locked;
         Cursor.visible = IsOpen;
@@ -151,6 +158,7 @@ public class Notebook : MonoBehaviour
 
         NotebookSuspectNote suspectNote = new NotebookSuspectNote{ Npc = npc, ColorIndex = colorIndex };
         Notes.Add(suspectNote);
+        PlaySound(AddSound);
         suspectNote.Marker = CreateMarker(npc, colorIndex);
         CreateNoteUi(suspectNote);
         SelectNote(suspectNote);
@@ -211,6 +219,7 @@ public class Notebook : MonoBehaviour
             toggle.value = note.Traits.Contains(trait);
             toggle.RegisterValueChangedCallback(evt =>
             {
+                PlaySound(TraitSound);
                 if (evt.newValue) note.Traits.Add(trait);
                 else note.Traits.Remove(trait);
             });
@@ -225,7 +234,11 @@ public class Notebook : MonoBehaviour
         bookmark.AddToClassList("notebook-bookmark");
         bookmark.focusable = false;
         bookmark.style.backgroundColor = Palette[note.ColorIndex];
-        bookmark.clicked += () => SelectNote(note);
+        bookmark.clicked += () =>
+        {
+            PlaySound(FlipSound);
+            SelectNote(note);
+        };
         note.Bookmark = bookmark;
         BookmarksContainer.Add(bookmark);
         bookmark.text = RomanNumbers[note.ColorIndex];
@@ -236,6 +249,7 @@ public class Notebook : MonoBehaviour
 
     private void RemoveSuspectNote(NotebookSuspectNote note)
     {
+        PlaySound(DeleteSound);
         Notes.Remove(note);
         note.Ui?.RemoveFromHierarchy();
         note.Bookmark?.RemoveFromHierarchy();
@@ -292,6 +306,11 @@ public class Notebook : MonoBehaviour
             note.Ui.AddToClassList("selected");
             note.Bookmark.AddToClassList("selected");
         }
+    }
+
+    private void PlaySound(AudioClip clip)
+    {
+        if (clip != null) UiAudio.PlayOneShot(clip);
     }
 
     public void Close()
