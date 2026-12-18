@@ -20,6 +20,16 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
             return _animator;
         }
     }
+
+    private AudioSource _audioSource = null;
+    private AudioSource audioSource()
+    {
+        if (_audioSource == null)
+        {
+            _audioSource = GetComponent<AudioSource>();
+        }
+        return _audioSource;
+    }
     public Animator GetAnimator() => animator();
 
     private TraitManager _traitManager;
@@ -201,6 +211,8 @@ public class NPCMoveController : MonoBehaviour, NPCInteractionPoint.IAnimatorPro
         agent.isStopped = true;
         interactionEffect.SetActive(false);
         Debug.Log("I killed em, yeah");
+
+        audioSource().PlayDelayed(0.5f);
 
         GameManager.EndGame(traitManager().isVampire ? GameResult.VampireKilled : GameResult.InnocentKilled, deathAnimationDelay);
     }

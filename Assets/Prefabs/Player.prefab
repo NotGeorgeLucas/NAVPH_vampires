@@ -306,6 +306,7 @@ GameObject:
   - component: {fileID: 2637971897912563635}
   - component: {fileID: 1550860174161874175}
   - component: {fileID: 2628937432321607534}
+  - component: {fileID: 4712450329733066557}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -404,6 +405,7 @@ MonoBehaviour:
     MaxUses: 0
     UsesLeft: 0
     ItemObject: {fileID: 1909156039866217069, guid: 91e2f01fe89b3407197d4bdb66b61aa1, type: 3}
+    OnUseAudio: {fileID: 0}
     <objectInteractionType>k__BackingField: 3
     _suspicionOnUse: 3
   - Name: Garlic Perfume
@@ -411,6 +413,7 @@ MonoBehaviour:
     MaxUses: 2
     UsesLeft: 2
     ItemObject: {fileID: 2197553028344309489, guid: 34bf9ab725140b58eba65cb932166990, type: 3}
+    OnUseAudio: {fileID: 8300000, guid: b1b845527713383b2a20fbf42e837ad6, type: 3}
     <objectInteractionType>k__BackingField: 3
     _suspicionOnUse: 30
   - Name: Silver Cutlery
@@ -418,6 +421,7 @@ MonoBehaviour:
     MaxUses: 3
     UsesLeft: 3
     ItemObject: {fileID: 5364375804097560301, guid: ee97748c0b1d4b6ef9ed34e381fe03d1, type: 3}
+    OnUseAudio: {fileID: 8300000, guid: 1741b0010f6e295e3970fde86206fa55, type: 3}
     <objectInteractionType>k__BackingField: 0
     _suspicionOnUse: 15
   - Name: Incence Candle
@@ -425,11 +429,13 @@ MonoBehaviour:
     MaxUses: 2
     UsesLeft: 2
     ItemObject: {fileID: 1560520792631525544, guid: 859da2ad238f59fe8a651fd6dc74ddb4, type: 3}
+    OnUseAudio: {fileID: 8300000, guid: 8061e1dfe532f79c487674d4796e4f40, type: 3}
     <objectInteractionType>k__BackingField: 4
     _suspicionOnUse: 15
   InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   Hand: {fileID: 8259843522524724709}
   Stake: {fileID: 7437974123691727097, guid: 1fdb3faf5bc01ec6ca2efea419e5f2d0, type: 3}
+  swingAudio: {fileID: 8300000, guid: 6c69e3ea9dd78fa95b3b1a5846d4adb2, type: 3}
 --- !u!114 &2637971897912563635
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -481,6 +487,103 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   guiRef: {fileID: 7400048769373031257}
+--- !u!82 &4712450329733066557
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7785861754216003747}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &8001316195737517715
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,8 +644,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8495865499025002935}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.07149314, y: 0.9272252, z: 0.2334029, w: -0.28401637}
-  m_LocalPosition: {x: 0.9721666, y: 0.521, z: 1.6723251}
+  m_LocalRotation: {x: -0.056550756, y: -0.6026996, z: -0.042882312, w: 0.7948059}
+  m_LocalPosition: {x: 1.9828961, y: 1.2605896, z: -0.28617036}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -625,7 +728,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -145.93742
+    Value: -74.342606
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -635,7 +738,7 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: -10
+    Value: 26.970436
     Center: 17.5
     Range: {x: -10, y: 45}
     Wrap: 0
@@ -808,8 +911,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8855763498956293178}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.07149314, y: 0.9272252, z: 0.2334029, w: -0.28401637}
-  m_LocalPosition: {x: 20.272167, y: -0.06699997, z: -4.9476748}
+  m_LocalRotation: {x: -0.05657655, y: -0.6026751, z: -0.042899285, w: 0.7948217}
+  m_LocalPosition: {x: 21.282896, y: 0.6725898, z: -6.9061704}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

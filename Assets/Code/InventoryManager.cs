@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using System;
+using Unity.VisualScripting;
 
 #nullable enable annotations
 
@@ -49,6 +50,17 @@ public class ToolUsage : MonoBehaviour
     private InputAction attackAction;
     private float holdTime = 0f;
 
+    private AudioSource _audioSource = null;
+    private AudioSource audioSource()
+    {
+        if (_audioSource == null)
+        {
+            _audioSource = GetComponent<AudioSource>();
+        }
+        return _audioSource;
+    }
+    [SerializeField] AudioClip swingAudio;
+
     void Awake()
     {
         useItemAction = InputActions.FindAction("Interact");
@@ -72,6 +84,10 @@ public class ToolUsage : MonoBehaviour
             bool success = interactionManager.AttemptToolUse();
             if (success)
             {
+                if (SelectedItem.OnUseAudio != null)
+                {
+                    audioSource().PlayOneShot(SelectedItem.OnUseAudio);
+                }
                 animator.SetTrigger("interact");
                 item.Decrease();
                 suspicionManager.increaseSuspicion(item.SuspicionOnUse);
@@ -85,8 +101,9 @@ public class ToolUsage : MonoBehaviour
                 {
                     interactionManager.AttemptToolUse();
                     SelectedItemIndex = null;
-		    SpawnedItem = Instantiate(Stake, Hand.transform);
-		    animator.SetTrigger("kill");
+                    SpawnedItem = Instantiate(Stake, Hand.transform);
+                    animator.SetTrigger("kill");
+                    audioSource().PlayOneShot(swingAudio);
                     interactionManager.interactionType = ObjectInteractionType.Kill;
                     holdTime = 0f;
                 }
@@ -168,6 +185,7 @@ public class ToolUsage : MonoBehaviour
         [SerializeField] public int MaxUses;
         [SerializeField] public int UsesLeft;
         [SerializeField] public GameObject ItemObject;
+        [SerializeField] public AudioClip OnUseAudio;
         [field: SerializeField] public ObjectInteractionType objectInteractionType { get; private set; }
 
         // This is percentages!!!

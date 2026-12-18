@@ -36,7 +36,7 @@ public class GameUI : MonoBehaviour
         float suspicionStart = _suspicion;
         _suspicion = Mathf.Clamp01(value);
 
-        if (_suspicion - suspicionStart > 0)
+        if (_suspicion - suspicionStart > 0 && !suspicionTicker.isPlaying)
         {
             suspicionTicker.Play();
         }
