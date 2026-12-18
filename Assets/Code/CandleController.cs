@@ -10,7 +10,10 @@ public class CandleRandomizer : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Instantiate(RandomExt.Choice(CandleVariants),CandleOrigin.position, CandleOrigin.rotation);
+        if (CandleVariants.Length > 0)
+        {
+            Instantiate(RandomExt.Choice(CandleVariants),CandleOrigin.position, CandleOrigin.rotation);
+        }
     }
 
 

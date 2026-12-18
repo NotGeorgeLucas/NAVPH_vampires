@@ -153,16 +153,6 @@ public class PlayerController : MonoBehaviour
         // Swap cameras (Main Camera object stays active so the Cinemachine Brain keeps tracking)
         MainCamera.enabled = !value;
         firstPersonCamera.SetActive(value);
-        // Hide the body from the camera but keep its shadow
-        foreach (var r in bodyRenderers)
-        {
-            // Skip certain elements i.e. keep arms in first person
-            if (r.CompareTag("FirstPersonKeep")) continue;
-
-            r.shadowCastingMode = value?
-                UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly :
-                UnityEngine.Rendering.ShadowCastingMode.On;
-        }
     }
 
 

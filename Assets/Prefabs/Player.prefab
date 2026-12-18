@@ -227,7 +227,7 @@ Camera:
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 511
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
@@ -1039,6 +1039,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 706857835829687289}
     m_Modifications:
+    - target: {fileID: -9029793502492930009, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1079,13 +1083,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918892301560790633, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: -6615942463076616880, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 550917683432656577, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
       propertyPath: m_TagString
-      value: FirstPersonKeep
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
       propertyPath: m_Name
       value: player_charakter
+      objectReference: {fileID: 0}
+    - target: {fileID: 1806455235375228090, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5756506881921623399, guid: c5444d5c0ad7e51f2ac8707fcca4082c, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

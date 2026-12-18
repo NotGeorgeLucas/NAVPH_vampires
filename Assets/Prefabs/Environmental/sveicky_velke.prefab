@@ -310,6 +310,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d0f975ad0d90b1dea9714ff0847965d1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4199512769304379274}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d0f975ad0d90b1dea9714ff0847965d1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 147006580515012214}
   m_SourcePrefab: {fileID: 100100000, guid: d0f975ad0d90b1dea9714ff0847965d1, type: 3}
 --- !u!1 &8112365722313692282 stripped
 GameObject:
@@ -346,6 +349,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 147006580515012214}
+        m_TargetAssemblyTypeName: CandleRandomizer, Assembly-CSharp
+        m_MethodName: ReleaseCloud
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onActiveStateChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -365,6 +380,21 @@ MonoBehaviour:
   baseModel: {fileID: 0}
   hideBaseModel: 0
   showModel: {fileID: 418413837061490730}
+--- !u!114 &147006580515012214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8112365722313692282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6339dbacd9af2a4179f948b39092e79a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CandleRandomizer
+  CandleVariants: []
+  CandleOrigin: {fileID: 1046332126105490064}
+  GarlicCloud: {fileID: 2617789121327046329, guid: dac8c4e1e62b5395ca3dbdfeaae1af15, type: 3}
 --- !u!4 &8925915693868666560 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d0f975ad0d90b1dea9714ff0847965d1, type: 3}
