@@ -108,6 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Player: {fileID: 0}
+  ItemTemplate: {fileID: 9197481963319205126, guid: ad606bda78a53a267a92660822bd19f0, type: 3}
   suspicionBackgroundColor: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   suspicionFillColor: {r: 0.2941177, g: 0, b: 0.509804, a: 1}
   suspicionTicker: {fileID: 2262041033993751159}

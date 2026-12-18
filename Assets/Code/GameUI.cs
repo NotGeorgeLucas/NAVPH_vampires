@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEditor;
 using UnityEngine.UIElements;
 
 public class GameUI : MonoBehaviour
@@ -13,7 +12,7 @@ public class GameUI : MonoBehaviour
 
     private PanelRenderer Renderer => GetComponent<PanelRenderer>();
 
-    private VisualTreeAsset ItemTemplate;
+    [SerializeField] private VisualTreeAsset ItemTemplate;
     private VisualElement ItemContainer;
 
 
@@ -122,7 +121,6 @@ public class GameUI : MonoBehaviour
 
     void Awake()
     {
-	    ItemTemplate = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>("Assets/UI/Templates/Item.uxml");
         Renderer.RegisterUIReloadCallback(OnUiReload);
     }
 
