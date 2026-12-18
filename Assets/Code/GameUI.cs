@@ -28,10 +28,18 @@ public class GameUI : MonoBehaviour
     [SerializeField]
     private Color suspicionFillColor = Color.red;
 
+    [SerializeField] AudioSource suspicionTicker;
+
     private float _suspicion = 0f;
     public void SetSuspicion(float value)
     {
+        float suspicionStart = _suspicion;
         _suspicion = Mathf.Clamp01(value);
+
+        if (_suspicion - suspicionStart > 0)
+        {
+            suspicionTicker.Play();
+        }
 
         if (suspicionMeter != null)
         {
