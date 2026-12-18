@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 14d3d6021e5bfafe1a4f9b5fb8e0e002, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 3d1e9835b0b247db68fc67cc18b0ea1a, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -4019,10 +4019,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 86092053}
     m_Modifications:
-    - target: {fileID: 1531218515525002950, guid: c40ca051b077005e5b9e097794e71dc3, type: 3}
-      propertyPath: m_StaticShadowCaster
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8578439495120143377, guid: c40ca051b077005e5b9e097794e71dc3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -4066,10 +4062,6 @@ PrefabInstance:
     - target: {fileID: 8955247234419596971, guid: c40ca051b077005e5b9e097794e71dc3, type: 3}
       propertyPath: m_Name
       value: cela_miestnost
-      objectReference: {fileID: 0}
-    - target: {fileID: 9033036325152234658, guid: c40ca051b077005e5b9e097794e71dc3, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
