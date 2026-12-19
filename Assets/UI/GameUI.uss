@@ -127,7 +127,7 @@
     align-items: center;
     border-bottom-width: 2px;
     border-bottom-color: rgb(110, 30, 20);
-    margin-bottom: 8px;
+    margin-bottom: 4px;
 }
 
 .suspect-note_title {
@@ -146,13 +146,15 @@
 
 .suspect-note_traits {
     flex-direction: column;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
 }
 
 .suspect-note_traits .unity-toggle {
     border-bottom-width: 1px;
     border-bottom-color: rgba(60, 32, 20, 0.3);
-    padding-bottom: 4px;
+    padding-bottom: 2px;
+    margin-top: 0;
+    margin-bottom: 2px;
 }
 
 .suspect-note_traits .unity-toggle__checkmark {
