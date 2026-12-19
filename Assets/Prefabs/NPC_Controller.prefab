@@ -268,6 +268,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4731486332347736165}
     m_Modifications:
+    - target: {fileID: 783403302448122495, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: InputName
+      value: Attack
+      objectReference: {fileID: 0}
+    - target: {fileID: 783403302448122495, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: isHoldMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1581989284151968705, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Name
       value: ToolInteractionPoint
@@ -336,9 +344,33 @@ PrefabInstance:
       propertyPath: interactionPoint
       value: 
       objectReference: {fileID: 2710818280456206083}
+    - target: {fileID: 6466526579256904740, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: da7ab415ec0237445a6ce3032690d825, type: 3}
+    - target: {fileID: 6928324525027104274, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_Texture
+      value: 
+      objectReference: {fileID: 2800000, guid: da7ab415ec0237445a6ce3032690d825, type: 3}
     - target: {fileID: 7888369272942104930, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8283321313471097200, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_Type
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8283321313471097200, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: da7ab415ec0237445a6ce3032690d825, type: 3}
+    - target: {fileID: 8283321313471097200, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_FillAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8283321313471097200, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
+      propertyPath: m_FillMethod
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8348535988001574479, guid: ac13f78247a2454baa86499fe0cbbce4, type: 3}
       propertyPath: m_Layer
